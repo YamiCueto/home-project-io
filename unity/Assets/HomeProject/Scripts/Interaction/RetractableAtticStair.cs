@@ -151,6 +151,17 @@ namespace HomeProject.Interaction
             return pb.Intersects(stairBounds);
         }
 
+        public bool IsPlayerUsingRetractableStair(Vector3 playerPosition)
+        {
+            if (CurrentState != AtticStairState.Open)
+            {
+                return false;
+            }
+            return playerPosition.x <= -5.00f && playerPosition.x >= -6.95f
+                && playerPosition.z <= -5.65f && playerPosition.z >= -6.75f
+                && playerPosition.y >= 2.85f && playerPosition.y <= 6.15f;
+        }
+
         public bool Toggle()
         {
             LastBlockedReason = "";

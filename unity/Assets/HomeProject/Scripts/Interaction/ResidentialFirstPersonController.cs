@@ -106,7 +106,7 @@ namespace HomeProject.Interaction
             controller.radius = playerRadius;
             controller.center = new Vector3(0f, playerHeight * 0.5f, 0f);
             controller.stepOffset = stepOffset;
-            controller.slopeLimit = 76f;
+            controller.slopeLimit = 45f;
             controller.skinWidth = 0.02f;
         }
 
@@ -196,9 +196,13 @@ namespace HomeProject.Interaction
             Vector3 right = Quaternion.Euler(0f, yaw, 0f) * Vector3.right;
             Vector3 horizontal = (forward * moveInput.y + right * moveInput.x) * walkSpeed;
 
+            RetractableAtticStair attic = Object.FindAnyObjectByType<RetractableAtticStair>();
+            bool onAtticStair = attic != null && attic.IsPlayerUsingRetractableStair(transform.position);
+            controller.slopeLimit = onAtticStair ? 76f : 45f;
+
             if (controller.isGrounded && verticalVelocity < 0f)
             {
-                verticalVelocity = -6.0f;
+                verticalVelocity = onAtticStair ? -6.0f : -2.0f;
             }
             else
             {

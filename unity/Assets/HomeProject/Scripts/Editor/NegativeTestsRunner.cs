@@ -38,6 +38,8 @@ namespace HomeProject.Editor
             File.WriteAllText(outPath, json);
             string outPath2 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_2_NEGATIVE_TESTS.json"));
             File.WriteAllText(outPath2, json);
+            string outPath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_NEGATIVE_TESTS.json"));
+            File.WriteAllText(outPath4, json);
             return report;
         }
 

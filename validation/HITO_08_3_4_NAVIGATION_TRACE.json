@@ -1,0 +1,1989 @@
+{
+    "milestone": "Hito 8.3.1",
+    "teleport_count": 0,
+    "total_time_s": 73.74700164794922,
+    "total_distance_m": 108.74099731445313,
+    "floor_collisions": 22087,
+    "stair_collisions": 1278,
+    "wall_collisions": 2781,
+    "obstacle_collisions": 6100,
+    "total_collisions": 32246,
+    "zones_expected": 18,
+    "zones_visited_count": 18,
+    "all_zones_visited": true,
+    "exterior_entry_passed": true,
+    "exterior_return_passed": true,
+    "visited_zones": [
+        "Exterior / Contexto Urbano",
+        "Acceso Peatonal",
+        "Sala",
+        "Bano Social",
+        "Comedor",
+        "Cocina",
+        "Lavanderia / Patio",
+        "Habitacion de Huespedes",
+        "Garaje",
+        "Escalera",
+        "Corredor Superior",
+        "Habitacion Hija 2",
+        "Habitacion Hija 1",
+        "Bano Compartido",
+        "Habitacion Principal",
+        "Vestidor",
+        "Bano Principal",
+        "Cubierta Tecnica"
+    ],
+    "unreachable_zones": [],
+    "trace": [
+        {
+            "step_index": 0,
+            "label": "Inicio_Exterior",
+            "detected_zone": "Exterior / Contexto Urbano",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07199999690055847,
+                1.7999999523162842
+            ],
+            "position_unity": [
+                -1.1200000047683716,
+                0.07199999690055847,
+                1.7999999523162842
+            ],
+            "horizontal_error_m": 0.0,
+            "vertical_error_m": 0.0,
+            "reached": true,
+            "elapsed_s": 0.0,
+            "distance_m": 0.0,
+            "floor_collisions": 0,
+            "stair_collisions": 0,
+            "wall_collisions": 0,
+            "obstacle_collisions": 0,
+            "last_hit": ""
+        },
+        {
+            "step_index": 1,
+            "label": "Anden_Frontal",
+            "detected_zone": "Exterior / Contexto Urbano",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07999999821186066,
+                0.75
+            ],
+            "position_unity": [
+                -1.1200000047683716,
+                0.019999999552965164,
+                1.0479999780654907
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 0.48899999260902405,
+            "distance_m": 0.7730000019073486,
+            "floor_collisions": 133,
+            "stair_collisions": 0,
+            "wall_collisions": 0,
+            "obstacle_collisions": 0,
+            "last_hit": "Anden_Frontal"
+        },
+        {
+            "step_index": 2,
+            "label": "Acceso_Peatonal",
+            "detected_zone": "Acceso Peatonal",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07999999821186066,
+                -0.8999999761581421
+            ],
+            "position_unity": [
+                -1.1200000047683716,
+                0.05999999865889549,
+                -0.6010000109672546
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 1.746999979019165,
+            "distance_m": 2.428999900817871,
+            "floor_collisions": 641,
+            "stair_collisions": 0,
+            "wall_collisions": 0,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Acceso_Peatonal"
+        },
+        {
+            "step_index": 3,
+            "label": "Sala_Entrada",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07999999821186066,
+                -2.049999952316284
+            ],
+            "position_unity": [
+                -1.121000051498413,
+                0.05999999865889549,
+                -1.75
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 2.7230000495910645,
+            "distance_m": 3.5789999961853027,
+            "floor_collisions": 1040,
+            "stair_collisions": 0,
+            "wall_collisions": 0,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 4,
+            "label": "Sala_Pasillo_Este",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -3.0,
+                0.07999999821186066,
+                -2.049999952316284
+            ],
+            "position_unity": [
+                -2.7009999752044678,
+                0.05999999865889549,
+                -2.049999952316284
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 3.8889999389648438,
+            "distance_m": 5.296000003814697,
+            "floor_collisions": 1514,
+            "stair_collisions": 0,
+            "wall_collisions": 142,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 5,
+            "label": "Sala_Centro",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -3.0,
+                0.07999999821186066,
+                -4.125
+            ],
+            "position_unity": [
+                -2.9609999656677246,
+                0.05999999865889549,
+                -3.8299999237060547
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 5.01800012588501,
+            "distance_m": 7.10099983215332,
+            "floor_collisions": 2004,
+            "stair_collisions": 0,
+            "wall_collisions": 142,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 6,
+            "label": "Sala_Puerta_Garaje",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -4.0,
+                0.07999999821186066,
+                -4.074999809265137
+            ],
+            "position_unity": [
+                -3.7100000381469727,
+                0.05999999865889549,
+                -4.008999824523926
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 5.5,
+            "distance_m": 7.873000144958496,
+            "floor_collisions": 2202,
+            "stair_collisions": 0,
+            "wall_collisions": 142,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 7,
+            "label": "Garaje_Desde_Hall",
+            "detected_zone": "Garaje",
+            "target_unity": [
+                -4.849999904632568,
+                0.07999999821186066,
+                -4.074999809265137
+            ],
+            "position_unity": [
+                -4.552999973297119,
+                0.0560000017285347,
+                -4.054999828338623
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.024000000208616257,
+            "reached": true,
+            "elapsed_s": 6.256999969482422,
+            "distance_m": 8.722000122070313,
+            "floor_collisions": 2530,
+            "stair_collisions": 0,
+            "wall_collisions": 191,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Garaje_Derecho"
+        },
+        {
+            "step_index": 8,
+            "label": "Retorno_Hall_Garaje",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -3.5,
+                0.07999999821186066,
+                -4.074999809265137
+            ],
+            "position_unity": [
+                -3.7990000247955322,
+                0.05999999865889549,
+                -4.086999893188477
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 6.7789998054504395,
+            "distance_m": 9.559000015258789,
+            "floor_collisions": 2756,
+            "stair_collisions": 0,
+            "wall_collisions": 250,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 9,
+            "label": "Distribuidor_Puerta",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -2.5999999046325684,
+                0.07999999821186066,
+                -4.199999809265137
+            ],
+            "position_unity": [
+                -2.8959999084472656,
+                0.05999999865889549,
+                -4.171999931335449
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 7.3460001945495605,
+            "distance_m": 10.46500015258789,
+            "floor_collisions": 3012,
+            "stair_collisions": 0,
+            "wall_collisions": 250,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 10,
+            "label": "Distribuidor_Entrada",
+            "detected_zone": "Primera Planta",
+            "target_unity": [
+                -2.5999999046325684,
+                0.07999999821186066,
+                -5.699999809265137
+            ],
+            "position_unity": [
+                -2.6410000324249268,
+                0.05999999865889549,
+                -5.4039998054504395
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 8.381999969482422,
+            "distance_m": 11.744000434875488,
+            "floor_collisions": 3496,
+            "stair_collisions": 0,
+            "wall_collisions": 429,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Distribuidor"
+        },
+        {
+            "step_index": 11,
+            "label": "Bano_Social",
+            "detected_zone": "Bano Social",
+            "target_unity": [
+                -1.2999999523162842,
+                0.07999999821186066,
+                -5.699999809265137
+            ],
+            "position_unity": [
+                -1.5980000495910645,
+                0.05999999865889549,
+                -5.672999858856201
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 9.322999954223633,
+            "distance_m": 12.852999687194824,
+            "floor_collisions": 3921,
+            "stair_collisions": 0,
+            "wall_collisions": 650,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Bano_Social"
+        },
+        {
+            "step_index": 12,
+            "label": "Distribuidor_Retorno",
+            "detected_zone": "Primera Planta",
+            "target_unity": [
+                -2.5999999046325684,
+                0.07999999821186066,
+                -5.699999809265137
+            ],
+            "position_unity": [
+                -2.3010001182556152,
+                0.05999999865889549,
+                -5.710999965667725
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 9.814000129699707,
+            "distance_m": 13.640000343322754,
+            "floor_collisions": 4105,
+            "stair_collisions": 0,
+            "wall_collisions": 738,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Distribuidor"
+        },
+        {
+            "step_index": 13,
+            "label": "Distribuidor_Norte",
+            "detected_zone": "Comedor",
+            "target_unity": [
+                -2.5999999046325684,
+                0.07999999821186066,
+                -7.730000019073486
+            ],
+            "position_unity": [
+                -2.572999954223633,
+                0.05999999865889549,
+                -7.432000160217285
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 10.939000129699707,
+            "distance_m": 15.409000396728516,
+            "floor_collisions": 4604,
+            "stair_collisions": 0,
+            "wall_collisions": 805,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Pasillo_Huesped"
+        },
+        {
+            "step_index": 14,
+            "label": "Distribuidor_Norte_Giro",
+            "detected_zone": "Comedor",
+            "target_unity": [
+                -3.200000047683716,
+                0.07999999821186066,
+                -7.730000019073486
+            ],
+            "position_unity": [
+                -2.9189999103546143,
+                0.05999999865889549,
+                -7.627999782562256
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 11.199999809265137,
+            "distance_m": 15.826000213623047,
+            "floor_collisions": 4689,
+            "stair_collisions": 0,
+            "wall_collisions": 805,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Pasillo_Huesped"
+        },
+        {
+            "step_index": 15,
+            "label": "Comedor",
+            "detected_zone": "Comedor",
+            "target_unity": [
+                -4.5,
+                0.07999999821186066,
+                -7.730000019073486
+            ],
+            "position_unity": [
+                -4.203000068664551,
+                0.05999999865889549,
+                -7.710999965667725
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 12.003999710083008,
+            "distance_m": 17.11199951171875,
+            "floor_collisions": 4990,
+            "stair_collisions": 0,
+            "wall_collisions": 805,
+            "obstacle_collisions": 0,
+            "last_hit": "P1_Piso_P1_Comedor"
+        },
+        {
+            "step_index": 16,
+            "label": "Cocina_Pasillo",
+            "detected_zone": "Cocina",
+            "target_unity": [
+                -6.699999809265137,
+                0.07999999821186066,
+                -7.730000019073486
+            ],
+            "position_unity": [
+                -6.4029998779296875,
+                0.05999999865889549,
+                -7.7230000495910645
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 13.385000228881836,
+            "distance_m": 19.316999435424805,
+            "floor_collisions": 5452,
+            "stair_collisions": 0,
+            "wall_collisions": 805,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Cocina"
+        },
+        {
+            "step_index": 17,
+            "label": "Cocina",
+            "detected_zone": "Cocina",
+            "target_unity": [
+                -6.699999809265137,
+                0.07999999821186066,
+                -6.5
+            ],
+            "position_unity": [
+                -6.6479997634887695,
+                0.05999999865889549,
+                -6.795000076293945
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 14.005999565124512,
+            "distance_m": 20.31100082397461,
+            "floor_collisions": 5643,
+            "stair_collisions": 0,
+            "wall_collisions": 805,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Cocina"
+        },
+        {
+            "step_index": 18,
+            "label": "Pasillo_Garaje_Norte",
+            "detected_zone": "Primera Planta",
+            "target_unity": [
+                -7.349999904632568,
+                0.07999999821186066,
+                -5.25
+            ],
+            "position_unity": [
+                -7.234000205993652,
+                0.05999999865889549,
+                -5.505000114440918
+            ],
+            "horizontal_error_m": 0.2809999883174896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 14.892000198364258,
+            "distance_m": 21.72800064086914,
+            "floor_collisions": 5913,
+            "stair_collisions": 0,
+            "wall_collisions": 805,
+            "obstacle_collisions": 81,
+            "last_hit": "COL_P1_Piso_P1_Paso_Garaje"
+        },
+        {
+            "step_index": 19,
+            "label": "Garaje",
+            "detected_zone": "Garaje",
+            "target_unity": [
+                -7.349999904632568,
+                0.07999999821186066,
+                -4.099999904632568
+            ],
+            "position_unity": [
+                -7.329999923706055,
+                0.05999999865889549,
+                -4.3979997634887695
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 15.824000358581543,
+            "distance_m": 22.85300064086914,
+            "floor_collisions": 6191,
+            "stair_collisions": 0,
+            "wall_collisions": 876,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Garaje_Derecho"
+        },
+        {
+            "step_index": 20,
+            "label": "Retorno_Garaje_Norte",
+            "detected_zone": "Primera Planta",
+            "target_unity": [
+                -7.349999904632568,
+                0.07999999821186066,
+                -5.25
+            ],
+            "position_unity": [
+                -7.35099983215332,
+                0.05999999865889549,
+                -4.952000141143799
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 16.179000854492188,
+            "distance_m": 23.422000885009766,
+            "floor_collisions": 6309,
+            "stair_collisions": 0,
+            "wall_collisions": 952,
+            "obstacle_collisions": 81,
+            "last_hit": "COL_P1_Piso_P1_Paso_Garaje"
+        },
+        {
+            "step_index": 21,
+            "label": "Cocina_Retorno",
+            "detected_zone": "Cocina",
+            "target_unity": [
+                -6.699999809265137,
+                0.07999999821186066,
+                -6.5
+            ],
+            "position_unity": [
+                -6.815999984741211,
+                0.05999999865889549,
+                -6.224999904632568
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 17.04199981689453,
+            "distance_m": 24.80299949645996,
+            "floor_collisions": 6589,
+            "stair_collisions": 0,
+            "wall_collisions": 952,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Cocina"
+        },
+        {
+            "step_index": 22,
+            "label": "Cocina_Lavanderia_Puerta",
+            "detected_zone": "Cocina",
+            "target_unity": [
+                -6.800000190734863,
+                0.07999999821186066,
+                -7.5
+            ],
+            "position_unity": [
+                -6.802999973297119,
+                0.05999999865889549,
+                -7.203000068664551
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 17.652999877929688,
+            "distance_m": 25.7810001373291,
+            "floor_collisions": 6798,
+            "stair_collisions": 0,
+            "wall_collisions": 952,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Cocina"
+        },
+        {
+            "step_index": 23,
+            "label": "Lavanderia",
+            "detected_zone": "Lavanderia / Patio",
+            "target_unity": [
+                -6.800000190734863,
+                0.07999999821186066,
+                -9.100000381469727
+            ],
+            "position_unity": [
+                -6.797999858856201,
+                0.05999999865889549,
+                -8.803000450134277
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 18.884000778198242,
+            "distance_m": 27.388999938964844,
+            "floor_collisions": 7230,
+            "stair_collisions": 0,
+            "wall_collisions": 1030,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Lavanderia_Patio"
+        },
+        {
+            "step_index": 24,
+            "label": "Retorno_Cocina_Norte",
+            "detected_zone": "Cocina",
+            "target_unity": [
+                -6.800000190734863,
+                0.07999999821186066,
+                -7.449999809265137
+            ],
+            "position_unity": [
+                -6.800000190734863,
+                0.05999999865889549,
+                -7.747000217437744
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 19.631999969482422,
+            "distance_m": 28.575000762939453,
+            "floor_collisions": 7414,
+            "stair_collisions": 0,
+            "wall_collisions": 1134,
+            "obstacle_collisions": 81,
+            "last_hit": "P1_Piso_P1_Cocina"
+        },
+        {
+            "step_index": 25,
+            "label": "Pasillo_Huespedes",
+            "detected_zone": "Comedor",
+            "target_unity": [
+                -2.619999885559082,
+                0.07999999821186066,
+                -7.75
+            ],
+            "position_unity": [
+                -2.9189999103546143,
+                0.05999999865889549,
+                -7.738999843597412
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 22.077999114990234,
+            "distance_m": 32.472999572753906,
+            "floor_collisions": 8263,
+            "stair_collisions": 0,
+            "wall_collisions": 1134,
+            "obstacle_collisions": 167,
+            "last_hit": "P1_Piso_P1_Pasillo_Huesped"
+        },
+        {
+            "step_index": 26,
+            "label": "Hab_Huespedes",
+            "detected_zone": "Habitacion de Huespedes",
+            "target_unity": [
+                -2.619999885559082,
+                0.07999999821186066,
+                -9.100000381469727
+            ],
+            "position_unity": [
+                -2.6700000762939453,
+                0.05999999865889549,
+                -8.803999900817871
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 23.003999710083008,
+            "distance_m": 33.58000183105469,
+            "floor_collisions": 8584,
+            "stair_collisions": 0,
+            "wall_collisions": 1268,
+            "obstacle_collisions": 167,
+            "last_hit": "P1_Piso_P1_Habitacion_Huespedes"
+        },
+        {
+            "step_index": 27,
+            "label": "Retorno_Distribuidor",
+            "detected_zone": "Comedor",
+            "target_unity": [
+                -2.619999885559082,
+                0.07999999821186066,
+                -6.800000190734863
+            ],
+            "position_unity": [
+                -2.614000082015991,
+                0.05999999865889549,
+                -7.098999977111816
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 24.135000228881836,
+            "distance_m": 35.388999938964844,
+            "floor_collisions": 8943,
+            "stair_collisions": 0,
+            "wall_collisions": 1345,
+            "obstacle_collisions": 167,
+            "last_hit": "P1_Piso_P1_Pasillo_Huesped"
+        },
+        {
+            "step_index": 28,
+            "label": "Base_Escalera",
+            "detected_zone": "Primera Planta",
+            "target_unity": [
+                -2.75,
+                0.07999999821186066,
+                -5.21999979019165
+            ],
+            "position_unity": [
+                -2.7290000915527344,
+                0.05999999865889549,
+                -5.515999794006348
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 25.12700080871582,
+            "distance_m": 36.97600173950195,
+            "floor_collisions": 9271,
+            "stair_collisions": 0,
+            "wall_collisions": 1345,
+            "obstacle_collisions": 167,
+            "last_hit": "P1_Piso_P1_Distribuidor"
+        },
+        {
+            "step_index": 29,
+            "label": "Escalera_Media",
+            "detected_zone": "Escalera",
+            "target_unity": [
+                -4.96999979019165,
+                1.4500000476837158,
+                -5.21999979019165
+            ],
+            "position_unity": [
+                -4.671999931335449,
+                1.4110000133514404,
+                -5.242000102996826
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.039000000804662704,
+            "reached": true,
+            "elapsed_s": 26.39900016784668,
+            "distance_m": 39.513999938964844,
+            "floor_collisions": 9296,
+            "stair_collisions": 350,
+            "wall_collisions": 1345,
+            "obstacle_collisions": 224,
+            "last_hit": "P1_Esc_Peldano_08"
+        },
+        {
+            "step_index": 30,
+            "label": "Desembarco_P2",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -7.349999904632568,
+                2.940000057220459,
+                -5.21999979019165
+            ],
+            "position_unity": [
+                -7.052999973297119,
+                2.9600000381469727,
+                -5.2220001220703125
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 27.88800048828125,
+            "distance_m": 42.52399826049805,
+            "floor_collisions": 9374,
+            "stair_collisions": 678,
+            "wall_collisions": 1345,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Llegada_Escalera"
+        },
+        {
+            "step_index": 31,
+            "label": "Desembarco_Norte_P2",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -7.349999904632568,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -7.276000022888184,
+                2.9600000381469727,
+                -5.814000129699707
+            ],
+            "horizontal_error_m": 0.29600000381469727,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 28.29800033569336,
+            "distance_m": 43.180999755859375,
+            "floor_collisions": 9490,
+            "stair_collisions": 678,
+            "wall_collisions": 1345,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 32,
+            "label": "Corredor_P2_H2",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -4.599999904632568,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -4.896999835968018,
+                2.9600000381469727,
+                -6.091000080108643
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 29.902999877929688,
+            "distance_m": 45.645999908447266,
+            "floor_collisions": 10022,
+            "stair_collisions": 678,
+            "wall_collisions": 1444,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 33,
+            "label": "Hab_Hija_2",
+            "detected_zone": "Habitacion Hija 2",
+            "target_unity": [
+                -4.599999904632568,
+                2.940000057220459,
+                -8.100000381469727
+            ],
+            "position_unity": [
+                -4.630000114440918,
+                2.9600000381469727,
+                -7.803999900817871
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 31.243999481201172,
+            "distance_m": 47.39899826049805,
+            "floor_collisions": 10464,
+            "stair_collisions": 678,
+            "wall_collisions": 1570,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Habitacion_Hija_2"
+        },
+        {
+            "step_index": 34,
+            "label": "Retorno_Corredor_H2",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -4.599999904632568,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -4.590000152587891,
+                2.9600000381469727,
+                -6.3979997634887695
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 32.19200134277344,
+            "distance_m": 48.91699981689453,
+            "floor_collisions": 10730,
+            "stair_collisions": 678,
+            "wall_collisions": 1643,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 35,
+            "label": "Corredor_P2_H1",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -3.4000000953674316,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -3.691999912261963,
+                2.9600000381469727,
+                -6.168000221252441
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 32.775001525878906,
+            "distance_m": 49.85100173950195,
+            "floor_collisions": 10931,
+            "stair_collisions": 678,
+            "wall_collisions": 1643,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 36,
+            "label": "Hab_Hija_1",
+            "detected_zone": "Habitacion Hija 1",
+            "target_unity": [
+                -3.4000000953674316,
+                2.940000057220459,
+                -8.100000381469727
+            ],
+            "position_unity": [
+                -3.430000066757202,
+                2.9600000381469727,
+                -7.802999973297119
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 34.060001373291016,
+            "distance_m": 51.52799987792969,
+            "floor_collisions": 11348,
+            "stair_collisions": 678,
+            "wall_collisions": 1763,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Habitacion_Hija_1"
+        },
+        {
+            "step_index": 37,
+            "label": "Retorno_Corredor_H1",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -3.4000000953674316,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -3.3889999389648438,
+                2.9600000381469727,
+                -6.39900016784668
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 35.00899887084961,
+            "distance_m": 53.04600143432617,
+            "floor_collisions": 11643,
+            "stair_collisions": 678,
+            "wall_collisions": 1840,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 38,
+            "label": "Corredor_P2_Bano",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -2.549999952316284,
+                2.940000057220459,
+                -6.0
+            ],
+            "position_unity": [
+                -2.821000099182129,
+                2.9600000381469727,
+                -6.125999927520752
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 35.40399932861328,
+            "distance_m": 53.67900085449219,
+            "floor_collisions": 11777,
+            "stair_collisions": 678,
+            "wall_collisions": 1840,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Oeste"
+        },
+        {
+            "step_index": 39,
+            "label": "Bano_Compartido",
+            "detected_zone": "Bano Compartido",
+            "target_unity": [
+                -1.2999999523162842,
+                2.940000057220459,
+                -6.0
+            ],
+            "position_unity": [
+                -1.5989999771118164,
+                2.9600000381469727,
+                -6.019999980926514
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 36.40800094604492,
+            "distance_m": 54.91899871826172,
+            "floor_collisions": 12107,
+            "stair_collisions": 678,
+            "wall_collisions": 1913,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Bano_Compartido"
+        },
+        {
+            "step_index": 40,
+            "label": "Retorno_Corredor_Bano",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -2.5999999046325684,
+                2.940000057220459,
+                -6.0
+            ],
+            "position_unity": [
+                -2.305000066757202,
+                2.9600000381469727,
+                -5.985000133514404
+            ],
+            "horizontal_error_m": 0.29600000381469727,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 36.922000885009766,
+            "distance_m": 55.72600173950195,
+            "floor_collisions": 12253,
+            "stair_collisions": 678,
+            "wall_collisions": 1990,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Oeste"
+        },
+        {
+            "step_index": 41,
+            "label": "Corredor_P2_Master_Puerta",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -2.5999999046325684,
+                2.940000057220459,
+                -5.099999904632568
+            ],
+            "position_unity": [
+                -2.5199999809265137,
+                2.9600000381469727,
+                -5.38700008392334
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 37.32600021362305,
+            "distance_m": 56.36899948120117,
+            "floor_collisions": 12392,
+            "stair_collisions": 678,
+            "wall_collisions": 2021,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Oeste"
+        },
+        {
+            "step_index": 42,
+            "label": "Hab_Principal",
+            "detected_zone": "Habitacion Principal",
+            "target_unity": [
+                -2.5999999046325684,
+                2.940000057220459,
+                -3.049999952316284
+            ],
+            "position_unity": [
+                -2.6010000705718994,
+                2.9600000381469727,
+                -3.3469998836517334
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 38.81999969482422,
+            "distance_m": 58.47700119018555,
+            "floor_collisions": 12900,
+            "stair_collisions": 678,
+            "wall_collisions": 2099,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Habitacion_Principal"
+        },
+        {
+            "step_index": 43,
+            "label": "Master_Puerta_Vest",
+            "detected_zone": "Habitacion Principal",
+            "target_unity": [
+                -4.0,
+                2.940000057220459,
+                -3.049999952316284
+            ],
+            "position_unity": [
+                -3.7070000171661377,
+                2.9600000381469727,
+                -3.0969998836517334
+            ],
+            "horizontal_error_m": 0.29600000381469727,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 39.54899978637695,
+            "distance_m": 59.641998291015625,
+            "floor_collisions": 13125,
+            "stair_collisions": 678,
+            "wall_collisions": 2099,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Habitacion_Principal"
+        },
+        {
+            "step_index": 44,
+            "label": "Vestidor",
+            "detected_zone": "Vestidor",
+            "target_unity": [
+                -5.300000190734863,
+                2.940000057220459,
+                -3.049999952316284
+            ],
+            "position_unity": [
+                -5.0,
+                2.9600000381469727,
+                -3.062999963760376
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 40.59000015258789,
+            "distance_m": 60.948001861572266,
+            "floor_collisions": 13459,
+            "stair_collisions": 678,
+            "wall_collisions": 2172,
+            "obstacle_collisions": 236,
+            "last_hit": "COL_P2_Piso_P2_Vestidor_Principal"
+        },
+        {
+            "step_index": 45,
+            "label": "Bano_Principal",
+            "detected_zone": "Bano Principal",
+            "target_unity": [
+                -6.550000190734863,
+                2.940000057220459,
+                -3.049999952316284
+            ],
+            "position_unity": [
+                -6.250999927520752,
+                2.9600000381469727,
+                -3.056999921798706
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 41.64099884033203,
+            "distance_m": 62.21200180053711,
+            "floor_collisions": 13794,
+            "stair_collisions": 678,
+            "wall_collisions": 2235,
+            "obstacle_collisions": 236,
+            "last_hit": "COL_P2_Piso_P2_Bano_Principal"
+        },
+        {
+            "step_index": 46,
+            "label": "Retorno_Vestidor",
+            "detected_zone": "Vestidor",
+            "target_unity": [
+                -5.300000190734863,
+                2.940000057220459,
+                -3.049999952316284
+            ],
+            "position_unity": [
+                -5.593999862670898,
+                2.9600000381469727,
+                -3.0260000228881836
+            ],
+            "horizontal_error_m": 0.29499998688697815,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 42.12200164794922,
+            "distance_m": 62.98099899291992,
+            "floor_collisions": 13926,
+            "stair_collisions": 678,
+            "wall_collisions": 2298,
+            "obstacle_collisions": 236,
+            "last_hit": "COL_P2_Piso_P2_Vestidor_Principal"
+        },
+        {
+            "step_index": 47,
+            "label": "Retorno_Master_Oeste",
+            "detected_zone": "Habitacion Principal",
+            "target_unity": [
+                -2.5999999046325684,
+                2.940000057220459,
+                -3.049999952316284
+            ],
+            "position_unity": [
+                -2.8940000534057617,
+                2.9600000381469727,
+                -3.0480000972747803
+            ],
+            "horizontal_error_m": 0.2939999997615814,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 43.808998107910156,
+            "distance_m": 65.68299865722656,
+            "floor_collisions": 14508,
+            "stair_collisions": 678,
+            "wall_collisions": 2371,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Habitacion_Principal"
+        },
+        {
+            "step_index": 48,
+            "label": "Retorno_Master_Salir",
+            "detected_zone": "Habitacion Principal",
+            "target_unity": [
+                -2.5999999046325684,
+                2.940000057220459,
+                -3.799999952316284
+            ],
+            "position_unity": [
+                -2.7049999237060547,
+                2.9600000381469727,
+                -3.5209999084472656
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 44.130001068115234,
+            "distance_m": 66.19499969482422,
+            "floor_collisions": 14615,
+            "stair_collisions": 678,
+            "wall_collisions": 2371,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Habitacion_Principal"
+        },
+        {
+            "step_index": 49,
+            "label": "Corredor_P2_Descenso",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -2.5999999046325684,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -2.611999988555908,
+                2.9600000381469727,
+                -5.803999900817871
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 45.55799865722656,
+            "distance_m": 68.4800033569336,
+            "floor_collisions": 15099,
+            "stair_collisions": 678,
+            "wall_collisions": 2448,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Oeste"
+        },
+        {
+            "step_index": 50,
+            "label": "Base_Escalera_Retractil",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -4.349999904632568,
+                2.940000057220459,
+                -6.199999809265137
+            ],
+            "position_unity": [
+                -4.054999828338623,
+                2.9600000381469727,
+                -6.159999847412109
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 46.54100036621094,
+            "distance_m": 70.00599670410156,
+            "floor_collisions": 15415,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 51,
+            "label": "Escalera_Techo_Pie",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -5.449999809265137,
+                2.940000057220459,
+                -6.199999809265137
+            ],
+            "position_unity": [
+                -5.1529998779296875,
+                2.9600000381469727,
+                -6.191999912261963
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 48.38199996948242,
+            "distance_m": 71.1050033569336,
+            "floor_collisions": 16006,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 236,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 52,
+            "label": "Escalera_Techo_Media",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -6.179999828338623,
+                4.449999809265137,
+                -6.199999809265137
+            ],
+            "position_unity": [
+                -5.965000152587891,
+                4.116000175476074,
+                -6.197999954223633
+            ],
+            "horizontal_error_m": 0.2150000035762787,
+            "vertical_error_m": 0.33399999141693115,
+            "reached": true,
+            "elapsed_s": 48.888999938964844,
+            "distance_m": 72.7770004272461,
+            "floor_collisions": 16105,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 300,
+            "last_hit": "Esc_Techo_Rampa_Collider"
+        },
+        {
+            "step_index": 53,
+            "label": "Cubierta_Desembarco",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -6.679999828338623,
+                5.960000038146973,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -6.415999889373779,
+                5.617000102996826,
+                -6.13700008392334
+            ],
+            "horizontal_error_m": 0.2669999897480011,
+            "vertical_error_m": 0.34299999475479126,
+            "reached": true,
+            "elapsed_s": 49.17300033569336,
+            "distance_m": 74.34500122070313,
+            "floor_collisions": 16105,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 372,
+            "last_hit": "Esc_Techo_Rampa_Collider"
+        },
+        {
+            "step_index": 54,
+            "label": "Cubierta_Salida_Escotilla",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -6.679999828338623,
+                5.960000038146973,
+                -5.199999809265137
+            ],
+            "position_unity": [
+                -6.436999797821045,
+                5.775000095367432,
+                -6.098999977111816
+            ],
+            "horizontal_error_m": 0.9309999942779541,
+            "vertical_error_m": 0.1850000023841858,
+            "reached": false,
+            "elapsed_s": 51.57500076293945,
+            "distance_m": 74.52200317382813,
+            "floor_collisions": 16105,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 3556,
+            "last_hit": "Escotilla_Techo_Marco"
+        },
+        {
+            "step_index": 55,
+            "label": "Cubierta_Tecnica",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -6.949999809265137,
+                5.960000038146973,
+                -4.400000095367432
+            ],
+            "position_unity": [
+                -6.436999797821045,
+                5.775000095367432,
+                -6.098999977111816
+            ],
+            "horizontal_error_m": 1.774999976158142,
+            "vertical_error_m": 0.1850000023841858,
+            "reached": false,
+            "elapsed_s": 52.7760009765625,
+            "distance_m": 74.52200317382813,
+            "floor_collisions": 16105,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5200,
+            "last_hit": "Escotilla_Techo_Marco"
+        },
+        {
+            "step_index": 56,
+            "label": "Cubierta_PV_Inspeccion",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -5.199999809265137,
+                5.960000038146973,
+                -4.400000095367432
+            ],
+            "position_unity": [
+                -5.375999927520752,
+                5.9019999504089355,
+                -4.639999866485596
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.057999998331069946,
+            "reached": true,
+            "elapsed_s": 53.904998779296875,
+            "distance_m": 76.51100158691406,
+            "floor_collisions": 16451,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5229,
+            "last_hit": "Terraza_Piso_Antideslizante"
+        },
+        {
+            "step_index": 57,
+            "label": "Cubierta_HVAC_Aproximacion",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -4.199999809265137,
+                5.960000038146973,
+                -5.599999904632568
+            ],
+            "position_unity": [
+                -4.420000076293945,
+                5.929999828338623,
+                -5.400000095367432
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.029999999329447746,
+            "reached": true,
+            "elapsed_s": 54.694000244140625,
+            "distance_m": 77.7760009765625,
+            "floor_collisions": 16717,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5229,
+            "last_hit": "Terraza_Piso_Antideslizante"
+        },
+        {
+            "step_index": 58,
+            "label": "Cubierta_HVAC_Pre",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -4.199999809265137,
+                5.960000038146973,
+                -6.949999809265137
+            ],
+            "position_unity": [
+                -4.241000175476074,
+                5.900000095367432,
+                -6.6539998054504395
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 55.486000061035156,
+            "distance_m": 79.0479965209961,
+            "floor_collisions": 17009,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5229,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 59,
+            "label": "Cubierta_HVAC_Entrada",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -5.349999904632568,
+                5.960000038146973,
+                -7.099999904632568
+            ],
+            "position_unity": [
+                -5.071000099182129,
+                5.900000095367432,
+                -6.991000175476074
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 56.047000885009766,
+            "distance_m": 79.9469985961914,
+            "floor_collisions": 17207,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5229,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 60,
+            "label": "Cubierta_HVAC_Pasillo_Oeste",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -5.349999904632568,
+                5.960000038146973,
+                -8.0
+            ],
+            "position_unity": [
+                -5.284999847412109,
+                5.900000095367432,
+                -7.710000038146973
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 56.52399826049805,
+            "distance_m": 80.7030029296875,
+            "floor_collisions": 17383,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5263,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 61,
+            "label": "Cubierta_HVAC_Pasillo_Este",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -2.549999952316284,
+                5.960000038146973,
+                -8.0
+            ],
+            "position_unity": [
+                -5.239999771118164,
+                5.900000095367432,
+                -7.7270002365112305
+            ],
+            "horizontal_error_m": 2.7039999961853027,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": false,
+            "elapsed_s": 57.724998474121094,
+            "distance_m": 80.75399780273438,
+            "floor_collisions": 17809,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5678,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 62,
+            "label": "Cubierta_HVAC_Retorno_Oeste",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -5.349999904632568,
+                5.960000038146973,
+                -8.0
+            ],
+            "position_unity": [
+                -5.239999771118164,
+                5.900000095367432,
+                -7.7270002365112305
+            ],
+            "horizontal_error_m": 0.2939999997615814,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 57.72800064086914,
+            "distance_m": 80.75399780273438,
+            "floor_collisions": 17810,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5679,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 63,
+            "label": "Cubierta_HVAC_Salida",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -5.349999904632568,
+                5.960000038146973,
+                -7.099999904632568
+            ],
+            "position_unity": [
+                -5.291999816894531,
+                5.900000095367432,
+                -7.392000198364258
+            ],
+            "horizontal_error_m": 0.2980000078678131,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 57.944000244140625,
+            "distance_m": 81.09700012207031,
+            "floor_collisions": 17881,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5680,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 64,
+            "label": "Cubierta_Retorno_Pre",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -4.199999809265137,
+                5.960000038146973,
+                -6.949999809265137
+            ],
+            "position_unity": [
+                -4.489999771118164,
+                5.900000095367432,
+                -7.02400016784668
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 58.547000885009766,
+            "distance_m": 82.01599884033203,
+            "floor_collisions": 18080,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5756,
+            "last_hit": "COL_Cubierta_Pend_Seg_Oeste"
+        },
+        {
+            "step_index": 65,
+            "label": "Cubierta_Retorno_Oeste",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -4.199999809265137,
+                5.960000038146973,
+                -5.199999809265137
+            ],
+            "position_unity": [
+                -4.244999885559082,
+                5.929999828338623,
+                -5.493000030517578
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.029999999329447746,
+            "reached": true,
+            "elapsed_s": 59.516998291015625,
+            "distance_m": 83.572998046875,
+            "floor_collisions": 18429,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5756,
+            "last_hit": "Terraza_Piso_Antideslizante"
+        },
+        {
+            "step_index": 66,
+            "label": "Cubierta_Retorno_Escotilla",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -6.679999828338623,
+                5.960000038146973,
+                -5.199999809265137
+            ],
+            "position_unity": [
+                -6.382999897003174,
+                5.900000095367432,
+                -5.234000205993652
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 60.8650016784668,
+            "distance_m": 85.73500061035156,
+            "floor_collisions": 18942,
+            "stair_collisions": 678,
+            "wall_collisions": 2516,
+            "obstacle_collisions": 5756,
+            "last_hit": "COL_Cubierta_Pend_Seg_Sur"
+        },
+        {
+            "step_index": 67,
+            "label": "Cubierta_Entrada_Escotilla",
+            "detected_zone": "Cubierta Tecnica",
+            "target_unity": [
+                -6.679999828338623,
+                5.960000038146973,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -6.4730000495910645,
+                6.038000106811523,
+                -5.883999824523926
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.07800000160932541,
+            "reached": true,
+            "elapsed_s": 61.347999572753906,
+            "distance_m": 86.47899627685547,
+            "floor_collisions": 19083,
+            "stair_collisions": 678,
+            "wall_collisions": 2608,
+            "obstacle_collisions": 5766,
+            "last_hit": "Escotilla_Techo_Marco"
+        },
+        {
+            "step_index": 68,
+            "label": "Descenso_Techo_Media",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -6.179999828338623,
+                4.449999809265137,
+                -6.199999809265137
+            ],
+            "position_unity": [
+                -6.164999961853027,
+                4.7870001792907715,
+                -6.199999809265137
+            ],
+            "horizontal_error_m": 0.014999999664723873,
+            "vertical_error_m": 0.3370000123977661,
+            "reached": true,
+            "elapsed_s": 62.11600112915039,
+            "distance_m": 89.58499908447266,
+            "floor_collisions": 19119,
+            "stair_collisions": 678,
+            "wall_collisions": 2608,
+            "obstacle_collisions": 5933,
+            "last_hit": "Esc_Techo_Rampa_Collider"
+        },
+        {
+            "step_index": 69,
+            "label": "Descenso_Escalera_Techo",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -4.349999904632568,
+                2.940000057220459,
+                -6.199999809265137
+            ],
+            "position_unity": [
+                -4.644999980926514,
+                2.9600000381469727,
+                -6.202000141143799
+            ],
+            "horizontal_error_m": 0.29499998688697815,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 63.066001892089844,
+            "distance_m": 92.46600341796875,
+            "floor_collisions": 19325,
+            "stair_collisions": 678,
+            "wall_collisions": 2608,
+            "obstacle_collisions": 6030,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 70,
+            "label": "Corredor_P2_Escalera_Norte",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -7.349999904632568,
+                2.940000057220459,
+                -6.099999904632568
+            ],
+            "position_unity": [
+                -7.053999900817871,
+                2.9600000381469727,
+                -6.109000205993652
+            ],
+            "horizontal_error_m": 0.29600000381469727,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 65.73200225830078,
+            "distance_m": 94.89099884033203,
+            "floor_collisions": 20222,
+            "stair_collisions": 678,
+            "wall_collisions": 2608,
+            "obstacle_collisions": 6030,
+            "last_hit": "P2_Piso_P2_Distribuidor_Norte"
+        },
+        {
+            "step_index": 71,
+            "label": "Corredor_P2_Escalera",
+            "detected_zone": "Corredor Superior",
+            "target_unity": [
+                -7.349999904632568,
+                2.940000057220459,
+                -5.21999979019165
+            ],
+            "position_unity": [
+                -7.258999824523926,
+                2.9600000381469727,
+                -5.502999782562256
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 66.13300323486328,
+            "distance_m": 95.53299713134766,
+            "floor_collisions": 20339,
+            "stair_collisions": 678,
+            "wall_collisions": 2608,
+            "obstacle_collisions": 6030,
+            "last_hit": "P2_Piso_P2_Llegada_Escalera"
+        },
+        {
+            "step_index": 72,
+            "label": "Descenso_Escalera",
+            "detected_zone": "Primera Planta",
+            "target_unity": [
+                -2.75,
+                0.07999999821186066,
+                -5.21999979019165
+            ],
+            "position_unity": [
+                -3.046999931335449,
+                0.19599999487400055,
+                -5.230000019073486
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.11599999666213989,
+            "reached": true,
+            "elapsed_s": 68.81900024414063,
+            "distance_m": 100.86100006103516,
+            "floor_collisions": 20484,
+            "stair_collisions": 1205,
+            "wall_collisions": 2608,
+            "obstacle_collisions": 6100,
+            "last_hit": "P1_Esc_Peldano_01"
+        },
+        {
+            "step_index": 73,
+            "label": "Salida_Distribuidor",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -2.5999999046325684,
+                0.07999999821186066,
+                -4.199999809265137
+            ],
+            "position_unity": [
+                -2.6740000247955322,
+                0.05999999865889549,
+                -4.489999771118164
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 69.38700103759766,
+            "distance_m": 101.76399993896484,
+            "floor_collisions": 20591,
+            "stair_collisions": 1278,
+            "wall_collisions": 2749,
+            "obstacle_collisions": 6100,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 74,
+            "label": "Salida_Sala_Este",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -3.0,
+                0.07999999821186066,
+                -2.049999952316284
+            ],
+            "position_unity": [
+                -2.9600000381469727,
+                0.05999999865889549,
+                -2.3440001010894775
+            ],
+            "horizontal_error_m": 0.296999990940094,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 70.74099731445313,
+            "distance_m": 103.92900085449219,
+            "floor_collisions": 21032,
+            "stair_collisions": 1278,
+            "wall_collisions": 2749,
+            "obstacle_collisions": 6100,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 75,
+            "label": "Salida_Sala_Puerta",
+            "detected_zone": "Sala",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07999999821186066,
+                -2.049999952316284
+            ],
+            "position_unity": [
+                -1.4119999408721924,
+                0.05999999865889549,
+                -2.0950000286102295
+            ],
+            "horizontal_error_m": 0.29600000381469727,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 71.7229995727539,
+            "distance_m": 105.5,
+            "floor_collisions": 21378,
+            "stair_collisions": 1278,
+            "wall_collisions": 2749,
+            "obstacle_collisions": 6100,
+            "last_hit": "P1_Piso_P1_Sala"
+        },
+        {
+            "step_index": 76,
+            "label": "Salida_Acceso_Peatonal",
+            "detected_zone": "Acceso Peatonal",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07999999821186066,
+                -0.8999999761581421
+            ],
+            "position_unity": [
+                -1.1799999475479126,
+                0.05999999865889549,
+                -1.194000005722046
+            ],
+            "horizontal_error_m": 0.30000001192092896,
+            "vertical_error_m": 0.019999999552965164,
+            "reached": true,
+            "elapsed_s": 72.31199645996094,
+            "distance_m": 106.43800354003906,
+            "floor_collisions": 21572,
+            "stair_collisions": 1278,
+            "wall_collisions": 2781,
+            "obstacle_collisions": 6100,
+            "last_hit": "P1_Piso_P1_Acceso_Peatonal"
+        },
+        {
+            "step_index": 77,
+            "label": "Salida_Exterior",
+            "detected_zone": "Exterior / Contexto Urbano",
+            "target_unity": [
+                -1.1200000047683716,
+                0.07999999821186066,
+                1.399999976158142
+            ],
+            "position_unity": [
+                -1.1269999742507935,
+                0.019999999552965164,
+                1.1009999513626099
+            ],
+            "horizontal_error_m": 0.29899999499320984,
+            "vertical_error_m": 0.05999999865889549,
+            "reached": true,
+            "elapsed_s": 73.74700164794922,
+            "distance_m": 108.74099731445313,
+            "floor_collisions": 22087,
+            "stair_collisions": 1278,
+            "wall_collisions": 2781,
+            "obstacle_collisions": 6100,
+            "last_hit": "Anden_Frontal"
+        }
+    ]
+}

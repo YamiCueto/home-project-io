@@ -123,7 +123,6 @@ namespace HomeProject.Infrastructure
                 HashSet<GameObject> seen = new HashSet<GameObject>();
                 CollectGroup(root.transform.Find(HomeProjectConstants.GroupFurniture), seen);
                 CollectGroup(root.transform.Find(HomeProjectConstants.GroupVehicles), seen);
-                CollectGroup(root.transform.Find(HomeProjectConstants.GroupInstallations), seen);
                 CollectByName(root.transform.Find(HomeProjectConstants.GroupArchitecture), seen);
                 CollectByName(root.transform.Find(HomeProjectConstants.GroupUrbanContext), seen);
             }

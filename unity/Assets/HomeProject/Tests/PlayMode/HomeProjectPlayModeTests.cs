@@ -96,6 +96,7 @@ namespace HomeProject.Tests.PlayMode
             Application.runInBackground = true;
             InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
             Keyboard kb = InputSystem.AddDevice<Keyboard>();
+            InputSystem.EnableDevice(kb);
             kb.MakeCurrent();
             yield return null;
             yield return null;
@@ -225,7 +226,10 @@ namespace HomeProject.Tests.PlayMode
             NavigationTraceReport traceReport = agent.BuildReport();
             string tracePath = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_3_NAVIGATION_TRACE.json"));
             Directory.CreateDirectory(Path.GetDirectoryName(tracePath));
-            File.WriteAllText(tracePath, JsonUtility.ToJson(traceReport, true));
+            string traceJson = JsonUtility.ToJson(traceReport, true);
+            File.WriteAllText(tracePath, traceJson);
+            string tracePath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_NAVIGATION_TRACE.json"));
+            File.WriteAllText(tracePath4, traceJson);
 
             hud.GetPerformanceSummary(out float avgFps, out float avgFrameMs, out float p95Ms, out float p99Ms, out float onePercentLow);
             Hito083PerformanceReport perf = new Hito083PerformanceReport
@@ -239,7 +243,10 @@ namespace HomeProject.Tests.PlayMode
                 one_percent_low_fps = Mathf.Round(onePercentLow * 10f) / 10f
             };
             string perfPath = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_3_PERFORMANCE.json"));
-            File.WriteAllText(perfPath, JsonUtility.ToJson(perf, true));
+            string perfJson = JsonUtility.ToJson(perf, true);
+            File.WriteAllText(perfPath, perfJson);
+            string perfPath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_PERFORMANCE.json"));
+            File.WriteAllText(perfPath4, perfJson);
 
             Assert.AreEqual(0, traceReport.teleport_count, "Teleports prohibited during autonomous tour.");
             Assert.IsTrue(traceReport.exterior_entry_passed, "Exterior pedestrian entry failed.");
@@ -328,6 +335,106 @@ namespace HomeProject.Tests.PlayMode
                 Assert.IsNotNull(col, "Missing collider on guardrail: " + guardrailNames[i]);
                 Assert.IsTrue(col.enabled, "Collider disabled on guardrail: " + guardrailNames[i]);
             }
+        }
+
+        [UnityTest]
+        public IEnumerator Hito0834SolarTerrazaAndHvacInspection()
+        {
+            yield return LoadMainScene();
+
+            ArchitecturalInspectionMode inspection = UnityEngine.Object.FindAnyObjectByType<ArchitecturalInspectionMode>();
+            ResidentialFirstPersonController player = UnityEngine.Object.FindAnyObjectByType<ResidentialFirstPersonController>();
+            Assert.IsNotNull(inspection);
+            Assert.IsNotNull(player);
+            Assert.AreEqual(InspectionMode.ArchitectureOnly, inspection.CurrentMode);
+
+            string[] archOnlyVisible =
+            {
+                "Pergola_Columna_0_0", "Solar_Panel_01", "Solar_Panel_14",
+                "Pantalla_HVAC_Sur_Lama_0", "Meson_Terraza_Fijo", "Lavaplatos_Terraza_Poceta",
+                "HVAC_Outdoor_AC_P1_01", "HVAC_Outdoor_AC_P1_02", "HVAC_Outdoor_AC_P2_01", "HVAC_Outdoor_AC_P2_02", "HVAC_Outdoor_AC_P2_03",
+                "HVAC_Indoor_AC_P1_01", "HVAC_Indoor_AC_P1_02", "HVAC_Indoor_AC_P2_01", "HVAC_Indoor_AC_P2_02", "HVAC_Indoor_AC_P2_03",
+                "Inst_Inversor_Hibrido", "Inst_Banco_Baterias", "Inst_Tablero_Electrico"
+            };
+            for (int i = 0; i < archOnlyVisible.Length; i++)
+            {
+                GameObject go = GameObject.Find(archOnlyVisible[i]);
+                Assert.IsNotNull(go, "Missing permanent object: " + archOnlyVisible[i]);
+                Renderer r = go.GetComponent<Renderer>();
+                Assert.IsNotNull(r, "Missing renderer on: " + archOnlyVisible[i]);
+                Assert.IsTrue(r.enabled, "Must stay visible in ArchitectureOnly: " + archOnlyVisible[i]);
+            }
+
+            string[] furnHiddenInArch = { "Parrilla_Roof_Grill_Base", "Mesa_Terraza_Comedor_Top", "Sofa_Terraza_Base" };
+            for (int i = 0; i < furnHiddenInArch.Length; i++)
+            {
+                GameObject go = GameObject.Find(furnHiddenInArch[i]);
+                Assert.IsNotNull(go, "Missing terrace furniture: " + furnHiddenInArch[i]);
+                Assert.IsFalse(go.GetComponent<Renderer>().enabled, "Must be hidden in ArchitectureOnly: " + furnHiddenInArch[i]);
+            }
+
+            string renderDir = Path.GetFullPath(Path.Combine(Application.dataPath, "../../renders/hito_08_3_4"));
+            Directory.CreateDirectory(renderDir);
+
+            player.TeleportTo(new Vector3(-4.70f, 5.96f, -2.50f), 315f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_TERRAZA_ARCHITECTURE_ONLY.png"));
+
+            Assert.IsTrue(inspection.SetMode(InspectionMode.FullFurnished));
+            for (int i = 0; i < furnHiddenInArch.Length; i++)
+            {
+                Assert.IsTrue(GameObject.Find(furnHiddenInArch[i]).GetComponent<Renderer>().enabled, "Must be visible in FullFurnished: " + furnHiddenInArch[i]);
+            }
+
+            player.TeleportTo(new Vector3(-4.70f, 5.96f, -2.50f), 315f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_ROOF_GRILL_EQUIPPED.png"));
+
+            player.TeleportTo(new Vector3(-2.60f, 5.96f, -1.00f), 340f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_PERGOLA_UNDERSIDE.png"));
+
+            player.TeleportTo(new Vector3(-5.25f, 5.96f, -8.00f), 90f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_HVAC_CONDENSERS.png"));
+
+            player.TeleportTo(new Vector3(-5.20f, 5.96f, -5.60f), 35f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_HVAC_SCREEN.png"));
+
+            player.TeleportTo(new Vector3(-5.80f, 0.08f, -8.80f), 90f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_INVERTER_BATTERIES.png"));
+
+            player.TeleportTo(new Vector3(-2.40f, 0.08f, -3.20f), 270f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_EVAP_AC_P1_01.png"));
+
+            player.TeleportTo(new Vector3(-2.20f, 0.08f, -8.80f), 270f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_EVAP_AC_P1_02.png"));
+
+            player.TeleportTo(new Vector3(-2.40f, 2.94f, -2.60f), 270f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_EVAP_AC_P2_01.png"));
+
+            player.TeleportTo(new Vector3(-1.80f, 2.94f, -8.20f), 270f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_EVAP_AC_P2_02.png"));
+
+            player.TeleportTo(new Vector3(-5.80f, 2.94f, -8.00f), 90f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_EVAP_AC_P2_03.png"));
+
+            player.TeleportTo(new Vector3(-5.00f, 5.96f, -7.20f), 0f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_CONDUITS.png"));
+
+            player.TeleportTo(new Vector3(-4.10f, 2.94f, -6.20f), 270f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_P2_ACCESS.png"));
+
+            Assert.IsTrue(inspection.SetMode(InspectionMode.ArchitectureOnly));
         }
 
         private static void CaptureCameraFrame(Camera cam, string path)

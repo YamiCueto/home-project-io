@@ -1,0 +1,16 @@
+{
+  "solar_panel_count": 14,
+  "solar_kwp": 7.7,
+  "pergola_columns": 12,
+  "pergola_clear_height_m": 2.69,
+  "outdoor_hvac_count": 5,
+  "indoor_hvac_count": 5,
+  "hvac_overlaps": 0,
+  "min_condenser_gap_m": 0.26,
+  "hvac_screen_present": true,
+  "no_shadow_from_hvac_screen": true,
+  "roof_grill_present": true,
+  "inverter_and_batteries_present": true,
+  "retractable_stair_preserved": true,
+  "all_passed": true
+}

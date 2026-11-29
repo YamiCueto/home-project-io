@@ -1,0 +1,12 @@
+{
+    "milestone": "Hito 8.3",
+    "screen_width": 3840,
+    "screen_height": 2160,
+    "warmup_frames": 60,
+    "render_pipeline": "URP 17.6.0 (Forward+, HDR, MSAA 4x, SSAO, Shadows 4096)",
+    "average_fps": 265.79998779296875,
+    "average_frame_time_ms": 3.759999990463257,
+    "p95_frame_time_ms": 4.349999904632568,
+    "p99_frame_time_ms": 4.900000095367432,
+    "one_percent_low_fps": 92.5
+}

@@ -294,6 +294,20 @@ namespace HomeProject.Editor
             {
                 sys.gameObject.AddComponent<HomeProject.Interaction.RetractableAtticStair>();
             }
+            if (sys.GetComponent<HomeProject.SmartHome.SimulationClock>() == null)
+            {
+                sys.gameObject.AddComponent<HomeProject.SmartHome.SimulationClock>();
+            }
+            HomeProject.SmartHome.SmartHomeController shc = sys.GetComponent<HomeProject.SmartHome.SmartHomeController>();
+            if (shc == null)
+            {
+                shc = sys.gameObject.AddComponent<HomeProject.SmartHome.SmartHomeController>();
+            }
+            shc.EnsureInitialized();
+            string catalogDocsPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath, "../../docs/SMART_DEVICE_CATALOG.json"));
+            HomeProject.SmartHome.SmartHomeController.WriteDeviceCatalogJson(catalogDocsPath);
+            string catalogValPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath, "../../validation/SMART_DEVICE_CATALOG.json"));
+            HomeProject.SmartHome.SmartHomeController.WriteDeviceCatalogJson(catalogValPath);
 
             Transform hud = GetOrCreateChild(systemsRoot.transform, "ResidentialHud");
             if (hud.GetComponent<ResidentialHudController>() == null)

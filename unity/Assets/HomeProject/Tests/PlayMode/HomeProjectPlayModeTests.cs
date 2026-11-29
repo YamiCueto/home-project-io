@@ -4,6 +4,7 @@ using System.IO;
 using HomeProject.Core;
 using HomeProject.Infrastructure;
 using HomeProject.Interaction;
+using HomeProject.SmartHome;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -100,14 +101,12 @@ namespace HomeProject.Tests.PlayMode
             kb.MakeCurrent();
             yield return null;
             yield return null;
-            InputSystem.QueueStateEvent(kb, new KeyboardState());
+            InputState.Change(kb, new KeyboardState());
             yield return null;
-            InputSystem.QueueStateEvent(kb, new KeyboardState(key));
-            yield return null;
-            yield return null;
+            InputState.Change(kb, new KeyboardState(key));
             yield return null;
             yield return null;
-            InputSystem.QueueStateEvent(kb, new KeyboardState());
+            InputState.Change(kb, new KeyboardState());
             yield return null;
             InputSystem.RemoveDevice(kb);
         }
@@ -230,6 +229,8 @@ namespace HomeProject.Tests.PlayMode
             File.WriteAllText(tracePath, traceJson);
             string tracePath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_NAVIGATION_TRACE.json"));
             File.WriteAllText(tracePath4, traceJson);
+            string tracePath842 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_4_2_NAVIGATION_TRACE.json"));
+            File.WriteAllText(tracePath842, traceJson);
 
             hud.GetPerformanceSummary(out float avgFps, out float avgFrameMs, out float p95Ms, out float p99Ms, out float onePercentLow);
             Hito083PerformanceReport perf = new Hito083PerformanceReport
@@ -247,6 +248,8 @@ namespace HomeProject.Tests.PlayMode
             File.WriteAllText(perfPath, perfJson);
             string perfPath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_PERFORMANCE.json"));
             File.WriteAllText(perfPath4, perfJson);
+            string perfPath842 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_4_2_PERFORMANCE.json"));
+            File.WriteAllText(perfPath842, perfJson);
 
             Assert.AreEqual(0, traceReport.teleport_count, "Teleports prohibited during autonomous tour.");
             Assert.IsTrue(traceReport.exterior_entry_passed, "Exterior pedestrian entry failed.");
@@ -435,6 +438,188 @@ namespace HomeProject.Tests.PlayMode
             CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "UNITY_P2_ACCESS.png"));
 
             Assert.IsTrue(inspection.SetMode(InspectionMode.ArchitectureOnly));
+        }
+
+        [UnityTest]
+        public IEnumerator Hito0841And0842SmartLightingClockScenariosAndPersistence()
+        {
+            yield return LoadMainScene();
+
+            SmartHomeController shc = UnityEngine.Object.FindAnyObjectByType<SmartHomeController>();
+            ResidentialFirstPersonController player = UnityEngine.Object.FindAnyObjectByType<ResidentialFirstPersonController>();
+            ResidentialHudController hud = UnityEngine.Object.FindAnyObjectByType<ResidentialHudController>();
+            ArchitecturalInspectionMode inspection = UnityEngine.Object.FindAnyObjectByType<ArchitecturalInspectionMode>();
+            Assert.IsNotNull(shc, "SmartHomeController missing.");
+            Assert.IsNotNull(player);
+            Assert.IsNotNull(hud);
+            Assert.IsNotNull(inspection);
+
+            shc.EnsureInitialized();
+            Assert.AreEqual(19, shc.DeviceRegistry.Count, "Expected 19 lighting circuits in SmartDeviceRegistry.");
+            Assert.AreEqual(19, shc.Switches.Count, "Expected 19 SmartLightSwitch components.");
+
+            ISmartDevice sala = shc.DeviceRegistry.GetById("LIGHT_P1_SALA");
+            ISmartDevice comedor = shc.DeviceRegistry.GetById("LIGHT_P1_COMEDOR");
+            Assert.IsNotNull(sala);
+            Assert.IsNotNull(comedor);
+
+            bool dup = shc.DeviceRegistry.TryRegister(sala, out string dupErr);
+            Assert.IsFalse(dup, "Duplicate device registration must fail.");
+            Assert.IsFalse(string.IsNullOrEmpty(dupErr));
+
+            shc.TurnAllLights(false);
+            Assert.AreEqual(0f, shc.Energy.TotalInstantPowerWatts, 0.01f);
+
+            Assert.IsTrue(shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_SALA")));
+            Assert.IsTrue(sala.IsOn);
+            Assert.IsFalse(comedor.IsOn, "Turning on Sala must not affect Comedor circuit.");
+            Assert.AreEqual(32f, sala.InstantPowerWatts, 0.1f);
+            Assert.AreEqual(32f, shc.Energy.TotalInstantPowerWatts, 0.1f);
+
+            Assert.IsTrue(shc.ExecuteDeviceCommand(SmartDeviceCommand.SetIntensity("LIGHT_P1_SALA", 0.50f)));
+            Assert.AreEqual(16f, sala.InstantPowerWatts, 0.1f);
+            Assert.AreEqual(16f, shc.Energy.TotalInstantPowerWatts, 0.1f);
+
+            Assert.IsTrue(shc.ExecuteDeviceCommand(SmartDeviceCommand.SetColorTemperature("LIGHT_P1_SALA", 4200f)));
+            Assert.AreEqual(4200f, sala.GetStateSnapshot().colorTemperatureKelvin, 1f);
+
+            string renderDir = Path.GetFullPath(Path.Combine(Application.dataPath, "../../renders/hito_08_4_2"));
+            Directory.CreateDirectory(renderDir);
+
+            shc.TurnAllLights(false);
+            shc.Clock.SetPresetDawn();
+            player.TeleportTo(new Vector3(-3.80f, 0.08f, 6.20f), 195f);
+            yield return null;
+            Assert.AreEqual(6.0f, shc.Clock.CurrentHour, 0.05f);
+            Assert.AreEqual(DayPeriod.Dawn, shc.Clock.CurrentPeriod);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "01_FACHADA_AMANECER_0600.png"));
+
+            shc.Clock.SetPresetNoon();
+            yield return null;
+            Assert.AreEqual(12.0f, shc.Clock.CurrentHour, 0.05f);
+            Assert.AreEqual(DayPeriod.Day, shc.Clock.CurrentPeriod);
+            Assert.Greater(shc.Clock.SolarIrradianceFactor, 0.90f);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "02_FACHADA_MEDIODIA_1200.png"));
+
+            shc.Clock.SetPresetDusk();
+            yield return null;
+            Assert.AreEqual(18.0f, shc.Clock.CurrentHour, 0.05f);
+            Assert.AreEqual(DayPeriod.Dusk, shc.Clock.CurrentPeriod);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "03_FACHADA_ATARDECER_1800.png"));
+
+            shc.Clock.SetPresetNight();
+            shc.TurnAllLights(true);
+            yield return null;
+            Assert.AreEqual(22.0f, shc.Clock.CurrentHour, 0.05f);
+            Assert.AreEqual(DayPeriod.Night, shc.Clock.CurrentPeriod);
+            Assert.AreEqual(0f, shc.Clock.SolarIrradianceFactor, 0.01f);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "04_FACHADA_NOCHE_2200.png"));
+
+            inspection.SetMode(InspectionMode.FullFurnished);
+            shc.TurnAllLights(false);
+            player.TeleportTo(new Vector3(-3.60f, 0.08f, -2.30f), 235f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "13_COMPARATIVA_SALA_APAGADA.png"));
+
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.SetIntensity("LIGHT_P1_SALA", 1.0f));
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_SALA"));
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "05_SALA_ILUMINADA.png"));
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "14_COMPARATIVA_SALA_ENCENDIDA.png"));
+
+            shc.TurnAllLights(false);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P2_MASTER"));
+            player.TeleportTo(new Vector3(-3.60f, 2.94f, -3.80f), 215f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "06_HAB_PRINCIPAL_ILUMINADA.png"));
+
+            shc.TurnAllLights(false);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P2_HIJA_1"));
+            player.TeleportTo(new Vector3(-3.20f, 2.94f, -7.20f), 230f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "07_HAB_HIJA_1_ILUMINADA.png"));
+
+            shc.TurnAllLights(false);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P2_HIJA_2"));
+            player.TeleportTo(new Vector3(-4.60f, 2.94f, -7.20f), 135f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "08_HAB_HIJA_2_ILUMINADA.png"));
+
+            shc.TurnAllLights(false);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_HUESPEDES"));
+            player.TeleportTo(new Vector3(-3.20f, 0.08f, -8.50f), 225f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "09_HAB_HUESPEDES_ILUMINADA.png"));
+
+            shc.TurnAllLights(false);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_P2_ESCALERA"));
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P2_CORREDOR"));
+            player.TeleportTo(new Vector3(-6.20f, 2.94f, -6.10f), 90f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "10_ESCALERA_CORREDOR_NOCTURNO.png"));
+
+            shc.TurnAllLights(false);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P3_ROOF_GRILL"));
+            player.TeleportTo(new Vector3(-4.70f, 5.96f, -2.50f), 315f);
+            yield return null;
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "11_ROOF_GRILL_ILUMINADO.png"));
+
+            shc.TurnAllLights(false);
+            player.TeleportTo(new Vector3(-2.05f, 0.08f, -2.50f), 0f);
+            yield return null;
+            yield return null;
+            Assert.IsNotNull(player.LastHoveredSwitch, "Expected player to hover Switch_P1_Sala.");
+            Assert.IsTrue(hud.GetActiveHoverPrompt().Contains("Interruptor"), "HUD must identify hovered SmartLightSwitch.");
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "12_INTERACCION_INTERRUPTOR.png"));
+
+            yield return PressSyntheticKey(Key.E);
+            Assert.IsTrue(sala.IsOn, "Pressing E on Switch_P1_Sala must turn on LIGHT_P1_SALA.");
+
+            shc.ActivateScenarioArrival();
+            player.TeleportTo(new Vector3(-3.50f, 0.08f, -2.40f), 230f);
+            yield return null;
+            Assert.IsTrue(shc.DeviceRegistry.GetById("LIGHT_P1_ACCESO").IsOn);
+            Assert.IsTrue(shc.DeviceRegistry.GetById("LIGHT_P1_HALL").IsOn);
+            Assert.IsTrue(shc.DeviceRegistry.GetById("LIGHT_P1_SALA").IsOn);
+            Assert.IsFalse(shc.DeviceRegistry.GetById("LIGHT_P2_MASTER").IsOn);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "15_ESCENARIO_LLEGADA_CASA.png"));
+
+            shc.ActivateScenarioNightMode();
+            player.TeleportTo(new Vector3(-6.20f, 2.94f, -6.10f), 90f);
+            yield return null;
+            Assert.IsFalse(shc.DeviceRegistry.GetById("LIGHT_P1_SALA").IsOn);
+            Assert.IsTrue(shc.DeviceRegistry.GetById("LIGHT_P1_P2_ESCALERA").IsOn);
+            Assert.AreEqual(0.25f, shc.DeviceRegistry.GetById("LIGHT_P1_P2_ESCALERA").GetStateSnapshot().intensity, 0.02f);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "16_ESCENARIO_MODO_NOCHE.png"));
+
+            shc.ActivateScenarioAwayMode();
+            player.TeleportTo(new Vector3(-3.50f, 0.08f, -2.40f), 230f);
+            yield return null;
+            Assert.AreEqual(0, shc.Energy.ActiveDeviceCount);
+            Assert.AreEqual(0f, shc.Energy.TotalInstantPowerWatts, 0.01f);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "17_ESCENARIO_MODO_AUSENCIA.png"));
+
+            shc.ActivateScenarioFamilyGathering();
+            player.TeleportTo(new Vector3(-4.70f, 5.96f, -2.50f), 315f);
+            yield return null;
+            Assert.IsTrue(shc.DeviceRegistry.GetById("LIGHT_P3_ROOF_GRILL").IsOn);
+            Assert.IsTrue(shc.DeviceRegistry.GetById("LIGHT_P2_CORREDOR").IsOn);
+            CaptureCameraFrame(player.PlayerCamera, Path.Combine(renderDir, "18_ESCENARIO_REUNION_FAMILIAR.png"));
+
+            float savedWatts = shc.Energy.TotalInstantPowerWatts;
+            Assert.IsTrue(shc.SavePersistentState());
+            shc.TurnAllLights(false);
+            shc.Clock.SetPresetNoon();
+            Assert.AreEqual(0f, shc.Energy.TotalInstantPowerWatts, 0.01f);
+
+            Assert.IsTrue(shc.LoadPersistentState());
+            Assert.AreEqual(SmartHomeController.ScenarioFamilyGathering, shc.ActiveScenarioName);
+            Assert.AreEqual(savedWatts, shc.Energy.TotalInstantPowerWatts, 0.1f);
+            Assert.AreEqual(22.0f, shc.Clock.CurrentHour, 0.05f);
+
+            shc.TurnAllLights(false);
+            shc.Clock.SetPresetNoon();
+            inspection.SetMode(InspectionMode.ArchitectureOnly);
         }
 
         private static void CaptureCameraFrame(Camera cam, string path)

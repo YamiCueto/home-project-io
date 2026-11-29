@@ -1,5 +1,5 @@
 {
-  "blend_file": "C:\\Users\\YAMI\\Documents\\projects\\home-project\\models\\HOME_PROJECT_HITO_08_3_4.blend",
+  "blend_file": "C:\\Users\\YAMI\\Documents\\projects\\home-project\\models\\HOME_PROJECT_HITO_08_4_2.blend",
   "objects": [
     {
       "name": "Anden_Frontal",
@@ -8102,6 +8102,899 @@
       "triangles": 12,
       "materials": [
         "MAT_acero_inox"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Acceso_Peatonal",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.12,
+        1.45,
+        2.66
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.12,
+        1.45,
+        2.66
+      ],
+      "world_min_blender": [
+        1.0,
+        1.33,
+        2.64
+      ],
+      "world_max_blender": [
+        1.24,
+        1.57,
+        2.68
+      ],
+      "size_blender": [
+        0.24,
+        0.24,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Bano_Social",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.1,
+        6.4,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.1,
+        6.4,
+        2.67
+      ],
+      "world_min_blender": [
+        0.97,
+        6.27,
+        2.65
+      ],
+      "world_max_blender": [
+        1.23,
+        6.53,
+        2.69
+      ],
+      "size_blender": [
+        0.26,
+        0.26,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Cocina",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        6.75,
+        6.93,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.75,
+        6.93,
+        2.67
+      ],
+      "world_min_blender": [
+        6.575,
+        6.605,
+        2.65
+      ],
+      "world_max_blender": [
+        6.925,
+        7.255,
+        2.69
+      ],
+      "size_blender": [
+        0.35,
+        0.65,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Comedor",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        4.38,
+        6.93,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.38,
+        6.93,
+        2.67
+      ],
+      "world_min_blender": [
+        4.18,
+        6.73,
+        2.65
+      ],
+      "world_max_blender": [
+        4.58,
+        7.13,
+        2.69
+      ],
+      "size_blender": [
+        0.4,
+        0.4,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Garaje",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        6.22,
+        2.4,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.22,
+        2.4,
+        2.67
+      ],
+      "world_min_blender": [
+        6.07,
+        1.95,
+        2.65
+      ],
+      "world_max_blender": [
+        6.37,
+        2.85,
+        2.69
+      ],
+      "size_blender": [
+        0.3,
+        0.9,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Habitacion_Huespedes",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.33,
+        9.62,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.33,
+        9.62,
+        2.67
+      ],
+      "world_min_blender": [
+        2.15,
+        9.44,
+        2.65
+      ],
+      "world_max_blender": [
+        2.51,
+        9.8,
+        2.69
+      ],
+      "size_blender": [
+        0.36,
+        0.36,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Hall_Bienvenida",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.25,
+        2.25,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.25,
+        2.25,
+        2.67
+      ],
+      "world_min_blender": [
+        1.11,
+        2.11,
+        2.65
+      ],
+      "world_max_blender": [
+        1.39,
+        2.39,
+        2.69
+      ],
+      "size_blender": [
+        0.28,
+        0.28,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Lavanderia_Patio",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        6.22,
+        9.2,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.22,
+        9.2,
+        2.67
+      ],
+      "world_min_blender": [
+        6.07,
+        8.9,
+        2.65
+      ],
+      "world_max_blender": [
+        6.37,
+        9.5,
+        2.69
+      ],
+      "size_blender": [
+        0.3,
+        0.6,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_P2_Escalera",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        5.0,
+        5.22,
+        4.35
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        5.0,
+        5.22,
+        4.35
+      ],
+      "world_min_blender": [
+        4.86,
+        5.08,
+        4.325
+      ],
+      "world_max_blender": [
+        5.14,
+        5.36,
+        4.375
+      ],
+      "size_blender": [
+        0.28,
+        0.28,
+        0.05
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P1_Sala",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.45,
+        3.35,
+        2.67
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.45,
+        3.35,
+        2.67
+      ],
+      "world_min_blender": [
+        2.225,
+        3.125,
+        2.65
+      ],
+      "world_max_blender": [
+        2.675,
+        3.575,
+        2.69
+      ],
+      "size_blender": [
+        0.45,
+        0.45,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Bano_Compartido",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.1,
+        5.7,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.1,
+        5.7,
+        5.57
+      ],
+      "world_min_blender": [
+        0.97,
+        5.57,
+        5.55
+      ],
+      "world_max_blender": [
+        1.23,
+        5.83,
+        5.59
+      ],
+      "size_blender": [
+        0.26,
+        0.26,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Bano_Principal",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        7.0,
+        2.4,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.0,
+        2.4,
+        5.57
+      ],
+      "world_min_blender": [
+        6.85,
+        2.25,
+        5.55
+      ],
+      "world_max_blender": [
+        7.15,
+        2.55,
+        5.59
+      ],
+      "size_blender": [
+        0.3,
+        0.3,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Corredor_Superior",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        4.2,
+        6.15,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.2,
+        6.15,
+        5.57
+      ],
+      "world_min_blender": [
+        4.04,
+        5.99,
+        5.55
+      ],
+      "world_max_blender": [
+        4.36,
+        6.31,
+        5.59
+      ],
+      "size_blender": [
+        0.32,
+        0.32,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Habitacion_Hija_1",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.05,
+        8.3,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.05,
+        8.3,
+        5.57
+      ],
+      "world_min_blender": [
+        1.87,
+        8.12,
+        5.55
+      ],
+      "world_max_blender": [
+        2.23,
+        8.48,
+        5.59
+      ],
+      "size_blender": [
+        0.36,
+        0.36,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Habitacion_Hija_2",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        5.95,
+        8.3,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        5.95,
+        8.3,
+        5.57
+      ],
+      "world_min_blender": [
+        5.77,
+        8.12,
+        5.55
+      ],
+      "world_max_blender": [
+        6.13,
+        8.48,
+        5.59
+      ],
+      "size_blender": [
+        0.36,
+        0.36,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Habitacion_Principal",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.33,
+        2.4,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.33,
+        2.4,
+        5.57
+      ],
+      "world_min_blender": [
+        2.12,
+        2.19,
+        5.55
+      ],
+      "world_max_blender": [
+        2.54,
+        2.61,
+        5.59
+      ],
+      "size_blender": [
+        0.42,
+        0.42,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P2_Vestier",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        5.32,
+        2.4,
+        5.57
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        5.32,
+        2.4,
+        5.57
+      ],
+      "world_min_blender": [
+        5.18,
+        2.26,
+        5.55
+      ],
+      "world_max_blender": [
+        5.46,
+        2.54,
+        5.59
+      ],
+      "size_blender": [
+        0.28,
+        0.28,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P3_Terraza_Roof_Grill",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.7,
+        3.25,
+        8.58
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.7,
+        3.25,
+        8.58
+      ],
+      "world_min_blender": [
+        2.525,
+        2.8,
+        8.56
+      ],
+      "world_max_blender": [
+        2.875,
+        3.7,
+        8.6
+      ],
+      "size_blender": [
+        0.35,
+        0.9,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Lum_P3_Zona_Tecnica",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.6,
+        7.5,
+        7.18
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.6,
+        7.5,
+        7.18
+      ],
+      "world_min_blender": [
+        2.42,
+        7.43,
+        7.14
+      ],
+      "world_max_blender": [
+        2.78,
+        7.57,
+        7.22
+      ],
+      "size_blender": [
+        0.36,
+        0.14,
+        0.08
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_luminaria_difusor"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -29050,6 +29943,899 @@
       "triangles": 12,
       "materials": [
         "MAT_epdm_junta"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Acceso_Peatonal",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.78,
+        1.63,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.78,
+        1.63,
+        1.2
+      ],
+      "world_min_blender": [
+        1.74,
+        1.615,
+        1.14
+      ],
+      "world_max_blender": [
+        1.82,
+        1.645,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Bano_Social",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.03,
+        6.25,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.03,
+        6.25,
+        1.2
+      ],
+      "world_min_blender": [
+        2.015,
+        6.21,
+        1.14
+      ],
+      "world_max_blender": [
+        2.045,
+        6.29,
+        1.26
+      ],
+      "size_blender": [
+        0.03,
+        0.08,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Cocina",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        5.98,
+        8.03,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        5.98,
+        8.03,
+        1.2
+      ],
+      "world_min_blender": [
+        5.94,
+        8.015,
+        1.14
+      ],
+      "world_max_blender": [
+        6.02,
+        8.045,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Comedor",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.35,
+        5.75,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.35,
+        5.75,
+        1.2
+      ],
+      "world_min_blender": [
+        3.31,
+        5.735,
+        1.14
+      ],
+      "world_max_blender": [
+        3.39,
+        5.765,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Escalera",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.05,
+        4.82,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.05,
+        4.82,
+        1.2
+      ],
+      "world_min_blender": [
+        3.035,
+        4.78,
+        1.14
+      ],
+      "world_max_blender": [
+        3.065,
+        4.86,
+        1.26
+      ],
+      "size_blender": [
+        0.03,
+        0.08,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Garaje",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        4.62,
+        3.42,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.62,
+        3.42,
+        1.2
+      ],
+      "world_min_blender": [
+        4.605,
+        3.38,
+        1.14
+      ],
+      "world_max_blender": [
+        4.635,
+        3.46,
+        1.26
+      ],
+      "size_blender": [
+        0.03,
+        0.08,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Habitacion_Huespedes",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.25,
+        8.17,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.25,
+        8.17,
+        1.2
+      ],
+      "world_min_blender": [
+        3.21,
+        8.155,
+        1.14
+      ],
+      "world_max_blender": [
+        3.29,
+        8.185,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Hall_Bienvenida",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.78,
+        1.77,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.78,
+        1.77,
+        1.2
+      ],
+      "world_min_blender": [
+        1.74,
+        1.755,
+        1.14
+      ],
+      "world_max_blender": [
+        1.82,
+        1.785,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Lavanderia_Patio",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        6.02,
+        8.17,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.02,
+        8.17,
+        1.2
+      ],
+      "world_min_blender": [
+        5.98,
+        8.155,
+        1.14
+      ],
+      "world_max_blender": [
+        6.06,
+        8.185,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P1_Sala",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.05,
+        1.77,
+        1.2
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.05,
+        1.77,
+        1.2
+      ],
+      "world_min_blender": [
+        2.01,
+        1.755,
+        1.14
+      ],
+      "world_max_blender": [
+        2.09,
+        1.785,
+        1.26
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Bano_Compartido",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.03,
+        5.42,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.03,
+        5.42,
+        4.1
+      ],
+      "world_min_blender": [
+        2.015,
+        5.38,
+        4.04
+      ],
+      "world_max_blender": [
+        2.045,
+        5.46,
+        4.16
+      ],
+      "size_blender": [
+        0.03,
+        0.08,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Bano_Principal",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        6.17,
+        3.6,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.17,
+        3.6,
+        4.1
+      ],
+      "world_min_blender": [
+        6.155,
+        3.56,
+        4.04
+      ],
+      "world_max_blender": [
+        6.185,
+        3.64,
+        4.16
+      ],
+      "size_blender": [
+        0.03,
+        0.08,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Corredor_Superior",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.98,
+        6.63,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.98,
+        6.63,
+        4.1
+      ],
+      "world_min_blender": [
+        3.94,
+        6.615,
+        4.04
+      ],
+      "world_max_blender": [
+        4.02,
+        6.645,
+        4.16
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Habitacion_Hija_1",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.75,
+        6.77,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.75,
+        6.77,
+        4.1
+      ],
+      "world_min_blender": [
+        2.71,
+        6.755,
+        4.04
+      ],
+      "world_max_blender": [
+        2.79,
+        6.785,
+        4.16
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Habitacion_Hija_2",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        5.2,
+        6.77,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        5.2,
+        6.77,
+        4.1
+      ],
+      "world_min_blender": [
+        5.16,
+        6.755,
+        4.04
+      ],
+      "world_max_blender": [
+        5.24,
+        6.785,
+        4.16
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Habitacion_Principal",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.2,
+        4.63,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.2,
+        4.63,
+        4.1
+      ],
+      "world_min_blender": [
+        3.16,
+        4.615,
+        4.04
+      ],
+      "world_max_blender": [
+        3.24,
+        4.645,
+        4.16
+      ],
+      "size_blender": [
+        0.08,
+        0.03,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P2_Vestier",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        4.62,
+        3.7,
+        4.1
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.62,
+        3.7,
+        4.1
+      ],
+      "world_min_blender": [
+        4.605,
+        3.66,
+        4.04
+      ],
+      "world_max_blender": [
+        4.635,
+        3.74,
+        4.16
+      ],
+      "size_blender": [
+        0.03,
+        0.08,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P3_Terraza_Roof_Grill",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        5.03,
+        4.9,
+        7.05
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        5.03,
+        4.9,
+        7.05
+      ],
+      "world_min_blender": [
+        4.99,
+        4.88,
+        6.99
+      ],
+      "world_max_blender": [
+        5.07,
+        4.92,
+        7.11
+      ],
+      "size_blender": [
+        0.08,
+        0.04,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Switch_P3_Zona_Tecnica",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        4.88,
+        7.42,
+        7.05
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.88,
+        7.42,
+        7.05
+      ],
+      "world_min_blender": [
+        4.84,
+        7.4,
+        6.99
+      ],
+      "world_max_blender": [
+        4.92,
+        7.44,
+        7.11
+      ],
+      "size_blender": [
+        0.08,
+        0.04,
+        0.12
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_switch_placa"
       ],
       "visible_viewport": true,
       "visible_render": true

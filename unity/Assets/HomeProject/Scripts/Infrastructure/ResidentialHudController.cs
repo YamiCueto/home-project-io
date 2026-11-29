@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using HomeProject.Interaction;
+using HomeProject.SmartHome;
 using UnityEngine;
 
 namespace HomeProject.Infrastructure
@@ -76,6 +77,33 @@ namespace HomeProject.Infrastructure
             onePercentLowFps = slowAvgMs > 0.001f ? 1000f / slowAvgMs : 0f;
         }
 
+        public string GetActiveHoverPrompt()
+        {
+            if (player == null || player.IsOrbitalMode)
+            {
+                return string.Empty;
+            }
+
+            if (player.LastHoveredSwitch != null)
+            {
+                SmartHomeController shc = SmartHomeController.Instance != null ? SmartHomeController.Instance : Object.FindAnyObjectByType<SmartHomeController>();
+                ISmartDevice dev = shc != null ? shc.DeviceRegistry.GetById(player.LastHoveredSwitch.TargetDeviceId) : null;
+                if (dev != null)
+                {
+                    string st = dev.IsOn ? "ENCENDIDO" : "APAGADO";
+                    return "[E] Interruptor: " + dev.DisplayName + " (" + st + " - " + dev.InstantPowerWatts.ToString("F0") + " W)";
+                }
+                return "[E] Interruptor: " + player.LastHoveredSwitch.SwitchId;
+            }
+
+            if (player.LastHoveredDoor != null)
+            {
+                return player.LastHoveredDoor.IsOpen ? "[E] Cerrar puerta" : "[E] Abrir puerta";
+            }
+
+            return string.Empty;
+        }
+
         private void OnGUI()
         {
             if (player == null)
@@ -94,28 +122,69 @@ namespace HomeProject.Infrastructure
                 ? "FULL FURNISHED [M]"
                 : "ARCHITECTURE ONLY [M]";
             string mode = player.IsOrbitalMode ? "Inspeccion Orbital" : (player.IsPaused ? "Pausado" : "Primera Persona");
-            string info = "HOME PROJECT — Recorrido Residencial\n" +
-                          "Modo: " + mode + "\n" +
-                          "Inspeccion: " + inspectionLabel + "\n" +
-                          "Ubicacion: " + player.CurrentZoneName + "\n" +
-                          "Altura: " + player.CurrentElevationY.ToString("F2") + " m\n" +
+
+            SmartHomeController shc = SmartHomeController.Instance != null ? SmartHomeController.Instance : Object.FindAnyObjectByType<SmartHomeController>();
+            string clockStr = shc != null && shc.Clock != null
+                ? shc.Clock.GetFormattedTime() + " (" + shc.Clock.GetPeriodLabel() + ")"
+                : "12:00 (Mediodia)";
+            string powerStr = shc != null && shc.Energy != null
+                ? shc.Energy.TotalInstantPowerWatts.ToString("F0") + " W (" + shc.Energy.ActiveDeviceCount + "/19 circuitos)"
+                : "0 W";
+            string scenarioStr = shc != null ? shc.ActiveScenarioName : "Manual";
+
+            string info = "HOME PROJECT — Nucleo Domotico 8.4\n" +
+                          "Modo: " + mode + " | " + inspectionLabel + "\n" +
+                          "Ubicacion: " + player.CurrentZoneName + " (Y=" + player.CurrentElevationY.ToString("F2") + " m)\n" +
+                          "Reloj Solar: " + clockStr + "\n" +
+                          "Escenario: " + scenarioStr + "\n" +
+                          "Consumo Iluminacion: " + powerStr + "\n" +
                           "Rendimiento: " + CurrentFps.ToString("F0") + " FPS (" + CurrentFrameTimeMs.ToString("F1") + " ms)";
 
-            GUI.Box(new Rect(14, 14, 340, 126), info, boxStyle);
+            GUI.Box(new Rect(14, 14, 390, 148), info, boxStyle);
 
             if (inspection != null && !string.IsNullOrEmpty(inspection.LastBlockedReason))
             {
-                GUI.Box(new Rect(14, 146, 460, 28), inspection.LastBlockedReason, boxStyle);
+                GUI.Box(new Rect(14, 168, 460, 28), inspection.LastBlockedReason, boxStyle);
             }
 
-            if (!player.IsOrbitalMode && player.LastHoveredDoor != null)
+            string hoverPrompt = GetActiveHoverPrompt();
+            if (!string.IsNullOrEmpty(hoverPrompt))
             {
-                string prompt = player.LastHoveredDoor.IsOpen ? "[E] Cerrar puerta" : "[E] Abrir puerta";
-                GUI.Box(new Rect(Screen.width * 0.5f - 85, Screen.height * 0.5f + 24, 170, 28), prompt, boxStyle);
+                GUI.Box(new Rect(Screen.width * 0.5f - 170, Screen.height * 0.5f + 24, 340, 28), hoverPrompt, boxStyle);
             }
 
-            string controls = "WASD: Caminar | Raton: Orientar | E: Puerta | M: Arquitectura/Amoblado | V: Orbital | R: Inicio | Esc: Pausa";
-            GUI.Box(new Rect(14, Screen.height - 42, 740, 28), controls, boxStyle);
+            if (shc != null && (shc.ShowControlPanel || player.IsPaused))
+            {
+                DrawSmartHomePanel(shc, boxStyle);
+            }
+
+            string controls = "WASD: Caminar | E: Puerta/Interruptor | H: Panel Domotico | M: Modo | V: Orbital | R: Inicio | Esc: Pausa";
+            GUI.Box(new Rect(14, Screen.height - 42, 790, 28), controls, boxStyle);
+        }
+
+        private static void DrawSmartHomePanel(SmartHomeController shc, GUIStyle boxStyle)
+        {
+            float px = Screen.width - 334f;
+            float py = 14f;
+            GUI.Box(new Rect(px, py, 320f, 270f), "PANEL DOMOTICO — Hito 8.4.1 / 8.4.2", boxStyle);
+
+            GUI.Label(new Rect(px + 12f, py + 30f, 290f, 20f), "Ciclo Solar (Soledad, Atlantico):");
+            if (GUI.Button(new Rect(px + 12f, py + 52f, 68f, 24f), "06:00")) shc.Clock.SetPresetDawn();
+            if (GUI.Button(new Rect(px + 86f, py + 52f, 68f, 24f), "12:00")) shc.Clock.SetPresetNoon();
+            if (GUI.Button(new Rect(px + 160f, py + 52f, 68f, 24f), "18:00")) shc.Clock.SetPresetDusk();
+            if (GUI.Button(new Rect(px + 234f, py + 52f, 68f, 24f), "22:00")) shc.Clock.SetPresetNight();
+
+            GUI.Label(new Rect(px + 12f, py + 84f, 290f, 20f), "Escenarios Domoticos:");
+            if (GUI.Button(new Rect(px + 12f, py + 106f, 142f, 26f), "Llegada a casa")) shc.ActivateScenarioArrival();
+            if (GUI.Button(new Rect(px + 160f, py + 106f, 142f, 26f), "Modo noche")) shc.ActivateScenarioNightMode();
+            if (GUI.Button(new Rect(px + 12f, py + 138f, 142f, 26f), "Modo ausencia")) shc.ActivateScenarioAwayMode();
+            if (GUI.Button(new Rect(px + 160f, py + 138f, 142f, 26f), "Reunion familiar")) shc.ActivateScenarioFamilyGathering();
+
+            GUI.Label(new Rect(px + 12f, py + 172f, 290f, 20f), "Control Global y Persistencia:");
+            if (GUI.Button(new Rect(px + 12f, py + 194f, 142f, 24f), "Encender Todo")) shc.TurnAllLights(true);
+            if (GUI.Button(new Rect(px + 160f, py + 194f, 142f, 24f), "Apagar Todo")) shc.TurnAllLights(false);
+            if (GUI.Button(new Rect(px + 12f, py + 224f, 142f, 24f), "Guardar Estado")) shc.SavePersistentState();
+            if (GUI.Button(new Rect(px + 160f, py + 224f, 142f, 24f), "Cargar Estado")) shc.LoadPersistentState();
         }
     }
 }

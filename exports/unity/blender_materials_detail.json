@@ -1,177 +1,59 @@
 [
   {
-    "name": "asphalt_02_material_Calle_Frontal",
-    "textures": {
-      "asphalt_02_Diffuse": "asphalt_02_Diffuse.png",
-      "asphalt_02_Displacement": "asphalt_02_Displacement.png",
-      "asphalt_02_nor_gl": "asphalt_02_nor_gl.png",
-      "asphalt_02_Rough": "asphalt_02_Rough.png"
-    },
-    "base_color": [
-      0.8,
-      0.8,
-      0.8,
-      1.0
-    ],
-    "metallic": 0.0,
-    "roughness": 0.5,
-    "ior": 1.5,
-    "alpha": 1.0,
-    "transmission": 0.0,
-    "emission_color": [
-      1.0,
-      1.0,
-      1.0,
-      1.0
-    ],
-    "emission_strength": 0.0
-  },
-  {
-    "name": "asphalt_02_material_Calle_Lateral",
-    "textures": {
-      "asphalt_02_Diffuse": "asphalt_02_Diffuse.png",
-      "asphalt_02_Displacement": "asphalt_02_Displacement.png",
-      "asphalt_02_nor_gl": "asphalt_02_nor_gl.png",
-      "asphalt_02_Rough": "asphalt_02_Rough.png"
-    },
-    "base_color": [
-      0.8,
-      0.8,
-      0.8,
-      1.0
-    ],
-    "metallic": 0.0,
-    "roughness": 0.5,
-    "ior": 1.5,
-    "alpha": 1.0,
-    "transmission": 0.0,
-    "emission_color": [
-      1.0,
-      1.0,
-      1.0,
-      1.0
-    ],
-    "emission_strength": 0.0
-  },
-  {
-    "name": "concrete_pavement_03_material_Anden_Frontal",
-    "textures": {
-      "concrete_pavement_03_Diffuse": "concrete_pavement_03_Diffuse.png",
-      "concrete_pavement_03_Displacement": "concrete_pavement_03_Displacement.png",
-      "concrete_pavement_03_nor_gl": "concrete_pavement_03_nor_gl.png",
-      "concrete_pavement_03_Rough": "concrete_pavement_03_Rough.png"
-    },
-    "base_color": [
-      0.8,
-      0.8,
-      0.8,
-      1.0
-    ],
-    "metallic": 0.0,
-    "roughness": 0.5,
-    "ior": 1.5,
-    "alpha": 1.0,
-    "transmission": 0.0,
-    "emission_color": [
-      1.0,
-      1.0,
-      1.0,
-      1.0
-    ],
-    "emission_strength": 0.0
-  },
-  {
-    "name": "concrete_pavement_03_material_Anden_Lateral",
-    "textures": {
-      "concrete_pavement_03_Diffuse": "concrete_pavement_03_Diffuse.png",
-      "concrete_pavement_03_Displacement": "concrete_pavement_03_Displacement.png",
-      "concrete_pavement_03_nor_gl": "concrete_pavement_03_nor_gl.png",
-      "concrete_pavement_03_Rough": "concrete_pavement_03_Rough.png"
-    },
-    "base_color": [
-      0.8,
-      0.8,
-      0.8,
-      1.0
-    ],
-    "metallic": 0.0,
-    "roughness": 0.5,
-    "ior": 1.5,
-    "alpha": 1.0,
-    "transmission": 0.0,
-    "emission_color": [
-      1.0,
-      1.0,
-      1.0,
-      1.0
-    ],
-    "emission_strength": 0.0
-  },
-  {
-    "name": "dark_wood_material_P1_Mob_Mesa_Comedor_Sobre",
-    "textures": {
-      "dark_wood_Diffuse": "dark_wood_Diffuse.png",
-      "dark_wood_Displacement": "dark_wood_Displacement.png",
-      "dark_wood_nor_gl": "dark_wood_nor_gl.png",
-      "dark_wood_Rough": "dark_wood_Rough.png"
-    },
-    "base_color": [
-      0.8,
-      0.8,
-      0.8,
-      1.0
-    ],
-    "metallic": 0.0,
-    "roughness": 0.5,
-    "ior": 1.5,
-    "alpha": 1.0,
-    "transmission": 0.0,
-    "emission_color": [
-      1.0,
-      1.0,
-      1.0,
-      1.0
-    ],
-    "emission_strength": 0.0
-  },
-  {
-    "name": "dining_chair_02",
-    "textures": {
-      "dining_chair_02_diff.png.001": "dining_chair_02_diff.png",
-      "dining_chair_02_metal.png": "dining_chair_02_metal.png",
-      "dining_chair_02_rough.png.001": "dining_chair_02_rough.png",
-      "dining_chair_02_nor_gl.png.001": "dining_chair_02_nor_gl.png"
-    },
-    "base_color": [
-      0.8,
-      0.8,
-      0.8,
-      1.0
-    ],
-    "metallic": 0.0,
-    "roughness": 0.5,
-    "ior": 1.45,
-    "alpha": 1.0,
-    "transmission": 0.0,
-    "emission_color": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
-    ],
-    "emission_strength": 1.0
-  },
-  {
     "name": "MAT_acero_inox",
     "textures": {},
     "base_color": [
-      0.72,
-      0.74,
-      0.76,
+      0.78,
+      0.8,
+      0.82,
       1.0
     ],
-    "metallic": 0.92,
-    "roughness": 0.25,
+    "metallic": 0.9,
+    "roughness": 0.22,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_acero_tecnico",
+    "textures": {},
+    "base_color": [
+      0.42,
+      0.45,
+      0.48,
+      1.0
+    ],
+    "metallic": 0.75,
+    "roughness": 0.35,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_aluminio",
+    "textures": {},
+    "base_color": [
+      0.76,
+      0.78,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.85,
+    "roughness": 0.22,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -338,6 +220,50 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_celosia_aluminio",
+    "textures": {},
+    "base_color": [
+      0.28,
+      0.3,
+      0.33,
+      1.0
+    ],
+    "metallic": 0.75,
+    "roughness": 0.38,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_ceramica_blanca",
+    "textures": {},
+    "base_color": [
+      0.94,
+      0.94,
+      0.94,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.18,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_ceramica_sanitaria",
     "textures": {},
     "base_color": [
@@ -392,6 +318,28 @@
     ],
     "metallic": 0.0,
     "roughness": 0.12,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_epdm_junta",
+    "textures": {},
+    "base_color": [
+      0.05,
+      0.05,
+      0.06,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.85,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -470,6 +418,204 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_granito_oscuro",
+    "textures": {},
+    "base_color": [
+      0.14,
+      0.14,
+      0.15,
+      1.0
+    ],
+    "metallic": 0.05,
+    "roughness": 0.3,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_hormigon",
+    "textures": {},
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_hvac_carcasa",
+    "textures": {},
+    "base_color": [
+      0.9,
+      0.91,
+      0.93,
+      1.0
+    ],
+    "metallic": 0.12,
+    "roughness": 0.26,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_hvac_control",
+    "textures": {},
+    "base_color": [
+      0.94,
+      0.95,
+      0.96,
+      1.0
+    ],
+    "metallic": 0.08,
+    "roughness": 0.24,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_hvac_display",
+    "textures": {},
+    "base_color": [
+      0.04,
+      0.06,
+      0.09,
+      1.0
+    ],
+    "metallic": 0.2,
+    "roughness": 0.12,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_hvac_led",
+    "textures": {},
+    "base_color": [
+      0.0,
+      0.85,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.15,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      0.0,
+      0.85,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 1.8
+  },
+  {
+    "name": "MAT_hvac_rejilla",
+    "textures": {},
+    "base_color": [
+      0.16,
+      0.17,
+      0.19,
+      1.0
+    ],
+    "metallic": 0.45,
+    "roughness": 0.45,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_impermeabilizante",
+    "textures": {},
+    "base_color": [
+      0.28,
+      0.3,
+      0.32,
+      1.0
+    ],
+    "metallic": 0.05,
+    "roughness": 0.72,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_led_calido",
+    "textures": {},
+    "base_color": [
+      1.0,
+      0.92,
+      0.75,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.2,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_led_indirecto",
     "textures": {},
     "base_color": [
@@ -514,6 +660,28 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_luminaria_difusor",
+    "textures": {},
+    "base_color": [
+      0.98,
+      0.95,
+      0.88,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.22,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      0.92,
+      0.76,
+      1.0
+    ],
+    "emission_strength": 1.2
+  },
+  {
     "name": "MAT_luz_calida",
     "textures": {},
     "base_color": [
@@ -534,6 +702,28 @@
       1.0
     ],
     "emission_strength": 6.0
+  },
+  {
+    "name": "MAT_maceta_terracota",
+    "textures": {},
+    "base_color": [
+      0.55,
+      0.28,
+      0.18,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.78,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
   },
   {
     "name": "MAT_madera_ext",
@@ -558,6 +748,94 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_madera_exterior",
+    "textures": {},
+    "base_color": [
+      0.42,
+      0.26,
+      0.14,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_madera_nogal",
+    "textures": {},
+    "base_color": [
+      0.36,
+      0.24,
+      0.15,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.45,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_madera_roble",
+    "textures": {},
+    "base_color": [
+      0.58,
+      0.42,
+      0.26,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.48,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_meson_concreto",
+    "textures": {},
+    "base_color": [
+      0.58,
+      0.57,
+      0.55,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.65,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_pantalla_tv",
     "textures": {},
     "base_color": [
@@ -568,6 +846,28 @@
     ],
     "metallic": 0.1,
     "roughness": 0.08,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_pergola_antracita",
+    "textures": {},
+    "base_color": [
+      0.09,
+      0.1,
+      0.12,
+      1.0
+    ],
+    "metallic": 0.8,
+    "roughness": 0.35,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -624,6 +924,28 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_porcelanato",
+    "textures": {},
+    "base_color": [
+      0.85,
+      0.84,
+      0.82,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.25,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_porcelanato_ext",
     "textures": {},
     "base_color": [
@@ -634,6 +956,28 @@
     ],
     "metallic": 0.0,
     "roughness": 0.2,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_reja_antracita",
+    "textures": {},
+    "base_color": [
+      0.1,
+      0.11,
+      0.13,
+      1.0
+    ],
+    "metallic": 0.82,
+    "roughness": 0.32,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -690,6 +1034,28 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_solar_celda",
+    "textures": {},
+    "base_color": [
+      0.04,
+      0.08,
+      0.18,
+      1.0
+    ],
+    "metallic": 0.35,
+    "roughness": 0.18,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_solar_panel",
     "textures": {},
     "base_color": [
@@ -734,6 +1100,50 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_stucco_blanco",
+    "textures": {},
+    "base_color": [
+      0.9,
+      0.9,
+      0.89,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.65,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_switch_placa",
+    "textures": {},
+    "base_color": [
+      0.92,
+      0.93,
+      0.95,
+      1.0
+    ],
+    "metallic": 0.1,
+    "roughness": 0.3,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_tapete_tejido",
     "textures": {},
     "base_color": [
@@ -744,6 +1154,28 @@
     ],
     "metallic": 0.0,
     "roughness": 0.95,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_terraza_antideslizante",
+    "textures": {},
+    "base_color": [
+      0.46,
+      0.43,
+      0.39,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.88,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -778,6 +1210,28 @@
     "emission_strength": 0.0
   },
   {
+    "name": "MAT_textil_exterior",
+    "textures": {},
+    "base_color": [
+      0.82,
+      0.8,
+      0.75,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.85,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
     "name": "MAT_textil_neutro",
     "textures": {},
     "base_color": [
@@ -788,6 +1242,72 @@
     ],
     "metallic": 0.0,
     "roughness": 0.9,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_tomacorriente_ip65",
+    "textures": {},
+    "base_color": [
+      0.22,
+      0.24,
+      0.26,
+      1.0
+    ],
+    "metallic": 0.1,
+    "roughness": 0.45,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_tuberia_aislada",
+    "textures": {},
+    "base_color": [
+      0.14,
+      0.14,
+      0.15,
+      1.0
+    ],
+    "metallic": 0.05,
+    "roughness": 0.7,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_tuberia_electrica",
+    "textures": {},
+    "base_color": [
+      0.35,
+      0.37,
+      0.4,
+      1.0
+    ],
+    "metallic": 0.2,
+    "roughness": 0.45,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -832,6 +1352,28 @@
     ],
     "metallic": 0.0,
     "roughness": 0.8,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "MAT_vegetacion_decorativa",
+    "textures": {},
+    "base_color": [
+      0.14,
+      0.38,
+      0.15,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.65,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -920,6 +1462,294 @@
     ],
     "metallic": 0.0,
     "roughness": 0.8,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "asphalt_02_material_Calle_Frontal",
+    "textures": {
+      "asphalt_02_Diffuse": "asphalt_02_Diffuse.png",
+      "asphalt_02_Displacement": "asphalt_02_Displacement.png",
+      "asphalt_02_nor_gl": "asphalt_02_nor_gl.png",
+      "asphalt_02_Rough": "asphalt_02_Rough.png"
+    },
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "asphalt_02_material_Calle_Lateral",
+    "textures": {
+      "asphalt_02_Diffuse": "asphalt_02_Diffuse.png",
+      "asphalt_02_Displacement": "asphalt_02_Displacement.png",
+      "asphalt_02_nor_gl": "asphalt_02_nor_gl.png",
+      "asphalt_02_Rough": "asphalt_02_Rough.png"
+    },
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "concrete_pavement_03_material_Anden_Frontal",
+    "textures": {
+      "concrete_pavement_03_Diffuse": "concrete_pavement_03_Diffuse.png",
+      "concrete_pavement_03_Displacement": "concrete_pavement_03_Displacement.png",
+      "concrete_pavement_03_nor_gl": "concrete_pavement_03_nor_gl.png",
+      "concrete_pavement_03_Rough": "concrete_pavement_03_Rough.png"
+    },
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "concrete_pavement_03_material_Anden_Lateral",
+    "textures": {
+      "concrete_pavement_03_Diffuse": "concrete_pavement_03_Diffuse.png",
+      "concrete_pavement_03_Displacement": "concrete_pavement_03_Displacement.png",
+      "concrete_pavement_03_nor_gl": "concrete_pavement_03_nor_gl.png",
+      "concrete_pavement_03_Rough": "concrete_pavement_03_Rough.png"
+    },
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "dark_wood_material_P1_Mob_Mesa_Comedor_Sobre",
+    "textures": {
+      "dark_wood_Diffuse": "dark_wood_Diffuse.png",
+      "dark_wood_Displacement": "dark_wood_Displacement.png",
+      "dark_wood_nor_gl": "dark_wood_nor_gl.png",
+      "dark_wood_Rough": "dark_wood_Rough.png"
+    },
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "dining_chair_02",
+    "textures": {
+      "dining_chair_02_diff.png.001": "dining_chair_02_diff.png",
+      "dining_chair_02_metal.png": "dining_chair_02_metal.png",
+      "dining_chair_02_rough.png.001": "dining_chair_02_rough.png",
+      "dining_chair_02_nor_gl.png.001": "dining_chair_02_nor_gl.png"
+    },
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.45,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  {
+    "name": "island_tree_02",
+    "base_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.85,
+    "transmission": 0.0,
+    "alpha": 1.0,
+    "emission_strength": 0.0,
+    "emission_color": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "island_tree_02.001",
+    "textures": {},
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  {
+    "name": "island_tree_02_branches",
+    "base_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.85,
+    "transmission": 0.0,
+    "alpha": 1.0,
+    "emission_strength": 0.0,
+    "emission_color": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "island_tree_02_branches.001",
+    "textures": {},
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  {
+    "name": "island_tree_02_leaves",
+    "base_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.65,
+    "transmission": 0.0,
+    "alpha": 1.0,
+    "emission_strength": 0.0,
+    "emission_color": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "island_tree_02_leaves.001",
+    "textures": {},
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
     "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
@@ -1080,6 +1910,132 @@
     "metallic": 0.0,
     "roughness": 0.5,
     "ior": 1.45,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  {
+    "name": "tree_small_02_branches",
+    "base_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.85,
+    "transmission": 0.0,
+    "alpha": 1.0,
+    "emission_strength": 0.0,
+    "emission_color": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "tree_small_02_branches.001",
+    "textures": {},
+    "base_color": [
+      0.1376,
+      0.0724,
+      0.0491,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  {
+    "name": "tree_small_02_leaves",
+    "base_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.65,
+    "transmission": 0.0,
+    "alpha": 1.0,
+    "emission_strength": 0.0,
+    "emission_color": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "tree_small_02_leaves.001",
+    "textures": {},
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
+    "alpha": 1.0,
+    "transmission": 0.0,
+    "emission_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  {
+    "name": "tree_small_02_trunk",
+    "base_color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.85,
+    "transmission": 0.0,
+    "alpha": 1.0,
+    "emission_strength": 0.0,
+    "emission_color": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "name": "tree_small_02_trunk.001",
+    "textures": {},
+    "base_color": [
+      0.8,
+      0.8,
+      0.8,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "ior": 1.5,
     "alpha": 1.0,
     "transmission": 0.0,
     "emission_color": [

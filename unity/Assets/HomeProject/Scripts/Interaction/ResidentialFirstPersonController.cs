@@ -39,6 +39,7 @@ namespace HomeProject.Interaction
         public float CurrentYaw => yaw;
         public InteractiveDoor LastHoveredDoor { get; private set; }
         public SmartLightSwitch LastHoveredSwitch { get; private set; }
+        public HvacRemoteController LastHoveredHvacControl { get; private set; }
         public int FloorCollisions { get; private set; }
         public int StairCollisions { get; private set; }
         public int WallCollisions { get; private set; }
@@ -230,6 +231,7 @@ namespace HomeProject.Interaction
         {
             LastHoveredDoor = null;
             LastHoveredSwitch = null;
+            LastHoveredHvacControl = null;
             if (playerCamera == null)
             {
                 return;
@@ -251,6 +253,8 @@ namespace HomeProject.Interaction
             RaycastHit[] triggerHits = Physics.SphereCastAll(ray, 0.22f, interactDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
             SmartLightSwitch closestSwitch = null;
             float closestSwitchDist = float.MaxValue;
+            HvacRemoteController closestHvac = null;
+            float closestHvacDist = float.MaxValue;
             bool hitAtticCord = false;
 
             for (int i = 0; i < triggerHits.Length; i++)
@@ -266,6 +270,12 @@ namespace HomeProject.Interaction
                     closestSwitch = sw;
                     closestSwitchDist = triggerHits[i].distance;
                 }
+                HvacRemoteController hv = col.GetComponentInParent<HvacRemoteController>();
+                if (hv != null && triggerHits[i].distance < closestHvacDist)
+                {
+                    closestHvac = hv;
+                    closestHvacDist = triggerHits[i].distance;
+                }
                 string cName = col.gameObject.name;
                 if (cName.Contains("Escotilla_Techo") || cName.Contains("Esc_Techo_"))
                 {
@@ -273,7 +283,16 @@ namespace HomeProject.Interaction
                 }
             }
 
-            if (closestSwitch != null)
+            if (closestHvac != null && closestHvacDist <= closestSwitchDist)
+            {
+                LastHoveredHvacControl = closestHvac;
+                if (ePressed)
+                {
+                    closestHvac.Interact();
+                    return;
+                }
+            }
+            else if (closestSwitch != null)
             {
                 LastHoveredSwitch = closestSwitch;
                 if (ePressed)

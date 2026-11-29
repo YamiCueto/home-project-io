@@ -1,5 +1,5 @@
 {
-  "blend_file": "C:\\Users\\YAMI\\Documents\\projects\\home-project\\models\\HOME_PROJECT_HITO_08_4_2.blend",
+  "blend_file": "C:\\Users\\YAMI\\Documents\\projects\\home-project\\models\\HOME_PROJECT_HITO_08_4_3.blend",
   "objects": [
     {
       "name": "Anden_Frontal",
@@ -143,7 +143,7 @@
         "MAT_aplique_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Aplique_Ext_2",
@@ -191,7 +191,7 @@
         "MAT_aplique_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Aplique_Ext_3",
@@ -239,7 +239,7 @@
         "MAT_aplique_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Aplique_Ext_4",
@@ -287,7 +287,7 @@
         "MAT_aplique_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Aplique_Ext_5",
@@ -335,7 +335,7 @@
         "MAT_aplique_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Arbol_Tropical_01_LOD0",
@@ -354,35 +354,35 @@
         18.0
       ],
       "scale_blender": [
-        0.92,
-        0.92,
-        0.92
+        0.96,
+        0.96,
+        0.96
       ],
       "world_center_blender": [
-        -1.70228,
-        -1.7755,
-        2.07069
+        -1.6649,
+        -1.77443,
+        2.21025
       ],
       "world_min_blender": [
-        -3.58791,
-        -4.06631,
-        -0.02242
+        -3.7734,
+        -4.27537,
+        -0.02339
       ],
       "world_max_blender": [
-        0.18335,
-        0.51531,
-        4.1638
+        0.4436,
+        0.72651,
+        4.44389
       ],
       "size_blender": [
-        3.77126,
-        4.58162,
-        4.18622
+        4.21701,
+        5.00188,
+        4.46728
       ],
-      "triangles": 281643,
+      "triangles": 301393,
       "materials": [
-        "tree_small_02_branches",
-        "tree_small_02_leaves",
-        "tree_small_02_trunk"
+        "tree_small_02_branches.001",
+        "tree_small_02_leaves.001",
+        "tree_small_02_trunk.001"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -404,38 +404,38 @@
         18.0
       ],
       "scale_blender": [
-        0.92,
-        0.92,
-        0.92
+        0.96,
+        0.96,
+        0.96
       ],
       "world_center_blender": [
-        -1.70415,
-        -1.77676,
-        2.07352
+        -1.67885,
+        -1.72612,
+        2.24925
       ],
       "world_min_blender": [
-        -3.58445,
-        -4.06597,
-        -0.02299
+        -3.83224,
+        -4.24161,
+        -0.02399
       ],
       "world_max_blender": [
-        0.17615,
-        0.51245,
-        4.17003
+        0.47454,
+        0.78937,
+        4.52248
       ],
       "size_blender": [
-        3.7606,
-        4.57842,
-        4.19301
+        4.30678,
+        5.03098,
+        4.54647
       ],
-      "triangles": 120310,
+      "triangles": 131776,
       "materials": [
-        "tree_small_02_branches",
-        "tree_small_02_leaves",
-        "tree_small_02_trunk"
+        "tree_small_02_branches.001",
+        "tree_small_02_leaves.001",
+        "tree_small_02_trunk.001"
       ],
       "visible_viewport": true,
-      "visible_render": true
+      "visible_render": false
     },
     {
       "name": "Arbol_Tropical_01_LOD2",
@@ -454,38 +454,38 @@
         18.0
       ],
       "scale_blender": [
-        0.92,
-        0.92,
-        0.92
+        0.96,
+        0.96,
+        0.96
       ],
       "world_center_blender": [
-        -1.69223,
-        -1.78157,
-        2.06585
+        -1.57726,
+        -1.85182,
+        2.34877
       ],
       "world_min_blender": [
-        -3.56824,
-        -4.06337,
-        -0.02417
+        -3.73466,
+        -4.49795,
+        -0.02522
       ],
       "world_max_blender": [
-        0.18378,
-        0.50023,
-        4.15586
+        0.58013,
+        0.79432,
+        4.72275
       ],
       "size_blender": [
-        3.75202,
-        4.5636,
-        4.18002
+        4.31478,
+        5.29227,
+        4.74796
       ],
-      "triangles": 50398,
+      "triangles": 52752,
       "materials": [
-        "tree_small_02_branches",
-        "tree_small_02_leaves",
-        "tree_small_02_trunk"
+        "tree_small_02_branches.001",
+        "tree_small_02_leaves.001",
+        "tree_small_02_trunk.001"
       ],
       "visible_viewport": true,
-      "visible_render": true
+      "visible_render": false
     },
     {
       "name": "Arbol_Tropical_02_LOD0",
@@ -504,35 +504,35 @@
         135.0
       ],
       "scale_blender": [
-        0.88,
-        0.88,
-        0.88
+        0.94,
+        0.94,
+        0.94
       ],
       "world_center_blender": [
-        10.79194,
-        11.55168,
-        1.47845
+        10.82909,
+        11.59729,
+        1.60206
       ],
       "world_min_blender": [
-        8.26479,
-        9.02453,
-        -0.01453
+        8.07337,
+        8.84158,
+        -0.01599
       ],
       "world_max_blender": [
-        13.31909,
-        14.07883,
-        2.97142
+        13.5848,
+        14.353,
+        3.22012
       ],
       "size_blender": [
-        5.0543,
-        5.0543,
-        2.98595
+        5.51143,
+        5.51143,
+        3.23611
       ],
-      "triangles": 129174,
+      "triangles": 270653,
       "materials": [
-        "island_tree_02",
-        "island_tree_02_leaves",
-        "island_tree_02_branches"
+        "island_tree_02.001",
+        "island_tree_02_leaves.001",
+        "island_tree_02_branches.001"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -554,38 +554,38 @@
         135.0
       ],
       "scale_blender": [
-        0.88,
-        0.88,
-        0.88
+        0.94,
+        0.94,
+        0.94
       ],
       "world_center_blender": [
-        10.80413,
-        11.55091,
-        1.48575
+        10.8103,
+        11.57252,
+        1.57457
       ],
       "world_min_blender": [
-        8.30538,
-        9.05216,
-        -0.01133
+        8.0734,
+        8.83562,
+        -0.01552
       ],
       "world_max_blender": [
-        13.30288,
-        14.04965,
-        2.98284
+        13.5472,
+        14.30943,
+        3.16466
       ],
       "size_blender": [
-        4.9975,
-        4.9975,
-        2.99418
+        5.47381,
+        5.47381,
+        3.18018
       ],
-      "triangles": 53453,
+      "triangles": 121720,
       "materials": [
-        "island_tree_02",
-        "island_tree_02_leaves",
-        "island_tree_02_branches"
+        "island_tree_02.001",
+        "island_tree_02_leaves.001",
+        "island_tree_02_branches.001"
       ],
       "visible_viewport": true,
-      "visible_render": true
+      "visible_render": false
     },
     {
       "name": "Arbol_Tropical_02_LOD2",
@@ -604,38 +604,38 @@
         135.0
       ],
       "scale_blender": [
-        0.88,
-        0.88,
-        0.88
+        0.94,
+        0.94,
+        0.94
       ],
       "world_center_blender": [
-        10.78259,
-        11.52936,
-        1.47896
+        10.86794,
+        11.63133,
+        1.60131
       ],
       "world_min_blender": [
-        8.29678,
-        9.04355,
-        -0.01001
+        8.19353,
+        8.95692,
+        -0.01211
       ],
       "world_max_blender": [
-        13.2684,
-        14.01517,
-        2.96794
+        13.54236,
+        14.30575,
+        3.21472
       ],
       "size_blender": [
-        4.97162,
-        4.97162,
-        2.97795
+        5.34883,
+        5.34883,
+        3.22683
       ],
-      "triangles": 23516,
+      "triangles": 47311,
       "materials": [
-        "island_tree_02",
-        "island_tree_02_leaves",
-        "island_tree_02_branches"
+        "island_tree_02.001",
+        "island_tree_02_leaves.001",
+        "island_tree_02_branches.001"
       ],
       "visible_viewport": true,
-      "visible_render": true
+      "visible_render": false
     },
     {
       "name": "Arbol_Tropical_03_LOD0",
@@ -654,35 +654,35 @@
         -72.0
       ],
       "scale_blender": [
-        0.72,
-        0.72,
-        0.72
+        0.78,
+        0.78,
+        0.78
       ],
       "world_center_blender": [
-        8.66048,
-        4.12787,
-        1.62054
+        8.64265,
+        4.08711,
+        1.79583
       ],
       "world_min_blender": [
-        6.86767,
-        2.65216,
-        -0.01754
+        6.61063,
+        2.37395,
+        -0.01901
       ],
       "world_max_blender": [
-        10.45328,
-        5.60359,
-        3.25863
+        10.67466,
+        5.80027,
+        3.61066
       ],
       "size_blender": [
-        3.58561,
-        2.95142,
-        3.27617
+        4.06403,
+        3.42632,
+        3.62967
       ],
-      "triangles": 281643,
+      "triangles": 301393,
       "materials": [
-        "tree_small_02_branches",
-        "tree_small_02_leaves",
-        "tree_small_02_trunk"
+        "tree_small_02_branches.001",
+        "tree_small_02_leaves.001",
+        "tree_small_02_trunk.001"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -704,38 +704,38 @@
         -72.0
       ],
       "scale_blender": [
-        0.72,
-        0.72,
-        0.72
+        0.78,
+        0.78,
+        0.78
       ],
       "world_center_blender": [
-        8.65949,
-        4.12934,
-        1.62275
+        8.6819,
+        4.09844,
+        1.82751
       ],
       "world_min_blender": [
-        6.86794,
-        2.6578,
-        -0.01799
+        6.63806,
+        2.34881,
+        -0.01949
       ],
       "world_max_blender": [
-        10.45105,
-        5.60087,
-        3.2635
+        10.72574,
+        5.84807,
+        3.67452
       ],
       "size_blender": [
-        3.58311,
-        2.94308,
-        3.28149
+        4.08767,
+        3.49926,
+        3.694
       ],
-      "triangles": 120310,
+      "triangles": 131776,
       "materials": [
-        "tree_small_02_branches",
-        "tree_small_02_leaves",
-        "tree_small_02_trunk"
+        "tree_small_02_branches.001",
+        "tree_small_02_leaves.001",
+        "tree_small_02_trunk.001"
       ],
       "visible_viewport": true,
-      "visible_render": true
+      "visible_render": false
     },
     {
       "name": "Arbol_Tropical_03_LOD2",
@@ -754,38 +754,38 @@
         -72.0
       ],
       "scale_blender": [
-        0.72,
-        0.72,
-        0.72
+        0.78,
+        0.78,
+        0.78
       ],
       "world_center_blender": [
-        8.65573,
-        4.12001,
-        1.61675
+        8.57977,
+        4.0159,
+        1.90837
       ],
       "world_min_blender": [
-        6.86997,
-        2.65182,
-        -0.01891
+        6.42979,
+        2.26302,
+        -0.02049
       ],
       "world_max_blender": [
-        10.44148,
-        5.58819,
-        3.25241
+        10.72976,
+        5.76878,
+        3.83723
       ],
       "size_blender": [
-        3.57151,
-        2.93636,
-        3.27132
+        4.29997,
+        3.50576,
+        3.85772
       ],
-      "triangles": 50398,
+      "triangles": 52752,
       "materials": [
-        "tree_small_02_branches",
-        "tree_small_02_leaves",
-        "tree_small_02_trunk"
+        "tree_small_02_branches.001",
+        "tree_small_02_leaves.001",
+        "tree_small_02_trunk.001"
       ],
       "visible_viewport": true,
-      "visible_render": true
+      "visible_render": false
     },
     {
       "name": "Bajante_Pluvial_Esquina",
@@ -6001,26 +6001,27 @@
       "world_center_blender": [
         1.11,
         0.05,
-        0.53
+        1.03
       ],
       "world_min_blender": [
         0.62,
-        0.025,
+        0.015,
         0.02
       ],
       "world_max_blender": [
         1.6,
-        0.075,
-        1.04
+        0.085,
+        2.04
       ],
       "size_blender": [
         0.98,
-        0.05,
-        1.02
+        0.07,
+        2.02
       ],
-      "triangles": 12,
+      "triangles": 324,
       "materials": [
-        "MAT_antracita"
+        "MAT_reja_antracita",
+        "MAT_hvac_display"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -6122,6 +6123,246 @@
       "visible_render": true
     },
     {
+      "name": "HVAC_Control_AC_P1_01",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.175,
+        3.275,
+        1.39
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.175,
+        3.275,
+        1.39
+      ],
+      "world_min_blender": [
+        0.157,
+        3.22,
+        1.32
+      ],
+      "world_max_blender": [
+        0.193,
+        3.33,
+        1.46
+      ],
+      "size_blender": [
+        0.036,
+        0.11,
+        0.14
+      ],
+      "triangles": 24,
+      "materials": [
+        "MAT_hvac_control",
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Control_AC_P1_02",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.175,
+        8.605,
+        1.39
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.175,
+        8.605,
+        1.39
+      ],
+      "world_min_blender": [
+        0.157,
+        8.55,
+        1.32
+      ],
+      "world_max_blender": [
+        0.193,
+        8.66,
+        1.46
+      ],
+      "size_blender": [
+        0.036,
+        0.11,
+        0.14
+      ],
+      "triangles": 24,
+      "materials": [
+        "MAT_hvac_control",
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Control_AC_P2_01",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.175,
+        2.605,
+        4.29
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.175,
+        2.605,
+        4.29
+      ],
+      "world_min_blender": [
+        0.157,
+        2.55,
+        4.22
+      ],
+      "world_max_blender": [
+        0.193,
+        2.66,
+        4.36
+      ],
+      "size_blender": [
+        0.036,
+        0.11,
+        0.14
+      ],
+      "triangles": 24,
+      "materials": [
+        "MAT_hvac_control",
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Control_AC_P2_02",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.735,
+        8.205,
+        4.29
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.735,
+        8.205,
+        4.29
+      ],
+      "world_min_blender": [
+        3.717,
+        8.15,
+        4.22
+      ],
+      "world_max_blender": [
+        3.753,
+        8.26,
+        4.36
+      ],
+      "size_blender": [
+        0.036,
+        0.11,
+        0.14
+      ],
+      "triangles": 24,
+      "materials": [
+        "MAT_hvac_control",
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Control_AC_P2_03",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        7.785,
+        8.005,
+        4.29
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.785,
+        8.005,
+        4.29
+      ],
+      "world_min_blender": [
+        7.767,
+        7.95,
+        4.22
+      ],
+      "world_max_blender": [
+        7.803,
+        8.06,
+        4.36
+      ],
+      "size_blender": [
+        0.036,
+        0.11,
+        0.14
+      ],
+      "triangles": 24,
+      "materials": [
+        "MAT_hvac_control",
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "HVAC_Indoor_AC_P1_01",
       "collections": [
         "16_Instalaciones_Domotica"
@@ -6164,6 +6405,147 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P1_01_Aleta",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.375,
+        3.275,
+        2.277
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.375,
+        3.275,
+        2.277
+      ],
+      "world_min_blender": [
+        0.365,
+        2.84,
+        2.262
+      ],
+      "world_max_blender": [
+        0.385,
+        3.71,
+        2.292
+      ],
+      "size_blender": [
+        0.02,
+        0.87,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P1_01_Display",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.381,
+        3.475,
+        2.375
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.381,
+        3.475,
+        2.375
+      ],
+      "world_min_blender": [
+        0.376,
+        3.395,
+        2.34
+      ],
+      "world_max_blender": [
+        0.386,
+        3.555,
+        2.41
+      ],
+      "size_blender": [
+        0.01,
+        0.16,
+        0.07
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P1_01_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.381,
+        3.59,
+        2.375
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.381,
+        3.59,
+        2.375
+      ],
+      "world_min_blender": [
+        0.376,
+        3.575,
+        2.36
+      ],
+      "world_max_blender": [
+        0.386,
+        3.605,
+        2.39
+      ],
+      "size_blender": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -6263,6 +6645,147 @@
       "visible_render": true
     },
     {
+      "name": "HVAC_Indoor_AC_P1_02_Aleta",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.355,
+        8.6,
+        2.277
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.355,
+        8.6,
+        2.277
+      ],
+      "world_min_blender": [
+        0.345,
+        8.24,
+        2.262
+      ],
+      "world_max_blender": [
+        0.365,
+        8.96,
+        2.292
+      ],
+      "size_blender": [
+        0.02,
+        0.72,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P1_02_Display",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.361,
+        8.8,
+        2.375
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.361,
+        8.8,
+        2.375
+      ],
+      "world_min_blender": [
+        0.356,
+        8.72,
+        2.34
+      ],
+      "world_max_blender": [
+        0.366,
+        8.88,
+        2.41
+      ],
+      "size_blender": [
+        0.01,
+        0.16,
+        0.07
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P1_02_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.361,
+        8.915,
+        2.375
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.361,
+        8.915,
+        2.375
+      ],
+      "world_min_blender": [
+        0.356,
+        8.9,
+        2.36
+      ],
+      "world_max_blender": [
+        0.366,
+        8.93,
+        2.39
+      ],
+      "size_blender": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "HVAC_Indoor_AC_P1_02_Rejilla",
       "collections": [
         "16_Instalaciones_Domotica"
@@ -6352,6 +6875,147 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_01_Aleta",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.355,
+        2.6,
+        5.177
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.355,
+        2.6,
+        5.177
+      ],
+      "world_min_blender": [
+        0.345,
+        2.24,
+        5.162
+      ],
+      "world_max_blender": [
+        0.365,
+        2.96,
+        5.192
+      ],
+      "size_blender": [
+        0.02,
+        0.72,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_01_Display",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.361,
+        2.8,
+        5.275
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.361,
+        2.8,
+        5.275
+      ],
+      "world_min_blender": [
+        0.356,
+        2.72,
+        5.24
+      ],
+      "world_max_blender": [
+        0.366,
+        2.88,
+        5.31
+      ],
+      "size_blender": [
+        0.01,
+        0.16,
+        0.07
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_01_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.361,
+        2.915,
+        5.275
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.361,
+        2.915,
+        5.275
+      ],
+      "world_min_blender": [
+        0.356,
+        2.9,
+        5.26
+      ],
+      "world_max_blender": [
+        0.366,
+        2.93,
+        5.29
+      ],
+      "size_blender": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -6451,6 +7115,147 @@
       "visible_render": true
     },
     {
+      "name": "HVAC_Indoor_AC_P2_02_Aleta",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.745,
+        8.2,
+        5.177
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.745,
+        8.2,
+        5.177
+      ],
+      "world_min_blender": [
+        3.735,
+        7.84,
+        5.162
+      ],
+      "world_max_blender": [
+        3.755,
+        8.56,
+        5.192
+      ],
+      "size_blender": [
+        0.02,
+        0.72,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_02_Display",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.739,
+        8.4,
+        5.275
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.739,
+        8.4,
+        5.275
+      ],
+      "world_min_blender": [
+        3.734,
+        8.32,
+        5.24
+      ],
+      "world_max_blender": [
+        3.744,
+        8.48,
+        5.31
+      ],
+      "size_blender": [
+        0.01,
+        0.16,
+        0.07
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_02_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.739,
+        8.515,
+        5.275
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.739,
+        8.515,
+        5.275
+      ],
+      "world_min_blender": [
+        3.734,
+        8.5,
+        5.26
+      ],
+      "world_max_blender": [
+        3.744,
+        8.53,
+        5.29
+      ],
+      "size_blender": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "HVAC_Indoor_AC_P2_02_Rejilla",
       "collections": [
         "16_Instalaciones_Domotica"
@@ -6540,6 +7345,147 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_03_Aleta",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        7.605,
+        8.0,
+        5.177
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.605,
+        8.0,
+        5.177
+      ],
+      "world_min_blender": [
+        7.595,
+        7.64,
+        5.162
+      ],
+      "world_max_blender": [
+        7.615,
+        8.36,
+        5.192
+      ],
+      "size_blender": [
+        0.02,
+        0.72,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_03_Display",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        7.599,
+        8.2,
+        5.275
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.599,
+        8.2,
+        5.275
+      ],
+      "world_min_blender": [
+        7.594,
+        8.12,
+        5.24
+      ],
+      "world_max_blender": [
+        7.604,
+        8.28,
+        5.31
+      ],
+      "size_blender": [
+        0.01,
+        0.16,
+        0.07
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Indoor_AC_P2_03_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        7.599,
+        8.315,
+        5.275
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.599,
+        8.315,
+        5.275
+      ],
+      "world_min_blender": [
+        7.594,
+        8.3,
+        5.26
+      ],
+      "world_max_blender": [
+        7.604,
+        8.33,
+        5.29
+      ],
+      "size_blender": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -6639,6 +7585,53 @@
       "visible_render": true
     },
     {
+      "name": "HVAC_Outdoor_AC_P1_01_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        0.975,
+        8.875,
+        6.54
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.975,
+        8.875,
+        6.54
+      ],
+      "world_min_blender": [
+        0.95,
+        8.865,
+        6.52
+      ],
+      "world_max_blender": [
+        1.0,
+        8.885,
+        6.56
+      ],
+      "size_blender": [
+        0.05,
+        0.02,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "HVAC_Outdoor_AC_P1_01_Soporte",
       "collections": [
         "16_Instalaciones_Domotica"
@@ -6713,19 +7706,19 @@
       "world_min_blender": [
         0.51,
         8.86,
-        6.08
+        6.15
       ],
       "world_max_blender": [
         0.87,
         8.89,
-        6.58
+        6.51
       ],
       "size_blender": [
         0.36,
         0.03,
-        0.5
+        0.36
       ],
-      "triangles": 12,
+      "triangles": 36,
       "materials": [
         "MAT_hvac_rejilla"
       ],
@@ -6775,6 +7768,53 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Outdoor_AC_P1_02_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        1.875,
+        8.875,
+        6.54
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.875,
+        8.875,
+        6.54
+      ],
+      "world_min_blender": [
+        1.85,
+        8.865,
+        6.52
+      ],
+      "world_max_blender": [
+        1.9,
+        8.885,
+        6.56
+      ],
+      "size_blender": [
+        0.05,
+        0.02,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -6854,19 +7894,19 @@
       "world_min_blender": [
         1.41,
         8.86,
-        6.08
+        6.15
       ],
       "world_max_blender": [
         1.77,
         8.89,
-        6.58
+        6.51
       ],
       "size_blender": [
         0.36,
         0.03,
-        0.5
+        0.36
       ],
-      "triangles": 12,
+      "triangles": 36,
       "materials": [
         "MAT_hvac_rejilla"
       ],
@@ -6916,6 +7956,53 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Outdoor_AC_P2_01_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        2.775,
+        8.875,
+        6.54
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.775,
+        8.875,
+        6.54
+      ],
+      "world_min_blender": [
+        2.75,
+        8.865,
+        6.52
+      ],
+      "world_max_blender": [
+        2.8,
+        8.885,
+        6.56
+      ],
+      "size_blender": [
+        0.05,
+        0.02,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -6995,19 +8082,19 @@
       "world_min_blender": [
         2.31,
         8.86,
-        6.08
+        6.15
       ],
       "world_max_blender": [
         2.67,
         8.89,
-        6.58
+        6.51
       ],
       "size_blender": [
         0.36,
         0.03,
-        0.5
+        0.36
       ],
-      "triangles": 12,
+      "triangles": 36,
       "materials": [
         "MAT_hvac_rejilla"
       ],
@@ -7057,6 +8144,53 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Outdoor_AC_P2_02_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        3.675,
+        8.875,
+        6.54
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.675,
+        8.875,
+        6.54
+      ],
+      "world_min_blender": [
+        3.65,
+        8.865,
+        6.52
+      ],
+      "world_max_blender": [
+        3.7,
+        8.885,
+        6.56
+      ],
+      "size_blender": [
+        0.05,
+        0.02,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -7136,19 +8270,19 @@
       "world_min_blender": [
         3.21,
         8.86,
-        6.08
+        6.15
       ],
       "world_max_blender": [
         3.57,
         8.89,
-        6.58
+        6.51
       ],
       "size_blender": [
         0.36,
         0.03,
-        0.5
+        0.36
       ],
-      "triangles": 12,
+      "triangles": 36,
       "materials": [
         "MAT_hvac_rejilla"
       ],
@@ -7198,6 +8332,53 @@
       "triangles": 12,
       "materials": [
         "MAT_hvac_carcasa"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "HVAC_Outdoor_AC_P2_03_LED",
+      "collections": [
+        "16_Instalaciones_Domotica"
+      ],
+      "location_blender": [
+        4.575,
+        8.875,
+        6.54
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.575,
+        8.875,
+        6.54
+      ],
+      "world_min_blender": [
+        4.55,
+        8.865,
+        6.52
+      ],
+      "world_max_blender": [
+        4.6,
+        8.885,
+        6.56
+      ],
+      "size_blender": [
+        0.05,
+        0.02,
+        0.04
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_led"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -7277,19 +8458,19 @@
       "world_min_blender": [
         4.11,
         8.86,
-        6.08
+        6.15
       ],
       "world_max_blender": [
         4.47,
         8.89,
-        6.58
+        6.51
       ],
       "size_blender": [
         0.36,
         0.03,
-        0.5
+        0.36
       ],
-      "triangles": 12,
+      "triangles": 36,
       "materials": [
         "MAT_hvac_rejilla"
       ],
@@ -7342,7 +8523,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Inst_Cam_Seguridad_Esquina",
@@ -7390,7 +8571,7 @@
         "MAT_blanco_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Inst_Cam_Seguridad_Frente",
@@ -7438,7 +8619,7 @@
         "MAT_blanco_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Inst_Canalizacion_HVAC_Cubierta",
@@ -14695,7 +15876,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cama_Huesped_Almohada_1",
@@ -14743,7 +15924,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cama_Huesped_Base",
@@ -14791,7 +15972,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cama_Huesped_Cabecero",
@@ -14839,7 +16020,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cama_Huesped_Colchon",
@@ -14887,7 +16068,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cama_Huesped_Edredon",
@@ -14935,7 +16116,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Closet_Huesped",
@@ -14983,7 +16164,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cocina_Alto",
@@ -15031,7 +16212,7 @@
         "MAT_blanco_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cocina_Bajo",
@@ -15079,7 +16260,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cocina_Barra",
@@ -15127,7 +16308,7 @@
         "MAT_cuarzo_blanco"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cocina_Campana",
@@ -15175,7 +16356,7 @@
         "MAT_acero_inox"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cocina_Cuarzo",
@@ -15223,7 +16404,7 @@
         "MAT_cuarzo_blanco"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cocina_Estufa",
@@ -15271,7 +16452,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cortina_Sala_1",
@@ -15319,7 +16500,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cortina_Sala_2",
@@ -15367,7 +16548,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cuadro_Sala_Lienzo",
@@ -15415,7 +16596,7 @@
         "MAT_arte_mural"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Cuadro_Sala_Marco",
@@ -15463,7 +16644,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Ducha_Social_Piso",
@@ -15511,7 +16692,7 @@
         "MAT_ceramica_blanca"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Estante_Garaje",
@@ -15559,7 +16740,7 @@
         "MAT_madera_roble"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Fregadero",
@@ -15607,7 +16788,7 @@
         "MAT_acero_inox"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Gabinete_Lav",
@@ -15655,7 +16836,7 @@
         "MAT_blanco_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Grifo_Cocina",
@@ -15703,7 +16884,7 @@
         "MAT_acero_inox"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Inodoro_Social",
@@ -15751,7 +16932,7 @@
         "MAT_ceramica_blanca"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Lavabo_Social",
@@ -15799,7 +16980,7 @@
         "MAT_madera_roble"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Lavadero",
@@ -15847,7 +17028,7 @@
         "MAT_ceramica_sanitaria"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Lavadora",
@@ -15895,7 +17076,7 @@
         "MAT_blanco_calido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_LED_TV",
@@ -15943,7 +17124,7 @@
         "MAT_led_indirecto"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Mesa_Comedor_Sobre",
@@ -15991,7 +17172,7 @@
         "MAT_madera_nogal"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Mesa_Pata_3.50_6.25",
@@ -16039,7 +17220,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Mesa_Pata_3.50_6.81",
@@ -16087,7 +17268,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Mesa_Pata_4.90_6.25",
@@ -16135,7 +17316,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Mesa_Pata_4.90_6.81",
@@ -16183,7 +17364,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Mueble_TV",
@@ -16231,7 +17412,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Nevecon",
@@ -16279,7 +17460,7 @@
         "MAT_acero_inox"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Base",
@@ -16327,7 +17508,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Coj1",
@@ -16375,7 +17556,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Coj2",
@@ -16423,7 +17604,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Pata_0.30_2.35",
@@ -16471,7 +17652,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Pata_0.30_4.30",
@@ -16519,7 +17700,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Pata_1.10_2.35",
@@ -16567,7 +17748,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Pata_1.10_4.30",
@@ -16615,7 +17796,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Sofa_Resp",
@@ -16663,7 +17844,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Tapete_Sala",
@@ -16711,7 +17892,7 @@
         "MAT_tapete_tejido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_TV_65",
@@ -16759,7 +17940,7 @@
         "MAT_pantalla_tv"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Mob_Velador_H1",
@@ -16807,7 +17988,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_PH_Chair_1_dining_chair_02",
@@ -16855,7 +18036,7 @@
         "dining_chair_02"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_PH_Chair_2_dining_chair_02",
@@ -16903,7 +18084,7 @@
         "dining_chair_02"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_PH_Chair_3_dining_chair_02",
@@ -16951,7 +18132,7 @@
         "dining_chair_02"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_PH_Chair_4_dining_chair_02",
@@ -16999,7 +18180,7 @@
         "dining_chair_02"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_PH_CoffeeTable_modern_coffee_table_01",
@@ -17047,7 +18228,7 @@
         "modern_coffee_table_01"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P1_Piso_P1_Acceso_Peatonal",
@@ -21511,7 +22692,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_1_Base",
@@ -21559,7 +22740,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_1_Cabecero",
@@ -21607,7 +22788,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_1_Colchon",
@@ -21655,7 +22836,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_1_Edredon",
@@ -21703,7 +22884,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_2_Almohada_1",
@@ -21751,7 +22932,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_2_Base",
@@ -21799,7 +22980,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_2_Cabecero",
@@ -21847,7 +23028,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_2_Colchon",
@@ -21895,7 +23076,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Hija_2_Edredon",
@@ -21943,7 +23124,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Master_Alm_1",
@@ -21991,7 +23172,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Master_Alm_2",
@@ -22039,7 +23220,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Master_Base",
@@ -22087,7 +23268,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Master_Cabecero",
@@ -22135,7 +23316,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Master_Colchon",
@@ -22183,7 +23364,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cama_Master_Edredon",
@@ -22231,7 +23412,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Closet_H1",
@@ -22279,7 +23460,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Closet_H2",
@@ -22327,7 +23508,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Closet_Vestidor",
@@ -22375,7 +23556,7 @@
         "MAT_madera_roble"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Closet_Vestidor_Sur",
@@ -22423,7 +23604,7 @@
         "MAT_madera_roble"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cortina_Master_L",
@@ -22471,7 +23652,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Cortina_Master_R",
@@ -22519,7 +23700,7 @@
         "MAT_textil_claro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Ducha_Comp",
@@ -22567,7 +23748,7 @@
         "MAT_piso_antideslizante"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Ducha_Master",
@@ -22615,7 +23796,7 @@
         "MAT_ceramica_blanca"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Escritorio_H1",
@@ -22663,7 +23844,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Escritorio_H2",
@@ -22711,7 +23892,7 @@
         "MAT_madera_ext"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Espejo_Master",
@@ -22759,7 +23940,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Inodoro_Comp",
@@ -22807,7 +23988,7 @@
         "MAT_ceramica_sanitaria"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Inodoro_Master",
@@ -22903,7 +24084,7 @@
         "MAT_cuarzo_blanco"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Lavabo_Master",
@@ -22999,7 +24180,7 @@
         "MAT_led_indirecto"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Mampara_Comp",
@@ -23047,7 +24228,7 @@
         "MAT_vidrio_arq"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Mampara_Master",
@@ -23143,7 +24324,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Silla_H2",
@@ -23191,7 +24372,7 @@
         "MAT_textil_neutro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Mob_Tapete_Master",
@@ -23239,7 +24420,7 @@
         "MAT_tapete_tejido"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_PH_Nightstand_1_side_table_01",
@@ -23287,7 +24468,7 @@
         "side_table_01"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_PH_Nightstand_2_side_table_01",
@@ -23335,7 +24516,7 @@
         "side_table_01"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "P2_Piso_P2_Bano_Compartido",
@@ -25256,6 +26437,54 @@
       "visible_render": true
     },
     {
+      "name": "Pergola_Columna_3_3",
+      "collections": [
+        "08_Propuesta_Segunda_Planta",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        7.35,
+        6.15,
+        7.325
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.35,
+        6.15,
+        7.325
+      ],
+      "world_min_blender": [
+        7.28,
+        6.08,
+        5.9
+      ],
+      "world_max_blender": [
+        7.42,
+        6.22,
+        8.75
+      ],
+      "size_blender": [
+        0.14,
+        0.14,
+        2.85
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_pergola_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "Pergola_Placa_Base_0_0",
       "collections": [
         "08_Propuesta_Segunda_Planta",
@@ -25832,6 +27061,54 @@
       "visible_render": true
     },
     {
+      "name": "Pergola_Placa_Base_3_3",
+      "collections": [
+        "08_Propuesta_Segunda_Planta",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        7.35,
+        6.15,
+        5.895
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        7.35,
+        6.15,
+        5.895
+      ],
+      "world_min_blender": [
+        7.23,
+        6.03,
+        5.88
+      ],
+      "world_max_blender": [
+        7.47,
+        6.27,
+        5.91
+      ],
+      "size_blender": [
+        0.24,
+        0.24,
+        0.03
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_pergola_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "Pergola_Viga_EO_Centro",
       "collections": [
         "08_Propuesta_Segunda_Planta",
@@ -25917,6 +27194,54 @@
       ],
       "size_blender": [
         2.46,
+        0.12,
+        0.16
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_pergola_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Pergola_Viga_EO_Norte_Este_2",
+      "collections": [
+        "08_Propuesta_Segunda_Planta",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        6.26,
+        6.15,
+        8.68
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.26,
+        6.15,
+        8.68
+      ],
+      "world_min_blender": [
+        5.1,
+        6.09,
+        8.6
+      ],
+      "world_max_blender": [
+        7.42,
+        6.21,
+        8.76
+      ],
+      "size_blender": [
+        2.32,
         0.12,
         0.16
       ],
@@ -26175,7 +27500,7 @@
       ],
       "location_blender": [
         7.35,
-        2.665,
+        3.25,
         8.73
       ],
       "rotation_euler_deg_blender": [
@@ -26190,7 +27515,7 @@
       ],
       "world_center_blender": [
         7.35,
-        2.665,
+        3.25,
         8.73
       ],
       "world_min_blender": [
@@ -26200,12 +27525,12 @@
       ],
       "world_max_blender": [
         7.41,
-        5.05,
+        6.22,
         8.81
       ],
       "size_blender": [
         0.12,
-        4.77,
+        5.94,
         0.16
       ],
       "triangles": 12,
@@ -26261,7 +27586,7 @@
         "potted_plant_01_leaves"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "PH_Plant1_1_potted_plant_01_pebbles",
@@ -26309,7 +27634,7 @@
         "potted_plant_01_pot"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "PH_Plant1_1_potted_plant_01_pot",
@@ -26357,7 +27682,7 @@
         "potted_plant_01_pot"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "PH_Plant1_1_potted_plant_01_stem",
@@ -26405,7 +27730,7 @@
         "potted_plant_01_pot"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "PH_Plant1_2_potted_plant_01_leaves",
@@ -26453,7 +27778,7 @@
         "potted_plant_01_leaves"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "PH_Plant1_2_potted_plant_01_pebbles",
@@ -26501,7 +27826,7 @@
         "potted_plant_01_pot"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "PH_Plant1_2_potted_plant_01_pot",
@@ -26979,6 +28304,486 @@
       "triangles": 12,
       "materials": [
         "MAT_estuco_blanco"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Anclajes",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        2.4,
+        0.05,
+        1.5
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.395,
+        0.05,
+        1.53
+      ],
+      "world_min_blender": [
+        0.395,
+        0.0,
+        1.0
+      ],
+      "world_max_blender": [
+        4.395,
+        0.1,
+        2.06
+      ],
+      "size_blender": [
+        4.0,
+        0.1,
+        1.06
+      ],
+      "triangles": 120,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Cerradura_Smart",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        1.63,
+        0.05,
+        1.13
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.63,
+        0.05,
+        1.13
+      ],
+      "world_min_blender": [
+        1.605,
+        -0.005,
+        1.02
+      ],
+      "world_max_blender": [
+        1.655,
+        0.105,
+        1.24
+      ],
+      "size_blender": [
+        0.05,
+        0.11,
+        0.22
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_hvac_display"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Dintel_Superior",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        2.4,
+        0.05,
+        2.07
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.4,
+        0.05,
+        2.07
+      ],
+      "world_min_blender": [
+        0.42,
+        0.01,
+        2.04
+      ],
+      "world_max_blender": [
+        4.38,
+        0.09,
+        2.1
+      ],
+      "size_blender": [
+        3.96,
+        0.08,
+        0.06
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Lamas_Der",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        2.99,
+        0.05,
+        1.53
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.99,
+        0.05,
+        1.491
+      ],
+      "world_min_blender": [
+        1.66,
+        0.02,
+        1.01
+      ],
+      "world_max_blender": [
+        4.32,
+        0.08,
+        1.972
+      ],
+      "size_blender": [
+        2.66,
+        0.06,
+        0.962
+      ],
+      "triangles": 408,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Lamas_Izq",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        0.49,
+        0.05,
+        1.53
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.49,
+        0.05,
+        1.516
+      ],
+      "world_min_blender": [
+        0.42,
+        0.02,
+        1.05
+      ],
+      "world_max_blender": [
+        0.56,
+        0.08,
+        1.982
+      ],
+      "size_blender": [
+        0.14,
+        0.06,
+        0.932
+      ],
+      "triangles": 132,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Poste_Der",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        4.35,
+        0.05,
+        1.555
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        4.35,
+        0.05,
+        1.555
+      ],
+      "world_min_blender": [
+        4.32,
+        0.01,
+        1.01
+      ],
+      "world_max_blender": [
+        4.38,
+        0.09,
+        2.1
+      ],
+      "size_blender": [
+        0.06,
+        0.08,
+        1.09
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Poste_Intermedio_1",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        2.55,
+        0.05,
+        1.555
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        2.55,
+        0.05,
+        1.555
+      ],
+      "world_min_blender": [
+        2.52,
+        0.01,
+        1.01
+      ],
+      "world_max_blender": [
+        2.58,
+        0.09,
+        2.1
+      ],
+      "size_blender": [
+        0.06,
+        0.08,
+        1.09
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Poste_Intermedio_2",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        3.47,
+        0.05,
+        1.555
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        3.47,
+        0.05,
+        1.555
+      ],
+      "world_min_blender": [
+        3.44,
+        0.01,
+        1.01
+      ],
+      "world_max_blender": [
+        3.5,
+        0.09,
+        2.1
+      ],
+      "size_blender": [
+        0.06,
+        0.08,
+        1.09
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Poste_Izq",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        0.59,
+        0.05,
+        1.05
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        0.59,
+        0.05,
+        1.05
+      ],
+      "world_min_blender": [
+        0.56,
+        0.01,
+        0.0
+      ],
+      "world_max_blender": [
+        0.62,
+        0.09,
+        2.1
+      ],
+      "size_blender": [
+        0.06,
+        0.08,
+        2.1
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_reja_antracita"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Reja_Frontal_P1_Poste_Jamba_Der",
+      "collections": [
+        "14_Fachadas_Y_Vegetacion",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        1.63,
+        0.05,
+        1.05
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        1.63,
+        0.05,
+        1.05
+      ],
+      "world_min_blender": [
+        1.6,
+        0.01,
+        0.0
+      ],
+      "world_max_blender": [
+        1.66,
+        0.09,
+        2.1
+      ],
+      "size_blender": [
+        0.06,
+        0.08,
+        2.1
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_reja_antracita"
       ],
       "visible_viewport": true,
       "visible_render": true
@@ -28748,6 +30553,54 @@
       "visible_render": true
     },
     {
+      "name": "Solar_Marco_15",
+      "collections": [
+        "08_Propuesta_Segunda_Planta",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        6.209,
+        5.573,
+        8.9875
+      ],
+      "rotation_euler_deg_blender": [
+        -11.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.209,
+        5.573,
+        8.9875
+      ],
+      "world_min_blender": [
+        5.07,
+        5.01308,
+        8.86213
+      ],
+      "world_max_blender": [
+        7.348,
+        6.13292,
+        9.11287
+      ],
+      "size_blender": [
+        2.278,
+        1.11984,
+        0.25073
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_aluminio"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "Solar_Panel_01",
       "collections": [
         "08_Propuesta_Segunda_Planta",
@@ -29420,6 +31273,54 @@
       "visible_render": true
     },
     {
+      "name": "Solar_Panel_15",
+      "collections": [
+        "08_Propuesta_Segunda_Planta",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        6.209,
+        5.573,
+        8.9965
+      ],
+      "rotation_euler_deg_blender": [
+        -11.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.209,
+        5.573,
+        8.9965
+      ],
+      "world_min_blender": [
+        5.095,
+        5.03876,
+        8.88179
+      ],
+      "world_max_blender": [
+        7.323,
+        6.10724,
+        9.11121
+      ],
+      "size_blender": [
+        2.228,
+        1.06847,
+        0.22941
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_solar_celda"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
       "name": "Solar_Sello_EPDM_01",
       "collections": [
         "08_Propuesta_Segunda_Planta",
@@ -29934,6 +31835,54 @@
         7.348,
         3.842,
         8.92
+      ],
+      "size_blender": [
+        2.278,
+        0.03,
+        0.02
+      ],
+      "triangles": 12,
+      "materials": [
+        "MAT_epdm_junta"
+      ],
+      "visible_viewport": true,
+      "visible_render": true
+    },
+    {
+      "name": "Solar_Sello_EPDM_14",
+      "collections": [
+        "08_Propuesta_Segunda_Planta",
+        "Arquitectura"
+      ],
+      "location_blender": [
+        6.209,
+        4.991,
+        8.95
+      ],
+      "rotation_euler_deg_blender": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_center_blender": [
+        6.209,
+        4.991,
+        8.95
+      ],
+      "world_min_blender": [
+        5.07,
+        4.976,
+        8.94
+      ],
+      "world_max_blender": [
+        7.348,
+        5.006,
+        8.96
       ],
       "size_blender": [
         2.278,
@@ -31222,7 +33171,7 @@
         "MAT_vidrio_arq"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Carroceria",
@@ -31270,7 +33219,7 @@
         "MAT_vehicle_car"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Espejo_L",
@@ -31318,7 +33267,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Espejo_R",
@@ -31366,7 +33315,7 @@
         "MAT_aluminio_negro"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Faro_L",
@@ -31414,7 +33363,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Faro_R",
@@ -31462,7 +33411,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Parrilla",
@@ -31510,7 +33459,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Piloto_Tras",
@@ -31558,7 +33507,7 @@
         "MAT_vehicle_moto"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_FL",
@@ -31606,7 +33555,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_FL_Rim",
@@ -31654,7 +33603,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_FR",
@@ -31702,7 +33651,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_FR_Rim",
@@ -31750,7 +33699,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_RL",
@@ -31798,7 +33747,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_RL_Rim",
@@ -31846,7 +33795,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_RR",
@@ -31894,7 +33843,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_Swift_Rueda_RR_Rim",
@@ -31942,7 +33891,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_VStrom_Asiento",
@@ -31990,7 +33939,7 @@
         "MAT_antracita"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_VStrom_Carroceria",
@@ -32038,7 +33987,7 @@
         "MAT_vehicle_moto"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_VStrom_Cupula",
@@ -32086,7 +34035,7 @@
         "MAT_vidrio_arq"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_VStrom_Escape",
@@ -32134,7 +34083,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_VStrom_Horquilla",
@@ -32182,7 +34131,7 @@
         "MAT_aluminio"
       ],
       "visible_viewport": false,
-      "visible_render": false
+      "visible_render": true
     },
     {
       "name": "Veh_VStrom_Manillar",

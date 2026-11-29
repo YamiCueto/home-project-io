@@ -1,0 +1,14 @@
+{
+    "milestone": "Hito 8.4.3",
+    "screen_width": 2560,
+    "screen_height": 1440,
+    "warmup_frames": 20,
+    "measured_frames": 80,
+    "measurement_method": "Unity Editor wall-clock frame interval with explicit MSAA 4x RenderTexture; includes editor overhead, not standalone GPU timing",
+    "render_pipeline": "URP 17.6.0 (Forward+, HDR, MSAA 4x, SSAO, Shadows 4096)",
+    "average_fps": 189.0,
+    "average_frame_time_ms": 5.289999961853027,
+    "p95_frame_time_ms": 5.320000171661377,
+    "p99_frame_time_ms": 30.950000762939453,
+    "one_percent_low_fps": 32.29999923706055
+}

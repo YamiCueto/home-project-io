@@ -189,8 +189,10 @@ namespace HomeProject.Editor
             {
                 mat.SetFloat("_Surface", 0.0f);
                 mat.SetFloat("_AlphaClip", 1.0f);
-                mat.SetFloat("_Cutoff", 0.45f);
+                mat.SetFloat("_Cutoff", 0.30f);
                 mat.SetFloat("_Cull", 0.0f);
+                mat.SetColor("_BaseColor", new Color(0.84f, 1.08f, 0.80f, 1.0f));
+                mat.SetFloat("_Smoothness", 0.42f);
                 mat.EnableKeyword("_ALPHATEST_ON");
                 mat.DisableKeyword("_SURFACE_TYPE_TRANSPARENT");
                 mat.SetOverrideTag("RenderType", "TransparentCutout");

@@ -90,4 +90,25 @@ Cada hito cuenta con scripts independientes (`scripts/build_hito_*.py` y `script
 - Altura libre sobre cada peldaño (`≥ 2,05 m`) y desembarco superior (`1,00 m`).
 - Coordenadas UV y pivotes de puertas preparados para exportación FBX a Unity.
 
-> **Nota técnica:** Las dimensiones del lote (`8,00 × 11,25 m`) son una hipótesis provisional y las validaciones estructurales, eléctricas (RETIE) y urbanísticas (POT) permanecen en estado `PENDING` hasta contar con revisión profesional certificada.
+---
+
+## Regla Permanente de Sincronización Blender–Unity
+
+Entrega consolidada: [Hito 8.4.3](docs/HITO_08_4_3_REPORT.md), [actualización solar a 8,25 kWp](docs/HITO_08_4_3_SOLAR_UPDATE.md) y [manifiesto de renders](docs/RENDER_MANIFEST.json).
+
+**Blender es la fuente principal de verdad arquitectónica y geométrica.** Ninguna modificación arquitectónica puede existir exclusivamente en Unity.
+
+Toda modificación arquitectónica deberá actualizar obligatoriamente:
+
+1. **Modelo Blender** (`models/HOME_PROJECT_HITO_*.blend`).
+2. **Scripts reproducibles de construcción** (`scripts/build_hito_*.py`).
+3. **Manifiestos geométricos** (`exports/unity/blender_reference_manifest.json`, `doors_pivots_manifest.json`, `blender_materials_detail.json`).
+4. **Exportaciones FBX** (`scripts/export_unity_*.py` -> `colliders.fbx`, `architecture.fbx`, `furniture.fbx`, `interactive_doors.fbx`, `installations.fbx`, `urban_context.fbx`).
+5. **Escena Unity** (`Assets/HomeProject/Scenes/HomeProject_Main.unity` mediante `Tools/Home Project/Run Full Pipeline`).
+6. **Renders arquitectónicos afectados** (`renders/hito_*/blender/` en Cycles 4K y `renders/hito_*/unity/`, registrados en `docs/RENDER_MANIFEST.json`).
+7. **Validaciones** (`validation/HITO_*_VALIDATION.json`, `NEGATIVE_TESTS.json`, `NAVIGATION_TRACE.json`, `PERFORMANCE_QHD.json`, `PERFORMANCE_4K.json`).
+8. **Documentación** (`docs/BLENDER_UNITY_SYNC_POLICY.md`, reportes y catálogos).
+
+*Nota:* Los hitos exclusivamente de software no necesitan regenerar todos los renders de Blender si no modifican la geometría, materiales o apariencia arquitectónica. Consulte [BLENDER_UNITY_SYNC_POLICY.md](docs/BLENDER_UNITY_SYNC_POLICY.md) y [CONTRIBUTING.md](CONTRIBUTING.md).
+
+> **Nota técnica:** Las dimensiones del lote (`8,00 × 11,25 m`) son una hipótesis provisional y las validaciones estructurales, eléctricas (RETIE), térmicas y urbanísticas (POT) permanecen en estado `PENDING` hasta contar con revisión profesional certificada.

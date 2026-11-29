@@ -25,6 +25,14 @@ namespace HomeProject.SmartHome
         public float intensity = 1.0f;
         public float colorTemperatureKelvin = 3000f;
         public float instantPowerWatts;
+        public float targetTemperatureCelsius = 22.0f;
+        public float ambientTemperatureCelsius = 28.5f;
+        public string operatingMode = "Cooling";
+        public string fanSpeed = "Auto";
+        public float cumulativeEnergyWh;
+        public float cumulativeEnergyKwh;
+        public bool evaporatorActive;
+        public bool condenserActive;
     }
 
     [Serializable]
@@ -36,11 +44,15 @@ namespace HomeProject.SmartHome
         public const string CmdSetIntensity = "SET_INTENSITY";
         public const string CmdSetColorTemp = "SET_COLOR_TEMP";
         public const string CmdSetAvailability = "SET_AVAILABILITY";
+        public const string CmdSetTargetTemp = "SET_TARGET_TEMP";
+        public const string CmdSetHvacMode = "SET_HVAC_MODE";
+        public const string CmdSetFanSpeed = "SET_FAN_SPEED";
 
         public string deviceId;
         public string commandName;
         public float numericValue;
         public bool boolValue;
+        public string textValue;
 
         public static SmartDeviceCommand TurnOn(string id)
         {
@@ -70,6 +82,21 @@ namespace HomeProject.SmartHome
         public static SmartDeviceCommand SetAvailability(string id, bool available)
         {
             return new SmartDeviceCommand { deviceId = id, commandName = CmdSetAvailability, boolValue = available };
+        }
+
+        public static SmartDeviceCommand SetTargetTemperature(string id, float celsius)
+        {
+            return new SmartDeviceCommand { deviceId = id, commandName = CmdSetTargetTemp, numericValue = celsius };
+        }
+
+        public static SmartDeviceCommand SetHvacMode(string id, HvacOperatingMode mode)
+        {
+            return new SmartDeviceCommand { deviceId = id, commandName = CmdSetHvacMode, numericValue = (float)mode, textValue = mode.ToString() };
+        }
+
+        public static SmartDeviceCommand SetFanSpeed(string id, HvacFanSpeed speed)
+        {
+            return new SmartDeviceCommand { deviceId = id, commandName = CmdSetFanSpeed, numericValue = (float)speed, textValue = speed.ToString() };
         }
     }
 

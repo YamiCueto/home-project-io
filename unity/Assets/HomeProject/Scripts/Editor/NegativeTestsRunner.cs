@@ -24,6 +24,7 @@ namespace HomeProject.Editor
             report.cases.Add(TestMissingWalkableSurface());
             report.cases.Add(TestDuplicateSmartDeviceId());
             report.cases.Add(TestOfflineSmartDeviceRejectsCommand());
+            report.cases.Add(TestInvalidHvacSetpointClamped());
 
             report.total_cases = report.cases.Count;
             for (int i = 0; i < report.cases.Count; i++)
@@ -45,6 +46,9 @@ namespace HomeProject.Editor
             File.WriteAllText(outPath4, json);
             string outPath842 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_4_2_NEGATIVE_TESTS.json"));
             File.WriteAllText(outPath842, json);
+            string outPath843 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_4_3_NEGATIVE_TESTS.json"));
+            report.milestone = "Hito 8.4.3";
+            File.WriteAllText(outPath843, JsonUtility.ToJson(report, true));
             return report;
         }
 
@@ -335,6 +339,38 @@ namespace HomeProject.Editor
                 fault_detected = detected,
                 detector_message = "offline_command_rejected=" + detected,
                 scene_restored = shc.DeviceRegistry.GetById("LIGHT_P1_SALA").IsAvailable,
+                passed = detected
+            };
+        }
+
+        private static NegativeTestCaseResult TestInvalidHvacSetpointClamped()
+        {
+            SmartHomeController shc = Object.FindAnyObjectByType<SmartHomeController>();
+            if (shc == null)
+            {
+                return FailedSetup("NEG_12_INVALID_HVAC_SETPOINT_CLAMPED", "SmartHomeController not found");
+            }
+            shc.EnsureInitialized();
+            SmartHvacDevice hvac = shc.GetHvacById("AC-P1-01");
+            if (hvac == null)
+            {
+                return FailedSetup("NEG_12_INVALID_HVAC_SETPOINT_CLAMPED", "AC-P1-01 not found");
+            }
+            float origTemp = hvac.TargetTemperatureCelsius;
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature("AC-P1-01", 9.0f));
+            bool lowClamped = Mathf.Approximately(hvac.TargetTemperatureCelsius, 16.0f);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature("AC-P1-01", 42.0f));
+            bool highClamped = Mathf.Approximately(hvac.TargetTemperatureCelsius, 30.0f);
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature("AC-P1-01", origTemp));
+
+            bool detected = lowClamped && highClamped;
+            return new NegativeTestCaseResult
+            {
+                test_id = "NEG_12_INVALID_HVAC_SETPOINT_CLAMPED",
+                description = "Temperatura objetivo fuera de rango [16..30 C] en HVAC debe acotarse automaticamente",
+                fault_detected = detected,
+                detector_message = "clamped_range=[16.0, 30.0]",
+                scene_restored = Mathf.Approximately(hvac.TargetTemperatureCelsius, origTemp),
                 passed = detected
             };
         }

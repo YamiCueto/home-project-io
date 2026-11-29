@@ -1,0 +1,361 @@
+{
+  "blend_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+  "base_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+  "photovoltaic": {
+    "panel_count": 15,
+    "module_wp": 550.0,
+    "total_wp": 8250.0,
+    "total_kwp": 8.25,
+    "matrix": "3x5",
+    "unique_panel_footprints_m": [
+      [
+        2.23,
+        1.07
+      ]
+    ],
+    "panel_overlaps": 0,
+    "panel_15_present": true,
+    "panel_15_clearance_above_hatch_guard_m": 1.972,
+    "panel_15_hvac_condenser_conflict": false,
+    "new_column_to_hatch_guard_gap_m": 0.45,
+    "new_column_to_drain_channel_gap_m": 0.18,
+    "hatch_opening_unobstructed": true
+  },
+  "front_security_gate": {
+    "door_present": true,
+    "fixed_elements_count": 10,
+    "x_span_m": [
+      0.395,
+      4.395
+    ],
+    "y_span_m": [
+      -0.005,
+      0.105
+    ],
+    "max_height_z_m": 2.1,
+    "p1_only_verified": true,
+    "within_property_limits": true,
+    "garage_clear": true
+  },
+  "hvac_system": {
+    "evaporators_count": 5,
+    "condensers_count": 5,
+    "wall_controllers_count": 5,
+    "animated_flaps_count": 5,
+    "digital_displays_count": 5,
+    "animated_fans_count": 5
+  },
+  "smart_lighting_count": 19,
+  "smart_switches_count": 19,
+  "solar_panels_count": 15,
+  "reusable_cameras_count": 25,
+  "tropical_trees_leaf_area_m2": {
+    "Arbol_Tropical_01_LOD0": 62.63,
+    "Arbol_Tropical_02_LOD0": 59.3,
+    "Arbol_Tropical_03_LOD0": 62.63
+  },
+  "all_passed": true,
+  "blender_renders_count": 25,
+  "blender_renders": [
+    {
+      "file": "renders/hito_08_4_3/blender/01_EXT_FACHADA_FRONTAL_DIURNA.png",
+      "camera": "Cam_H843_01_Fachada_Diurna",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 7.41,
+      "sha256": "a45cbc7c704c290c2dadec879d041dd0d72656f34e698d1e3cac41d6c7929019"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/02_EXT_FACHADA_FRONTAL_NOCTURNA.png",
+      "camera": "Cam_H843_02_Fachada_Nocturna",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 6.49,
+      "sha256": "13edb9786384a321917003748b5ddf46af3feee83cb487525c07db0a52d9ac46"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/03_EXT_ESQUINA_DIURNA.png",
+      "camera": "Cam_H843_03_Esquina_Diurna",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 6.08,
+      "sha256": "5e5d17b81ca70e5b190a70fc717885cdf64bc3e0f322d5191ceff04a0c7d47e5"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/04_EXT_ESQUINA_NOCTURNA.png",
+      "camera": "Cam_H843_04_Esquina_Nocturna",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 5.99,
+      "sha256": "5f3dbad834ef4bee0ec4c6e3fab1b58aef2dec0f89ec9c62f83434096c6d838a"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/05_EXT_AEREA_GENERAL.png",
+      "camera": "Cam_H843_05_Aerea_General",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 6.02,
+      "sha256": "5741b955f9e7a3bc2ec52ebdd06b9d24a59aa9c52ba7d07356b98cb4a5422d36"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/06_EXT_AEREA_PERGOLA_FV.png",
+      "camera": "Cam_H843_06_Aerea_Pergola_FV",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 5.91,
+      "sha256": "8d2f221e269f8ea006232c4a6381aac48a8fa1c9d2f5a3cf3be2c00afac3a612"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/07_EXT_TERRAZA_ROOF_GRILL.png",
+      "camera": "Cam_H843_07_Terraza_Roof_Grill",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 6.67,
+      "sha256": "fd458686968cd4f4fdbaa93620dfd8418cb32d84ccbe8bf5c9e6a61e4ad5d08c"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/08_EXT_ZONA_TECNICA_HVAC.png",
+      "camera": "Cam_H843_08_Zona_Tecnica_HVAC",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 7.02,
+      "sha256": "07f0605f53f24b921513b03c99705b7311b6867e69dd2306664b3b3aa367fb6f"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/09_INT_SALA_HALL_BIENVENIDA.png",
+      "camera": "Cam_H843_09_Sala_Hall",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 10.07,
+      "sha256": "70623ecc691186b10abdea3d54608692a13a9b95ce9f8266cd2db0f43c0c2db6"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/10_INT_COCINA_COMEDOR.png",
+      "camera": "Cam_H843_10_Cocina_Comedor",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.57,
+      "sha256": "aa94d2dd2dca506ade35196f8034c8eb04a1e1768a117ed2cf661d7f71380511"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/11_INT_BANO_SOCIAL.png",
+      "camera": "Cam_H843_11_Bano_Social",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.46,
+      "sha256": "7fdfce2fc589eab85a1c9d3b2d7f434773801e743d04e0003ebff0aa68b5b805"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/12_INT_HABITACION_HUESPEDES.png",
+      "camera": "Cam_H843_12_Hab_Huespedes",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 10.07,
+      "sha256": "5ec13e4f86bef7f9c7faab78a40c7a4d49bfa81137720779e64ac304f4fce1a2"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/13_INT_ALCOBA_PRINCIPAL.png",
+      "camera": "Cam_H843_13_Alcoba_Principal",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.55,
+      "sha256": "8d46c772c117f1fbfe33f2fbb7b9a42964846df23e110d11b2bffb0dbab98698"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/14_INT_VESTIER_PASO.png",
+      "camera": "Cam_H843_14_Vestier_Paso",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.0,
+      "sha256": "cc7831ef6b1125ee579543a7fbe0ca871af38f8b925fb2e824af8962673ac260"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/15_INT_BANO_PRINCIPAL.png",
+      "camera": "Cam_H843_15_Bano_Principal",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.99,
+      "sha256": "5153ac170cdc1e68020b81f95700a1ba9870bd831f2cc575e2c7a0e9efc051a9"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/16_INT_HABITACION_HIJA_1.png",
+      "camera": "Cam_H843_16_Hab_Hija_1",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.65,
+      "sha256": "d8ceb1381618ca33051eb00ae309aa20a507e0fefa73570fd13ba764abff4a84"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/17_INT_HABITACION_HIJA_2.png",
+      "camera": "Cam_H843_17_Hab_Hija_2",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.45,
+      "sha256": "c3a27cf4bed2e24e5d312fc1cc5c5d2122cf46289a7ca860c8e71e8677131950"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/18_INT_CORREDOR_SUPERIOR.png",
+      "camera": "Cam_H843_18_Corredor_Superior",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 10.2,
+      "sha256": "ddb735cba940bb95b476c6ed5ac2d862e0a170956ef7987eee0a7099276a1e37"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/19_INT_ESCALERA.png",
+      "camera": "Cam_H843_19_Escalera",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 9.98,
+      "sha256": "c58c3447c268f1e3200be82c87854390bee2f343b1f170cdfb48b60284eaf8c5"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/20_ARQ_PLANTA_1_SIN_MOBILIARIO.png",
+      "camera": "Cam_H843_20_Planta_1",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 7.64,
+      "sha256": "6e152d194e7adc7f98787312eb3a626cedc1cbfd48a0019a25511496648ae4a8"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/21_ARQ_PLANTA_2_SIN_MOBILIARIO.png",
+      "camera": "Cam_H843_21_Planta_2",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 7.44,
+      "sha256": "926a46130f6c0eae48ec0f7f7e85bd4645de319bb2757486857de70b54ddd0e8"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/22_ARQ_PLANTA_CUBIERTA.png",
+      "camera": "Cam_H843_22_Planta_Cubierta",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 6.71,
+      "sha256": "4908dcf9953b89dd8b1e19cf67ffb824bd380b5da784e9045e190c189d12da07"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/23_ARQ_ISOMETRICA_P1.png",
+      "camera": "Cam_H843_23_Isometrica_P1",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 8.1,
+      "sha256": "64555fca4bb299ca6dc7403d114fc73849c82f2fb752b4a21732e533615f28c3"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/24_ARQ_ISOMETRICA_P2.png",
+      "camera": "Cam_H843_24_Isometrica_P2",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 7.92,
+      "sha256": "1bf0dbc94ff85fe9fc4f55e04c73130020c1a79b1b81d9903f3f4d70c6613c3f"
+    },
+    {
+      "file": "renders/hito_08_4_3/blender/25_ARQ_ISOMETRICA_GENERAL.png",
+      "camera": "Cam_H843_25_Isometrica_General",
+      "resolution": "3840x2160",
+      "width": 3840,
+      "height": 2160,
+      "engine": "Blender Cycles (NVIDIA GeForce RTX 5070 Ti Laptop GPU, OPTIX, AgX)",
+      "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+      "reference_commit": "07e8296423705c274b69e03712b7880b7a7f3e2d",
+      "render_seconds": 7.89,
+      "sha256": "e88702749bf72eacf15ab1730d01a870b73cf46611db225c627e09572c72d248"
+    }
+  ]
+}

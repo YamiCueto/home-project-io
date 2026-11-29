@@ -38,6 +38,12 @@ namespace HomeProject.Infrastructure
             }
         }
 
+        public void ResetPerformanceSamples()
+        {
+            frameTimesMs.Clear();
+            totalFrames = 0;
+        }
+
         public void GetPerformanceSummary(out float avgFps, out float avgFrameMs, out float p95FrameMs, out float p99FrameMs, out float onePercentLowFps)
         {
             if (frameTimesMs.Count == 0)
@@ -84,9 +90,21 @@ namespace HomeProject.Infrastructure
                 return string.Empty;
             }
 
+            SmartHomeController shc = SmartHomeController.Instance != null ? SmartHomeController.Instance : Object.FindAnyObjectByType<SmartHomeController>();
+
+            if (player.LastHoveredHvacControl != null)
+            {
+                SmartHvacDevice hvac = shc != null ? shc.GetHvacById(player.LastHoveredHvacControl.TargetHvacDeviceId) : null;
+                if (hvac != null)
+                {
+                    string st = hvac.IsOn ? ("ENCENDIDO " + hvac.OperatingMode) : "APAGADO";
+                    return $"[E] Climatizacion: {hvac.DisplayName} ({st} | Obj: {hvac.TargetTemperatureCelsius:F1} C | Amb: {hvac.AmbientTemperatureCelsius:F1} C | {hvac.InstantPowerWatts:F0} W)";
+                }
+                return "[E] Control HVAC: " + player.LastHoveredHvacControl.ControllerId;
+            }
+
             if (player.LastHoveredSwitch != null)
             {
-                SmartHomeController shc = SmartHomeController.Instance != null ? SmartHomeController.Instance : Object.FindAnyObjectByType<SmartHomeController>();
                 ISmartDevice dev = shc != null ? shc.DeviceRegistry.GetById(player.LastHoveredSwitch.TargetDeviceId) : null;
                 if (dev != null)
                 {
@@ -98,6 +116,12 @@ namespace HomeProject.Infrastructure
 
             if (player.LastHoveredDoor != null)
             {
+                if (player.LastHoveredDoor.IsFrontSecurityGate)
+                {
+                    return player.LastHoveredDoor.IsOpen
+                        ? "[E] Cerrar Reja Frontal de Seguridad (GATE_P1_FRONT_SECURITY)"
+                        : "[E] Abrir Reja Frontal de Seguridad (GATE_P1_FRONT_SECURITY)";
+                }
                 return player.LastHoveredDoor.IsOpen ? "[E] Cerrar puerta" : "[E] Abrir puerta";
             }
 
@@ -128,29 +152,45 @@ namespace HomeProject.Infrastructure
                 ? shc.Clock.GetFormattedTime() + " (" + shc.Clock.GetPeriodLabel() + ")"
                 : "12:00 (Mediodia)";
             string powerStr = shc != null && shc.Energy != null
-                ? shc.Energy.TotalInstantPowerWatts.ToString("F0") + " W (" + shc.Energy.ActiveDeviceCount + "/19 circuitos)"
+                ? shc.Energy.TotalInstantPowerWatts.ToString("F0") + " W (" + shc.Energy.ActiveDeviceCount + " disp. activos)"
                 : "0 W";
             string scenarioStr = shc != null ? shc.ActiveScenarioName : "Manual";
 
-            string info = "HOME PROJECT — Nucleo Domotico 8.4\n" +
+            float roomTempC = 29.0f;
+            float outTempC = 31.2f;
+            if (shc != null && shc.ThermalSimulator != null)
+            {
+                outTempC = shc.ThermalSimulator.CurrentOutdoorTemperatureCelsius;
+                RoomThermalState rState = shc.ThermalSimulator.GetRoomThermalState(player.CurrentZoneName);
+                if (rState != null)
+                {
+                    roomTempC = rState.AmbientTemperatureCelsius;
+                }
+                else
+                {
+                    roomTempC = outTempC;
+                }
+            }
+
+            string info = "HOME PROJECT — Domotica y Climatizacion 8.4.3\n" +
                           "Modo: " + mode + " | " + inspectionLabel + "\n" +
                           "Ubicacion: " + player.CurrentZoneName + " (Y=" + player.CurrentElevationY.ToString("F2") + " m)\n" +
-                          "Reloj Solar: " + clockStr + "\n" +
-                          "Escenario: " + scenarioStr + "\n" +
-                          "Consumo Iluminacion: " + powerStr + "\n" +
+                          "Clima: Amb " + roomTempC.ToString("F1") + " C | Ext " + outTempC.ToString("F1") + " C (Soledad)\n" +
+                          "Reloj Solar: " + clockStr + " | Escenario: " + scenarioStr + "\n" +
+                          "Demanda Electrica Total: " + powerStr + "\n" +
                           "Rendimiento: " + CurrentFps.ToString("F0") + " FPS (" + CurrentFrameTimeMs.ToString("F1") + " ms)";
 
-            GUI.Box(new Rect(14, 14, 390, 148), info, boxStyle);
+            GUI.Box(new Rect(14, 14, 420, 152), info, boxStyle);
 
             if (inspection != null && !string.IsNullOrEmpty(inspection.LastBlockedReason))
             {
-                GUI.Box(new Rect(14, 168, 460, 28), inspection.LastBlockedReason, boxStyle);
+                GUI.Box(new Rect(14, 172, 460, 28), inspection.LastBlockedReason, boxStyle);
             }
 
             string hoverPrompt = GetActiveHoverPrompt();
             if (!string.IsNullOrEmpty(hoverPrompt))
             {
-                GUI.Box(new Rect(Screen.width * 0.5f - 170, Screen.height * 0.5f + 24, 340, 28), hoverPrompt, boxStyle);
+                GUI.Box(new Rect(Screen.width * 0.5f - 240, Screen.height * 0.5f + 24, 480, 28), hoverPrompt, boxStyle);
             }
 
             if (shc != null && (shc.ShowControlPanel || player.IsPaused))
@@ -158,33 +198,57 @@ namespace HomeProject.Infrastructure
                 DrawSmartHomePanel(shc, boxStyle);
             }
 
-            string controls = "WASD: Caminar | E: Puerta/Interruptor | H: Panel Domotico | M: Modo | V: Orbital | R: Inicio | Esc: Pausa";
-            GUI.Box(new Rect(14, Screen.height - 42, 790, 28), controls, boxStyle);
+            string controls = "WASD: Caminar | E: Puerta/Reja/Interruptor/HVAC | H: Panel Domotico | M: Modo | V: Orbital | R: Inicio | Esc: Pausa";
+            GUI.Box(new Rect(14, Screen.height - 42, 830, 28), controls, boxStyle);
         }
 
         private static void DrawSmartHomePanel(SmartHomeController shc, GUIStyle boxStyle)
         {
-            float px = Screen.width - 334f;
+            float px = Screen.width - 354f;
             float py = 14f;
-            GUI.Box(new Rect(px, py, 320f, 270f), "PANEL DOMOTICO — Hito 8.4.1 / 8.4.2", boxStyle);
+            GUI.Box(new Rect(px, py, 340f, 445f), "PANEL DOMOTICO — Hito 8.4.3 (Luz + HVAC)", boxStyle);
 
-            GUI.Label(new Rect(px + 12f, py + 30f, 290f, 20f), "Ciclo Solar (Soledad, Atlantico):");
-            if (GUI.Button(new Rect(px + 12f, py + 52f, 68f, 24f), "06:00")) shc.Clock.SetPresetDawn();
-            if (GUI.Button(new Rect(px + 86f, py + 52f, 68f, 24f), "12:00")) shc.Clock.SetPresetNoon();
-            if (GUI.Button(new Rect(px + 160f, py + 52f, 68f, 24f), "18:00")) shc.Clock.SetPresetDusk();
-            if (GUI.Button(new Rect(px + 234f, py + 52f, 68f, 24f), "22:00")) shc.Clock.SetPresetNight();
+            GUI.Label(new Rect(px + 12f, py + 28f, 310f, 20f), "Ciclo Solar (Soledad, Atlantico):");
+            if (GUI.Button(new Rect(px + 12f, py + 48f, 74f, 24f), "06:00")) shc.Clock.SetPresetDawn();
+            if (GUI.Button(new Rect(px + 92f, py + 48f, 74f, 24f), "12:00")) shc.Clock.SetPresetNoon();
+            if (GUI.Button(new Rect(px + 172f, py + 48f, 74f, 24f), "18:00")) shc.Clock.SetPresetDusk();
+            if (GUI.Button(new Rect(px + 252f, py + 48f, 74f, 24f), "22:00")) shc.Clock.SetPresetNight();
 
-            GUI.Label(new Rect(px + 12f, py + 84f, 290f, 20f), "Escenarios Domoticos:");
-            if (GUI.Button(new Rect(px + 12f, py + 106f, 142f, 26f), "Llegada a casa")) shc.ActivateScenarioArrival();
-            if (GUI.Button(new Rect(px + 160f, py + 106f, 142f, 26f), "Modo noche")) shc.ActivateScenarioNightMode();
-            if (GUI.Button(new Rect(px + 12f, py + 138f, 142f, 26f), "Modo ausencia")) shc.ActivateScenarioAwayMode();
-            if (GUI.Button(new Rect(px + 160f, py + 138f, 142f, 26f), "Reunion familiar")) shc.ActivateScenarioFamilyGathering();
+            GUI.Label(new Rect(px + 12f, py + 78f, 310f, 20f), "Escenarios Domoticos e Inteligencia Termica:");
+            if (GUI.Button(new Rect(px + 12f, py + 100f, 154f, 24f), "Llegada a casa")) shc.ActivateScenarioArrival();
+            if (GUI.Button(new Rect(px + 172f, py + 100f, 154f, 24f), "Modo noche")) shc.ActivateScenarioNightMode();
+            if (GUI.Button(new Rect(px + 12f, py + 128f, 154f, 24f), "Modo ausencia")) shc.ActivateScenarioAwayMode();
+            if (GUI.Button(new Rect(px + 172f, py + 128f, 154f, 24f), "Reunion familiar")) shc.ActivateScenarioFamilyGathering();
+            if (GUI.Button(new Rect(px + 12f, py + 156f, 154f, 24f), "Confort residencial")) shc.ActivateScenarioResidentialComfort();
+            if (GUI.Button(new Rect(px + 172f, py + 156f, 154f, 24f), "Descanso nocturno")) shc.ActivateScenarioNightRest();
+            if (GUI.Button(new Rect(px + 12f, py + 184f, 314f, 24f), "Ahorro energetico (Eco Inverter)")) shc.ActivateScenarioEnergySaving();
 
-            GUI.Label(new Rect(px + 12f, py + 172f, 290f, 20f), "Control Global y Persistencia:");
-            if (GUI.Button(new Rect(px + 12f, py + 194f, 142f, 24f), "Encender Todo")) shc.TurnAllLights(true);
-            if (GUI.Button(new Rect(px + 160f, py + 194f, 142f, 24f), "Apagar Todo")) shc.TurnAllLights(false);
-            if (GUI.Button(new Rect(px + 12f, py + 224f, 142f, 24f), "Guardar Estado")) shc.SavePersistentState();
-            if (GUI.Button(new Rect(px + 160f, py + 224f, 142f, 24f), "Cargar Estado")) shc.LoadPersistentState();
+            GUI.Label(new Rect(px + 12f, py + 214f, 310f, 20f), "Sistemas Mini Split Inverter (5 Zonas):");
+            IReadOnlyList<SmartHvacDevice> hvacs = shc.HvacDevices;
+            for (int i = 0; i < hvacs.Count; i++)
+            {
+                SmartHvacDevice h = hvacs[i];
+                if (h == null) continue;
+                float ry = py + 236f + i * 28f;
+                string label = $"{h.DeviceId}: {(h.IsOn ? h.OperatingMode.ToString() : "OFF")} | {h.TargetTemperatureCelsius:0.0}C (Amb {h.AmbientTemperatureCelsius:0.0}C) | {h.InstantPowerWatts:0}W";
+                if (GUI.Button(new Rect(px + 12f, ry, 254f, 24f), label))
+                {
+                    shc.ExecuteDeviceCommand(SmartDeviceCommand.Toggle(h.DeviceId));
+                }
+                if (GUI.Button(new Rect(px + 270f, ry, 26f, 24f), "-"))
+                {
+                    shc.ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature(h.DeviceId, h.TargetTemperatureCelsius - 0.5f));
+                }
+                if (GUI.Button(new Rect(px + 298f, ry, 28f, 24f), "+"))
+                {
+                    shc.ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature(h.DeviceId, h.TargetTemperatureCelsius + 0.5f));
+                }
+            }
+
+            if (GUI.Button(new Rect(px + 12f, py + 382f, 154f, 24f), "HVAC Encender 5")) shc.TurnAllHvac(true);
+            if (GUI.Button(new Rect(px + 172f, py + 382f, 154f, 24f), "HVAC Apagar 5")) shc.TurnAllHvac(false);
+            if (GUI.Button(new Rect(px + 12f, py + 410f, 154f, 24f), "Guardar Estado")) shc.SavePersistentState();
+            if (GUI.Button(new Rect(px + 172f, py + 410f, 154f, 24f), "Cargar Estado")) shc.LoadPersistentState();
         }
     }
 }

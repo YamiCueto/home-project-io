@@ -63,6 +63,7 @@ namespace HomeProject.Editor
         public static void RunFullPipeline()
         {
             ImportFromBlender();
+            RebuildMaterials();
             RebuildScene();
             RebuildMaterials();
             ConfigureColliders();

@@ -1,5 +1,7 @@
 # Diseño Solar y Terraza Roof Grill — HOME PROJECT (Hito 8.3.4)
 
+> Configuración vigente del Hito 8.4.3: **15 módulos, 8,25 kWp**. Véase [actualización solar](HITO_08_4_3_SOLAR_UPDATE.md). Las cifras de 14 módulos siguientes documentan el diseño anterior.
+
 **Ubicación de referencia:** Soledad, Atlántico, Colombia (`10°55' N, 74°46' O`)  
 **Modelo fuente:** `models/HOME_PROJECT_HITO_08_3_4.blend`
 

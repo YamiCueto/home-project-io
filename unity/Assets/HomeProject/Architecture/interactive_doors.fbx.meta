@@ -12,6 +12,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_acero_tecnico
+    second: {fileID: 2100000, guid: 52f7ab050a09b02409fa46964ece6d25, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_aluminio
+    second: {fileID: 2100000, guid: 942ffb8516705174291709c7cde84b6d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_aluminio_negro
     second: {fileID: 2100000, guid: 3478e50d8b0d1024ea9389f398086c2c, type: 2}
   - first:
@@ -47,6 +57,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_celosia_aluminio
+    second: {fileID: 2100000, guid: bc20d545d97f23042b7c748ce5345814, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_ceramica_blanca
+    second: {fileID: 2100000, guid: aea441cac30e0e44681a9a7783dcdbb1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_ceramica_sanitaria
     second: {fileID: 2100000, guid: 160255b3b53c02a49bebb7f2339920f0, type: 2}
   - first:
@@ -59,6 +79,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MAT_cuarzo_blanco
     second: {fileID: 2100000, guid: 11609c544f4f5a243a7aaa370e82ffe7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_epdm_junta
+    second: {fileID: 2100000, guid: 6dfeaeae33969fa498ba2849e3e0b5a8, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -77,6 +102,51 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_granito_oscuro
+    second: {fileID: 2100000, guid: 0ebcafedac0ae8c4ea98ce66c81dbd4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_hormigon
+    second: {fileID: 2100000, guid: 4301f20e54789834e8614f22dd8038a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_hvac_carcasa
+    second: {fileID: 2100000, guid: 39eff37abe49f6a418a654e0b94a999c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_hvac_control
+    second: {fileID: 2100000, guid: 6f89a5dc2e3ada241b3c0b8faee7e7f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_hvac_display
+    second: {fileID: 2100000, guid: c1fd17a04b4002749a80eec190ff90c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_hvac_led
+    second: {fileID: 2100000, guid: 1377035b0cc07e149bdebabe596ab825, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_hvac_rejilla
+    second: {fileID: 2100000, guid: 5a63934f2ba3d06419b62dc1915fa835, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_impermeabilizante
+    second: {fileID: 2100000, guid: e935d42ae8573204bbb283702efbe75f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_led_calido
+    second: {fileID: 2100000, guid: 75d6323f1b537a6419fb73ac84c20e6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_led_indirecto
     second: {fileID: 2100000, guid: 64566060a0cf3fa4cae8e21941829002, type: 2}
   - first:
@@ -87,8 +157,18 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_luminaria_difusor
+    second: {fileID: 2100000, guid: ab29e317bca924241893f207edb79feb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_luz_calida
     second: {fileID: 2100000, guid: e31c45fdb9fb9824eb26dff52f6152e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_maceta_terracota
+    second: {fileID: 2100000, guid: 1ea731fa536377d4b8117aaf0ce1e32e, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -97,8 +177,33 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_madera_exterior
+    second: {fileID: 2100000, guid: 88771f2de439f8948865c81dd71eb1d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_madera_nogal
+    second: {fileID: 2100000, guid: a159eb0309b202f438f4f307c8c21b85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_madera_roble
+    second: {fileID: 2100000, guid: 0e0262b233b0aba43bce72d0a6baba75, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_meson_concreto
+    second: {fileID: 2100000, guid: 0cf5deed738e0f141b5327806074bae8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_pantalla_tv
     second: {fileID: 2100000, guid: ef489871c63a4504aaf980a5bb3034c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_pergola_antracita
+    second: {fileID: 2100000, guid: 094cd7bf22b59a64c8f65ae41821ce18, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -112,8 +217,18 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_porcelanato
+    second: {fileID: 2100000, guid: ca48e4fc332ed1144ac52aad895de06c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_porcelanato_ext
     second: {fileID: 2100000, guid: e69dbd6c4cb7d1543aff6007082ed35d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_reja_antracita
+    second: {fileID: 2100000, guid: ad704e7978587be43a63eef2e6a7490d, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -127,6 +242,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_solar_celda
+    second: {fileID: 2100000, guid: 6c981d9e1b6288246a9e17a02e9d47b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_solar_panel
     second: {fileID: 2100000, guid: 4a9125806ee2cd9478bd6dbccdc29d2d, type: 2}
   - first:
@@ -137,8 +257,23 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_stucco_blanco
+    second: {fileID: 2100000, guid: 6b0d7bcd32651e142a98de0e78a22f95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_switch_placa
+    second: {fileID: 2100000, guid: d9348f9c5048e78479d5f2d314f4290d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_tapete_tejido
     second: {fileID: 2100000, guid: f72acc4b9baab3a43a2cd384392fc43b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_terraza_antideslizante
+    second: {fileID: 2100000, guid: 689dfbd35239579438a19539382fb2fa, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -147,8 +282,28 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MAT_textil_exterior
+    second: {fileID: 2100000, guid: 28279d0e40c5478428e4cff88806a327, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MAT_textil_neutro
     second: {fileID: 2100000, guid: b59b79c0440bd6046b9f2710abf4046f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_tomacorriente_ip65
+    second: {fileID: 2100000, guid: 3204c7018e4addc4ba0b14946666e50d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_tuberia_aislada
+    second: {fileID: 2100000, guid: 161680b3078751543acf0a22122c3340, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_tuberia_electrica
+    second: {fileID: 2100000, guid: c74ecdafa688af34b93b67ae7708927f, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -159,6 +314,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MAT_vecino_techo
     second: {fileID: 2100000, guid: 8e8b6e3cf10563844b58449e189383d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_vegetacion_decorativa
+    second: {fileID: 2100000, guid: 12afdb3f394a6c44b91406eae0525d15, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -217,13 +377,28 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: island_tree_02.001
+    second: {fileID: 2100000, guid: dc43c57c99009f8478147500735af720, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: island_tree_02_branches
     second: {fileID: 2100000, guid: 0f768ce9e6942e24d9a451c293a851e8, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: island_tree_02_branches.001
+    second: {fileID: 2100000, guid: 138d04e00a696654d92b695986ed3cb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: island_tree_02_leaves
     second: {fileID: 2100000, guid: faa36173ddfa38742840e2029d1e934d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: island_tree_02_leaves.001
+    second: {fileID: 2100000, guid: fc21332e07fa37240be1480375a41608, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -262,13 +437,28 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: tree_small_02_branches.001
+    second: {fileID: 2100000, guid: 14c753ea294f4a945bcbd4631570950e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: tree_small_02_leaves
     second: {fileID: 2100000, guid: 2798aae8a40fb4540bdeb45264296baf, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: tree_small_02_leaves.001
+    second: {fileID: 2100000, guid: 1df990e4b332fbb489518673c9f335cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: tree_small_02_trunk
     second: {fileID: 2100000, guid: 9e22f04d416adcb47b420095578d9ec7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tree_small_02_trunk.001
+    second: {fileID: 2100000, guid: 19b45184def02d444a6f6e82a86fb514, type: 2}
   materials:
     materialImportMode: 1
     materialName: 0

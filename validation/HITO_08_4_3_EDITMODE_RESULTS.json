@@ -1,0 +1,102 @@
+{
+  "job_id": "aad5585106be4ea488de38d90280e9ff",
+  "status": "succeeded",
+  "mode": "EditMode",
+  "started_unix_ms": 1795993330688,
+  "finished_unix_ms": 1795993332713,
+  "last_update_unix_ms": 1795993332713,
+  "progress": {
+    "completed": 7,
+    "total": 7,
+    "current_test_full_name": null,
+    "current_test_started_unix_ms": null,
+    "last_finished_test_full_name": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.UrpIsActiveRenderPipeline",
+    "last_finished_unix_ms": 1795993332611,
+    "stuck_suspected": false,
+    "editor_is_focused": true,
+    "run_in_background": true,
+    "focus_nudge_attempts": null,
+    "focus_nudge_limit": null,
+    "focus_nudge_status": null,
+    "blocked_reason": null,
+    "failures_so_far": [],
+    "failures_capped": false
+  },
+  "error": null,
+  "result": {
+    "mode": "EditMode",
+    "summary": {
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 1.2119742,
+      "resultState": "Passed"
+    },
+    "results": [
+      {
+        "name": "NegativeTestsDetectAllControlledFaults",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.NegativeTestsDetectAllControlledFaults",
+        "state": "Passed",
+        "durationSeconds": 0.319061,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "PhotovoltaicPergolaHasFifteenModulesOf550Wp",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.PhotovoltaicPergolaHasFifteenModulesOf550Wp",
+        "state": "Passed",
+        "durationSeconds": 0.0057821,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "PlayerControllerAndInteractiveDoorsConfigured",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.PlayerControllerAndInteractiveDoorsConfigured",
+        "state": "Passed",
+        "durationSeconds": 0.0018154,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "SceneValidationPassesAuditAndDimensionalChecks",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.SceneValidationPassesAuditAndDimensionalChecks",
+        "state": "Passed",
+        "durationSeconds": 0.0337898,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "SixFbxPackagesAreImportedAndInstantiated",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.SixFbxPackagesAreImportedAndInstantiated",
+        "state": "Passed",
+        "durationSeconds": 0.0007407,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "SmartHomeCoreAndLightingCircuitsConfiguredWithoutDuplicates",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.SmartHomeCoreAndLightingCircuitsConfiguredWithoutDuplicates",
+        "state": "Passed",
+        "durationSeconds": 0.0018759,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "UrpIsActiveRenderPipeline",
+        "fullName": "HomeProject.Tests.EditMode.HomeProjectEditModeTests.UrpIsActiveRenderPipeline",
+        "state": "Passed",
+        "durationSeconds": 0.0011577,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      }
+    ]
+  }
+}

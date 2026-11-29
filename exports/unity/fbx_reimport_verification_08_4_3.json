@@ -1,0 +1,38 @@
+{
+  "colliders.fbx": {
+    "mesh_match": true,
+    "dims_match": true,
+    "meshes": 159,
+    "triangles": 1908
+  },
+  "architecture.fbx": {
+    "mesh_match": true,
+    "dims_match": true,
+    "meshes": 437,
+    "triangles": 294102
+  },
+  "furniture.fbx": {
+    "mesh_match": true,
+    "dims_match": true,
+    "meshes": 142,
+    "triangles": 102336
+  },
+  "interactive_doors.fbx": {
+    "mesh_match": true,
+    "dims_match": true,
+    "meshes": 19,
+    "triangles": 540
+  },
+  "installations.fbx": {
+    "mesh_match": true,
+    "dims_match": true,
+    "meshes": 105,
+    "triangles": 1440
+  },
+  "urban_context.fbx": {
+    "mesh_match": true,
+    "dims_match": true,
+    "meshes": 30,
+    "triangles": 1411778
+  }
+}

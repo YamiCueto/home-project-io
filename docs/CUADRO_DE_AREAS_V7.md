@@ -1,5 +1,7 @@
 # Cuadro de Áreas V7 — HOME PROJECT (Hito 8.3.4)
 
+> Adenda Hito 8.4.3: 15 módulos fotovoltaicos, **38,749 m² de superficie de módulos** y aproximadamente **38,037 m² de proyección horizontal de sus caras**. Las áreas de lote, losas e interiores se conservan. Véase [actualización solar](HITO_08_4_3_SOLAR_UPDATE.md); las cifras de 14 módulos de este cuadro son históricas.
+
 Superficies actualizadas desde `models/HOME_PROJECT_HITO_08_3_4.blend` (`validation/HITO_08_3_4_BLENDER_VALIDATION.json` y `validation/HITO_08_3_4_VALIDATION.json`).
 
 ---

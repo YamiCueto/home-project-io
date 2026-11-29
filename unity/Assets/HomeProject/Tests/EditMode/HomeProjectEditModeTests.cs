@@ -112,16 +112,47 @@ namespace HomeProject.Tests.EditMode
         }
 
         [Test]
+        public void PhotovoltaicPergolaHasFifteenModulesOf550Wp()
+        {
+            int panels = 0;
+            for (int i = 1; i <= 15; i++)
+            {
+                GameObject p = GameObject.Find("Solar_Panel_" + i.ToString("D2"));
+                Assert.IsNotNull(p, "Missing Solar_Panel_" + i.ToString("D2"));
+                MeshRenderer mr = p.GetComponent<MeshRenderer>();
+                Assert.IsNotNull(mr);
+                Assert.IsTrue(mr.enabled, "Solar panel hidden: " + p.name);
+                panels++;
+            }
+            Assert.AreEqual(15, panels);
+            Assert.IsNull(GameObject.Find("Solar_Panel_16"), "Unexpected extra panel.");
+            Assert.AreEqual(8.25f, panels * 0.55f, 0.001f, "Installed capacity must be 8.25 kWp.");
+            Assert.IsNotNull(GameObject.Find("Pergola_Columna_3_3"), "Missing supporting column for panel 15.");
+        }
+
+        [Test]
         public void SmartHomeCoreAndLightingCircuitsConfiguredWithoutDuplicates()
         {
             SmartHomeController shc = Object.FindAnyObjectByType<SmartHomeController>();
             Assert.IsNotNull(shc, "SmartHomeController missing in scene.");
             shc.EnsureInitialized();
 
-            Assert.AreEqual(19, shc.DeviceRegistry.Count, "Expected 19 smart lighting circuits registered.");
+            Assert.AreEqual(24, shc.DeviceRegistry.Count, "Expected 24 smart devices registered (19 lighting + 5 HVAC).");
             Assert.AreEqual(19, shc.Switches.Count, "Expected 19 physical SmartLightSwitch components.");
+            Assert.AreEqual(5, shc.HvacDevices.Count, "Expected 5 SmartHvacDevice components.");
+            Assert.AreEqual(5, shc.HvacControllers.Count, "Expected 5 HvacRemoteController components.");
             Assert.IsNotNull(shc.Clock, "SimulationClock missing.");
             Assert.IsNotNull(shc.Energy, "EnergyConsumer missing.");
+            Assert.IsNotNull(shc.ThermalSimulator, "RoomThermalSimulator missing.");
+
+            GameObject frontGate = GameObject.Find("Fach_Porton_Peatonal_Puerta1");
+            Assert.IsNotNull(frontGate, "Front security gate Fach_Porton_Peatonal_Puerta1 missing.");
+            InteractiveDoor gateDoor = frontGate.GetComponent<InteractiveDoor>();
+            Assert.IsNotNull(gateDoor, "InteractiveDoor missing on Fach_Porton_Peatonal_Puerta1.");
+            gateDoor.EnsureInitialized();
+            Assert.AreEqual("GATE_P1_FRONT_SECURITY", gateDoor.SmartDeviceId, "Front security gate smart lock ID mismatch.");
+            Assert.IsNotNull(GameObject.Find("Reja_Frontal_P1_Lamas_Der"), "Missing Reja_Frontal_P1_Lamas_Der.");
+            Assert.IsNotNull(GameObject.Find("Reja_Frontal_P1_Dintel_Superior"), "Missing Reja_Frontal_P1_Dintel_Superior.");
 
             ISmartDevice first = shc.DeviceRegistry.AllDevices[0];
             bool duplicateAccepted = shc.DeviceRegistry.TryRegister(first, out string dupError);

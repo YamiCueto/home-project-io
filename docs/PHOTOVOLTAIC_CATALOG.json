@@ -1,0 +1,84 @@
+{
+  "milestone": "Hito 8.4.3",
+  "source_file": "models/HOME_PROJECT_HITO_08_4_3.blend",
+  "source_sha256": "07989b2ccf9bc6392e7fada4179ebf796403f8b9ed8b99d48aaecca05d2f9c5b",
+  "panel_count": 15,
+  "module_wp": 550,
+  "total_wp": 8250,
+  "total_kwp": 8.25,
+  "matrix": [
+    3,
+    5
+  ],
+  "frame_dimensions_m": [
+    2.278,
+    1.134,
+    0.035
+  ],
+  "rotation_x_degrees": -11,
+  "module_surface_area_m2": 38.74878,
+  "module_face_horizontal_projection_m2": 38.036856,
+  "full_energy_simulation": "Not started; Hito 8.4.4",
+  "panels": [
+    {
+      "id": "Solar_Panel_01",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_02",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_03",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_04",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_05",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_06",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_07",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_08",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_09",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_10",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_11",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_12",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_13",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_14",
+      "rated_power_wp": 550
+    },
+    {
+      "id": "Solar_Panel_15",
+      "rated_power_wp": 550
+    }
+  ]
+}

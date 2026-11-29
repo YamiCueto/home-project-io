@@ -23,17 +23,39 @@ namespace HomeProject.SmartHome
     }
 
     [Serializable]
+    public class SmartHvacSpec
+    {
+        public string deviceId;
+        public string displayName;
+        public int floorLevel;
+        public string roomName;
+        public string evaporatorObjectName;
+        public string condenserObjectName;
+        public string controllerObjectName;
+        public float capacityBtuPerHour;
+        public float nominalWatts;
+        public float initialAmbientTempC;
+        public float defaultTargetTempC;
+    }
+
+    [Serializable]
     public class SmartDeviceCatalogEntry
     {
+        public bool registeredSmartDevice = true;
+        public string interactionComponent;
         public string deviceId;
         public string displayName;
         public string deviceType;
         public int floorLevel;
         public string roomName;
         public float nominalPowerWatts;
+        public float thermalCapacityBtuPerHour;
         public bool isDimmable;
         public string luminaireObject;
         public string switchObject;
+        public string evaporatorObject;
+        public string condenserObject;
+        public string controllerObject;
         public string[] supportedCommands;
     }
 
@@ -41,9 +63,15 @@ namespace HomeProject.SmartHome
     public class SmartDeviceCatalogDocument
     {
         public string project = "HOME PROJECT";
-        public string milestone = "Hito 8.4.1 / 8.4.2";
+        public string milestone = "Hito 8.4.3";
         public int totalCircuits;
+        public int totalHvacSystems;
+        public int totalSecurityGates = 1;
+        public int totalRegisteredSmartDevices;
+        public int totalCatalogElements;
         public float totalNominalLightingWatts;
+        public float totalNominalHvacWatts;
+        public float totalThermalCapacityBtuPerHour;
         public List<SmartDeviceCatalogEntry> devices = new List<SmartDeviceCatalogEntry>();
     }
 
@@ -53,6 +81,9 @@ namespace HomeProject.SmartHome
         public const string ScenarioNight = "Modo noche";
         public const string ScenarioAway = "Modo ausencia";
         public const string ScenarioFamilyGathering = "Reunion familiar";
+        public const string ScenarioResidentialComfort = "Confort residencial";
+        public const string ScenarioNightRest = "Descanso nocturno";
+        public const string ScenarioEnergySaving = "Ahorro energetico";
 
         public static SmartHomeController Instance { get; private set; }
 
@@ -79,13 +110,25 @@ namespace HomeProject.SmartHome
             new SmartCircuitSpec { deviceId = "LIGHT_P3_ZONA_TECNICA", displayName = "Luz Zona Tecnica Exterior", floorLevel = 3, roomName = "Zona Tecnica Exterior", luminaireObjectName = "Lum_P3_Zona_Tecnica", switchObjectName = "Switch_P3_Zona_Tecnica", nominalWatts = 20f, lightRange = 4.5f, maxLightIntensity = 3.2f, defaultKelvin = 4500f, isDimmable = false, isEssentialExterior = false }
         };
 
+        private static readonly SmartHvacSpec[] HvacSpecs =
+        {
+            new SmartHvacSpec { deviceId = "AC-P1-01", displayName = "Aire Hall y Sala Principal", floorLevel = 1, roomName = "Sala", evaporatorObjectName = "HVAC_Indoor_AC_P1_01", condenserObjectName = "HVAC_Outdoor_AC_P1_01", controllerObjectName = "HVAC_Control_AC_P1_01", capacityBtuPerHour = 18000f, nominalWatts = 1525.4f, initialAmbientTempC = 29.4f, defaultTargetTempC = 22.0f },
+            new SmartHvacSpec { deviceId = "AC-P1-02", displayName = "Aire Habitacion de Huespedes", floorLevel = 1, roomName = "Habitacion de Huespedes", evaporatorObjectName = "HVAC_Indoor_AC_P1_02", condenserObjectName = "HVAC_Outdoor_AC_P1_02", controllerObjectName = "HVAC_Control_AC_P1_02", capacityBtuPerHour = 12000f, nominalWatts = 1016.9f, initialAmbientTempC = 28.8f, defaultTargetTempC = 23.0f },
+            new SmartHvacSpec { deviceId = "AC-P2-01", displayName = "Aire Habitacion Principal", floorLevel = 2, roomName = "Habitacion Principal", evaporatorObjectName = "HVAC_Indoor_AC_P2_01", condenserObjectName = "HVAC_Outdoor_AC_P2_01", controllerObjectName = "HVAC_Control_AC_P2_01", capacityBtuPerHour = 12000f, nominalWatts = 1016.9f, initialAmbientTempC = 30.2f, defaultTargetTempC = 22.0f },
+            new SmartHvacSpec { deviceId = "AC-P2-02", displayName = "Aire Habitacion Hija 1", floorLevel = 2, roomName = "Habitacion Hija 1", evaporatorObjectName = "HVAC_Indoor_AC_P2_02", condenserObjectName = "HVAC_Outdoor_AC_P2_02", controllerObjectName = "HVAC_Control_AC_P2_02", capacityBtuPerHour = 12000f, nominalWatts = 1016.9f, initialAmbientTempC = 29.8f, defaultTargetTempC = 23.0f },
+            new SmartHvacSpec { deviceId = "AC-P2-03", displayName = "Aire Habitacion Hija 2", floorLevel = 2, roomName = "Habitacion Hija 2", evaporatorObjectName = "HVAC_Indoor_AC_P2_03", condenserObjectName = "HVAC_Outdoor_AC_P2_03", controllerObjectName = "HVAC_Control_AC_P2_03", capacityBtuPerHour = 12000f, nominalWatts = 1016.9f, initialAmbientTempC = 30.0f, defaultTargetTempC = 23.0f }
+        };
+
         private SmartDeviceRegistry deviceRegistry;
         private RoomDeviceRegistry roomRegistry;
         private EnergyConsumer energyConsumer;
         private SmartHomePersistence persistence;
         private SimulationClock simulationClock;
+        private RoomThermalSimulator thermalSimulator;
         private readonly List<ISmartHomeExternalAdapter> externalAdapters = new List<ISmartHomeExternalAdapter>();
         private readonly List<SmartLightSwitch> switches = new List<SmartLightSwitch>();
+        private readonly List<SmartHvacDevice> hvacDevices = new List<SmartHvacDevice>();
+        private readonly List<HvacRemoteController> hvacControllers = new List<HvacRemoteController>();
         private bool initialized;
 
         public SmartDeviceRegistry DeviceRegistry
@@ -108,9 +151,21 @@ namespace HomeProject.SmartHome
         {
             get { EnsureInitialized(); return simulationClock; }
         }
+        public RoomThermalSimulator ThermalSimulator
+        {
+            get { EnsureInitialized(); return thermalSimulator; }
+        }
         public IReadOnlyList<SmartLightSwitch> Switches
         {
             get { EnsureInitialized(); return switches; }
+        }
+        public IReadOnlyList<SmartHvacDevice> HvacDevices
+        {
+            get { EnsureInitialized(); return hvacDevices; }
+        }
+        public IReadOnlyList<HvacRemoteController> HvacControllers
+        {
+            get { EnsureInitialized(); return hvacControllers; }
         }
         public string ActiveScenarioName { get; private set; } = "Manual";
         public bool ShowControlPanel { get; set; }
@@ -123,6 +178,11 @@ namespace HomeProject.SmartHome
             return CircuitSpecs;
         }
 
+        public static IReadOnlyList<SmartHvacSpec> GetHvacSpecifications()
+        {
+            return HvacSpecs;
+        }
+
         private void Awake()
         {
             Instance = this;
@@ -131,7 +191,7 @@ namespace HomeProject.SmartHome
 
         public void EnsureInitialized()
         {
-            if (initialized && deviceRegistry != null && deviceRegistry.Count > 0)
+            if (initialized && deviceRegistry != null && deviceRegistry.Count >= CircuitSpecs.Length + HvacSpecs.Length)
             {
                 return;
             }
@@ -151,7 +211,18 @@ namespace HomeProject.SmartHome
             deviceRegistry.OnAnyDeviceStateChanged += HandleDeviceEvent;
 
             switches.Clear();
+            hvacDevices.Clear();
+            hvacControllers.Clear();
             BuildAndRegisterLightingCircuits();
+            BuildAndRegisterHvacSystems();
+
+            thermalSimulator = GetComponent<RoomThermalSimulator>();
+            if (thermalSimulator == null)
+            {
+                thermalSimulator = gameObject.AddComponent<RoomThermalSimulator>();
+            }
+            thermalSimulator.EnsureInitialized();
+
             energyConsumer.RecalculateTotalPower();
             initialized = true;
         }
@@ -231,6 +302,65 @@ namespace HomeProject.SmartHome
             }
         }
 
+        private void BuildAndRegisterHvacSystems()
+        {
+            for (int i = 0; i < HvacSpecs.Length; i++)
+            {
+                SmartHvacSpec spec = HvacSpecs[i];
+                GameObject evapGo = GameObject.Find(spec.evaporatorObjectName);
+                if (evapGo == null)
+                {
+                    evapGo = new GameObject(spec.evaporatorObjectName);
+                    evapGo.transform.SetParent(transform, false);
+                }
+
+                SmartHvacDevice hvac = evapGo.GetComponent<SmartHvacDevice>();
+                if (hvac == null)
+                {
+                    hvac = evapGo.AddComponent<SmartHvacDevice>();
+                }
+
+                hvac.Configure(
+                    spec.deviceId,
+                    spec.displayName,
+                    spec.floorLevel,
+                    spec.roomName,
+                    spec.capacityBtuPerHour,
+                    spec.initialAmbientTempC,
+                    spec.defaultTargetTempC,
+                    spec.evaporatorObjectName,
+                    spec.condenserObjectName);
+
+                if (deviceRegistry.TryRegister(hvac, out _))
+                {
+                    roomRegistry.IndexDevice(hvac);
+                }
+                hvacDevices.Add(hvac);
+
+                GameObject ctrlGo = GameObject.Find(spec.controllerObjectName);
+                if (ctrlGo == null)
+                {
+                    ctrlGo = new GameObject(spec.controllerObjectName);
+                    ctrlGo.transform.SetParent(transform, false);
+                }
+
+                HvacRemoteController remote = ctrlGo.GetComponent<HvacRemoteController>();
+                if (remote == null)
+                {
+                    remote = ctrlGo.AddComponent<HvacRemoteController>();
+                }
+                remote.Configure(spec.controllerObjectName, spec.deviceId, spec.roomName, spec.floorLevel);
+                hvacControllers.Add(remote);
+            }
+        }
+
+        public SmartHvacDevice GetHvacById(string id)
+        {
+            EnsureInitialized();
+            ISmartDevice dev = deviceRegistry.GetById(id);
+            return dev as SmartHvacDevice;
+        }
+
         public void RegisterExternalAdapter(ISmartHomeExternalAdapter adapter)
         {
             if (adapter != null && !externalAdapters.Contains(adapter))
@@ -276,10 +406,26 @@ namespace HomeProject.SmartHome
             energyConsumer.RecalculateTotalPower();
         }
 
+        public void TurnAllHvac(bool turnOn)
+        {
+            EnsureInitialized();
+            for (int i = 0; i < hvacDevices.Count; i++)
+            {
+                if (hvacDevices[i] != null)
+                {
+                    hvacDevices[i].ExecuteCommand(turnOn
+                        ? SmartDeviceCommand.TurnOn(hvacDevices[i].DeviceId)
+                        : SmartDeviceCommand.TurnOff(hvacDevices[i].DeviceId));
+                }
+            }
+            energyConsumer.RecalculateTotalPower();
+        }
+
         public void ActivateScenarioArrival()
         {
             EnsureInitialized();
             TurnAllLights(false);
+            TurnAllHvac(false);
             ExecuteDeviceCommand(SmartDeviceCommand.SetIntensity("LIGHT_P1_ACCESO", 1.0f));
             ExecuteDeviceCommand(SmartDeviceCommand.SetColorTemperature("LIGHT_P1_ACCESO", 3000f));
             ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_ACCESO"));
@@ -292,6 +438,11 @@ namespace HomeProject.SmartHome
             ExecuteDeviceCommand(SmartDeviceCommand.SetColorTemperature("LIGHT_P1_SALA", 3000f));
             ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_SALA"));
 
+            ExecuteDeviceCommand(SmartDeviceCommand.SetHvacMode("AC-P1-01", HvacOperatingMode.Cooling));
+            ExecuteDeviceCommand(SmartDeviceCommand.SetFanSpeed("AC-P1-01", HvacFanSpeed.Auto));
+            ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature("AC-P1-01", 23.0f));
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("AC-P1-01"));
+
             ActiveScenarioName = ScenarioArrival;
             energyConsumer.RecalculateTotalPower();
             OnScenarioActivated?.Invoke(ActiveScenarioName);
@@ -301,6 +452,7 @@ namespace HomeProject.SmartHome
         {
             EnsureInitialized();
             TurnAllLights(false);
+            TurnAllHvac(false);
 
             string[] dimCirculation = { "LIGHT_P1_HALL", "LIGHT_P1_P2_ESCALERA", "LIGHT_P2_CORREDOR" };
             for (int i = 0; i < dimCirculation.Length; i++)
@@ -308,6 +460,15 @@ namespace HomeProject.SmartHome
                 ExecuteDeviceCommand(SmartDeviceCommand.SetColorTemperature(dimCirculation[i], 2700f));
                 ExecuteDeviceCommand(SmartDeviceCommand.SetIntensity(dimCirculation[i], 0.25f));
                 ExecuteDeviceCommand(SmartDeviceCommand.TurnOn(dimCirculation[i]));
+            }
+
+            string[] nightBedrooms = { "AC-P2-01", "AC-P2-02", "AC-P2-03" };
+            for (int i = 0; i < nightBedrooms.Length; i++)
+            {
+                ExecuteDeviceCommand(SmartDeviceCommand.SetHvacMode(nightBedrooms[i], HvacOperatingMode.Sleep));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetFanSpeed(nightBedrooms[i], HvacFanSpeed.Low));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature(nightBedrooms[i], 24.0f));
+                ExecuteDeviceCommand(SmartDeviceCommand.TurnOn(nightBedrooms[i]));
             }
 
             ActiveScenarioName = ScenarioNight;
@@ -323,6 +484,7 @@ namespace HomeProject.SmartHome
                 string id = CircuitSpecs[i].deviceId;
                 ExecuteDeviceCommand(SmartDeviceCommand.TurnOff(id));
             }
+            TurnAllHvac(false);
 
             ActiveScenarioName = ScenarioAway;
             energyConsumer.RecalculateTotalPower();
@@ -333,12 +495,13 @@ namespace HomeProject.SmartHome
         {
             EnsureInitialized();
             TurnAllLights(false);
+            TurnAllHvac(false);
 
             ExecuteDeviceCommand(SmartDeviceCommand.SetColorTemperature("LIGHT_P3_ROOF_GRILL", 2800f));
             ExecuteDeviceCommand(SmartDeviceCommand.SetIntensity("LIGHT_P3_ROOF_GRILL", 1.0f));
             ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P3_ROOF_GRILL"));
 
-            string[] accessIds = { "LIGHT_P1_ACCESO", "LIGHT_P1_HALL", "LIGHT_P1_P2_ESCALERA", "LIGHT_P2_CORREDOR" };
+            string[] accessIds = { "LIGHT_P1_ACCESO", "LIGHT_P1_HALL", "LIGHT_P1_SALA", "LIGHT_P1_COMEDOR", "LIGHT_P1_P2_ESCALERA", "LIGHT_P2_CORREDOR" };
             for (int i = 0; i < accessIds.Length; i++)
             {
                 ExecuteDeviceCommand(SmartDeviceCommand.SetColorTemperature(accessIds[i], 3000f));
@@ -346,7 +509,78 @@ namespace HomeProject.SmartHome
                 ExecuteDeviceCommand(SmartDeviceCommand.TurnOn(accessIds[i]));
             }
 
+            ExecuteDeviceCommand(SmartDeviceCommand.SetHvacMode("AC-P1-01", HvacOperatingMode.Cooling));
+            ExecuteDeviceCommand(SmartDeviceCommand.SetFanSpeed("AC-P1-01", HvacFanSpeed.High));
+            ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature("AC-P1-01", 21.5f));
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("AC-P1-01"));
+
             ActiveScenarioName = ScenarioFamilyGathering;
+            energyConsumer.RecalculateTotalPower();
+            OnScenarioActivated?.Invoke(ActiveScenarioName);
+        }
+
+        public void ActivateScenarioResidentialComfort()
+        {
+            EnsureInitialized();
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_SALA"));
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P2_MASTER"));
+
+            TurnAllHvac(false);
+            string[] occupiedHvac = { "AC-P1-01", "AC-P2-01", "AC-P2-02", "AC-P2-03" };
+            float[] targets = { 22.0f, 22.0f, 23.0f, 23.0f };
+            for (int i = 0; i < occupiedHvac.Length; i++)
+            {
+                ExecuteDeviceCommand(SmartDeviceCommand.SetHvacMode(occupiedHvac[i], HvacOperatingMode.Cooling));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetFanSpeed(occupiedHvac[i], HvacFanSpeed.Auto));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature(occupiedHvac[i], targets[i]));
+                ExecuteDeviceCommand(SmartDeviceCommand.TurnOn(occupiedHvac[i]));
+            }
+
+            ActiveScenarioName = ScenarioResidentialComfort;
+            energyConsumer.RecalculateTotalPower();
+            OnScenarioActivated?.Invoke(ActiveScenarioName);
+        }
+
+        public void ActivateScenarioNightRest()
+        {
+            EnsureInitialized();
+            TurnAllLights(false);
+            ExecuteDeviceCommand(SmartDeviceCommand.SetIntensity("LIGHT_P2_CORREDOR", 0.20f));
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P2_CORREDOR"));
+
+            TurnAllHvac(false);
+            string[] bedroomHvac = { "AC-P1-02", "AC-P2-01", "AC-P2-02", "AC-P2-03" };
+            float[] sleepTargets = { 24.0f, 23.5f, 24.0f, 24.0f };
+            for (int i = 0; i < bedroomHvac.Length; i++)
+            {
+                ExecuteDeviceCommand(SmartDeviceCommand.SetHvacMode(bedroomHvac[i], HvacOperatingMode.Sleep));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetFanSpeed(bedroomHvac[i], HvacFanSpeed.Low));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature(bedroomHvac[i], sleepTargets[i]));
+                ExecuteDeviceCommand(SmartDeviceCommand.TurnOn(bedroomHvac[i]));
+            }
+
+            ActiveScenarioName = ScenarioNightRest;
+            energyConsumer.RecalculateTotalPower();
+            OnScenarioActivated?.Invoke(ActiveScenarioName);
+        }
+
+        public void ActivateScenarioEnergySaving()
+        {
+            EnsureInitialized();
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOff("AC-P1-02"));
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOff("AC-P2-02"));
+            ExecuteDeviceCommand(SmartDeviceCommand.TurnOff("AC-P2-03"));
+
+            string[] ecoHvac = { "AC-P1-01", "AC-P2-01" };
+            for (int i = 0; i < ecoHvac.Length; i++)
+            {
+                ExecuteDeviceCommand(SmartDeviceCommand.SetHvacMode(ecoHvac[i], HvacOperatingMode.Auto));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetFanSpeed(ecoHvac[i], HvacFanSpeed.Low));
+                ExecuteDeviceCommand(SmartDeviceCommand.SetTargetTemperature(ecoHvac[i], 25.5f));
+                ExecuteDeviceCommand(SmartDeviceCommand.TurnOn(ecoHvac[i]));
+            }
+
+            ActiveScenarioName = ScenarioEnergySaving;
             energyConsumer.RecalculateTotalPower();
             OnScenarioActivated?.Invoke(ActiveScenarioName);
         }
@@ -364,6 +598,11 @@ namespace HomeProject.SmartHome
             if (ok)
             {
                 ActiveScenarioName = restoredScenario;
+                for (int i = 0; i < hvacDevices.Count; i++)
+                {
+                    SmartHvacDevice hvac = hvacDevices[i];
+                    thermalSimulator.SetRoomAmbientTemperature(hvac.RoomName, hvac.AmbientTemperatureCelsius);
+                }
                 energyConsumer.RecalculateTotalPower();
             }
             return ok;
@@ -373,13 +612,17 @@ namespace HomeProject.SmartHome
         {
             SmartDeviceCatalogDocument doc = new SmartDeviceCatalogDocument
             {
-                totalCircuits = CircuitSpecs.Length
+                totalCircuits = CircuitSpecs.Length,
+                totalHvacSystems = HvacSpecs.Length,
+                totalSecurityGates = 1,
+                totalRegisteredSmartDevices = CircuitSpecs.Length + HvacSpecs.Length,
+                totalCatalogElements = CircuitSpecs.Length + HvacSpecs.Length + 1
             };
-            float sumW = 0f;
+            float sumLightW = 0f;
             for (int i = 0; i < CircuitSpecs.Length; i++)
             {
                 SmartCircuitSpec s = CircuitSpecs[i];
-                sumW += s.nominalWatts;
+                sumLightW += s.nominalWatts;
                 doc.devices.Add(new SmartDeviceCatalogEntry
                 {
                     deviceId = s.deviceId,
@@ -402,7 +645,62 @@ namespace HomeProject.SmartHome
                     }
                 });
             }
-            doc.totalNominalLightingWatts = Mathf.Round(sumW * 100f) / 100f;
+
+            float sumHvacW = 0f;
+            float sumBtu = 0f;
+            for (int i = 0; i < HvacSpecs.Length; i++)
+            {
+                SmartHvacSpec h = HvacSpecs[i];
+                sumHvacW += h.nominalWatts;
+                sumBtu += h.capacityBtuPerHour;
+                doc.devices.Add(new SmartDeviceCatalogEntry
+                {
+                    deviceId = h.deviceId,
+                    displayName = h.displayName,
+                    deviceType = SmartDeviceType.ClimateControl.ToString(),
+                    floorLevel = h.floorLevel,
+                    roomName = h.roomName,
+                    nominalPowerWatts = h.nominalWatts,
+                    thermalCapacityBtuPerHour = h.capacityBtuPerHour,
+                    isDimmable = true,
+                    evaporatorObject = h.evaporatorObjectName,
+                    condenserObject = h.condenserObjectName,
+                    controllerObject = h.controllerObjectName,
+                    supportedCommands = new[]
+                    {
+                        SmartDeviceCommand.CmdTurnOn,
+                        SmartDeviceCommand.CmdTurnOff,
+                        SmartDeviceCommand.CmdToggle,
+                        SmartDeviceCommand.CmdSetTargetTemp,
+                        SmartDeviceCommand.CmdSetHvacMode,
+                        SmartDeviceCommand.CmdSetFanSpeed,
+                        SmartDeviceCommand.CmdSetAvailability
+                    }
+                });
+            }
+
+            doc.devices.Add(new SmartDeviceCatalogEntry
+            {
+                deviceId = "GATE_P1_FRONT_SECURITY",
+                registeredSmartDevice = false,
+                interactionComponent = "InteractiveDoor (E / Toggle; independent of SmartDeviceRegistry)",
+                displayName = "Reja Frontal de Seguridad P1",
+                deviceType = SmartDeviceType.SecurityLock.ToString(),
+                floorLevel = 1,
+                roomName = "Acceso Peatonal",
+                nominalPowerWatts = 0.0f,
+                isDimmable = false,
+                switchObject = "Fach_Porton_Peatonal_Puerta1",
+                supportedCommands = new[]
+                {
+                    "InteractiveDoor.SetOpen",
+                    "InteractiveDoor.Toggle"
+                }
+            });
+
+            doc.totalNominalLightingWatts = Mathf.Round(sumLightW * 100f) / 100f;
+            doc.totalNominalHvacWatts = Mathf.Round(sumHvacW * 100f) / 100f;
+            doc.totalThermalCapacityBtuPerHour = sumBtu;
             string dir = Path.GetDirectoryName(outputPath);
             if (!string.IsNullOrEmpty(dir))
             {

@@ -50,6 +50,7 @@ namespace HomeProject.Infrastructure
         private readonly List<Collider> managedColliders = new List<Collider>();
         private readonly List<GameObject> managedObjects = new List<GameObject>();
         private bool initialized;
+        private bool wasMDownLastFrame;
 
         public InspectionMode CurrentMode { get; private set; } = InspectionMode.ArchitectureOnly;
         public int ToggleCount { get; private set; }
@@ -96,14 +97,20 @@ namespace HomeProject.Infrastructure
 
         private void Update()
         {
+            bool mDown = false;
             foreach (InputDevice dev in InputSystem.devices)
             {
-                if (dev is Keyboard kb && kb.enabled && kb.mKey.wasPressedThisFrame)
+                if (dev is Keyboard kb && (kb.mKey.wasPressedThisFrame || kb.mKey.isPressed))
                 {
-                    ToggleMode();
+                    mDown = true;
                     break;
                 }
             }
+            if (mDown && !wasMDownLastFrame)
+            {
+                ToggleMode();
+            }
+            wasMDownLastFrame = mDown;
         }
 
         public void EnsureInitialized()

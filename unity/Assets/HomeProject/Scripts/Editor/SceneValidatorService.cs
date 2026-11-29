@@ -61,6 +61,8 @@ namespace HomeProject.Editor
                 File.WriteAllText(outPath2, json);
                 string outPath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_VALIDATION.json"));
                 File.WriteAllText(outPath4, json);
+                string outPath842 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_4_2_VALIDATION.json"));
+                File.WriteAllText(outPath842, json);
             }
 
             return report;

@@ -1,0 +1,160 @@
+{
+    "version": "8.4.2",
+    "simulationHour": 22.0,
+    "activeScenario": "Reunion familiar",
+    "totalInstantPowerWatts": 102.3499984741211,
+    "deviceStates": [
+        {
+            "deviceId": "LIGHT_P1_ACCESO",
+            "isOn": true,
+            "isOnline": true,
+            "intensity": 0.8500000238418579,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 20.399999618530273
+        },
+        {
+            "deviceId": "LIGHT_P1_HALL",
+            "isOn": true,
+            "isOnline": true,
+            "intensity": 0.8500000238418579,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 12.75
+        },
+        {
+            "deviceId": "LIGHT_P1_SALA",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 0.8999999761581421,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_GARAJE",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 4500.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_COMEDOR",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_COCINA",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 4000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_BANO_SOCIAL",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3500.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_HUESPEDES",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_LAVANDERIA",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 4000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P1_P2_ESCALERA",
+            "isOn": true,
+            "isOnline": true,
+            "intensity": 0.8500000238418579,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 13.600000381469727
+        },
+        {
+            "deviceId": "LIGHT_P2_CORREDOR",
+            "isOn": true,
+            "isOnline": true,
+            "intensity": 0.8500000238418579,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 13.600000381469727
+        },
+        {
+            "deviceId": "LIGHT_P2_MASTER",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 2700.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P2_VESTIER",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3500.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P2_BANO_PRINCIPAL",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3500.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P2_HIJA_1",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P2_HIJA_2",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3000.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P2_BANO_COMPARTIDO",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 3500.0,
+            "instantPowerWatts": 0.0
+        },
+        {
+            "deviceId": "LIGHT_P3_ROOF_GRILL",
+            "isOn": true,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 2800.0,
+            "instantPowerWatts": 42.0
+        },
+        {
+            "deviceId": "LIGHT_P3_ZONA_TECNICA",
+            "isOn": false,
+            "isOnline": true,
+            "intensity": 1.0,
+            "colorTemperatureKelvin": 4500.0,
+            "instantPowerWatts": 0.0
+        }
+    ]
+}

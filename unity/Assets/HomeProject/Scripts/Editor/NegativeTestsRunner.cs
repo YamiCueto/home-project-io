@@ -1,5 +1,6 @@
 using System.IO;
 using HomeProject.Core;
+using HomeProject.SmartHome;
 using HomeProject.Validation;
 using UnityEditor;
 using UnityEngine;
@@ -21,6 +22,8 @@ namespace HomeProject.Editor
             report.cases.Add(TestFloorMisalignment());
             report.cases.Add(TestDuplicateObjectName());
             report.cases.Add(TestMissingWalkableSurface());
+            report.cases.Add(TestDuplicateSmartDeviceId());
+            report.cases.Add(TestOfflineSmartDeviceRejectsCommand());
 
             report.total_cases = report.cases.Count;
             for (int i = 0; i < report.cases.Count; i++)
@@ -40,6 +43,8 @@ namespace HomeProject.Editor
             File.WriteAllText(outPath2, json);
             string outPath4 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_3_4_NEGATIVE_TESTS.json"));
             File.WriteAllText(outPath4, json);
+            string outPath842 = Path.GetFullPath(Path.Combine(Application.dataPath, "../../validation/HITO_08_4_2_NEGATIVE_TESTS.json"));
+            File.WriteAllText(outPath842, json);
             return report;
         }
 
@@ -280,6 +285,56 @@ namespace HomeProject.Editor
                 fault_detected = detected,
                 detector_message = "floor_raycasts_passed=" + val.floor_raycasts_passed + "/" + val.floor_raycasts_total,
                 scene_restored = col.enabled == origEnabled,
+                passed = detected
+            };
+        }
+
+        private static NegativeTestCaseResult TestDuplicateSmartDeviceId()
+        {
+            SmartHomeController shc = Object.FindAnyObjectByType<SmartHomeController>();
+            if (shc == null)
+            {
+                return FailedSetup("NEG_10_DUPLICATE_SMART_DEVICE_ID", "SmartHomeController not found");
+            }
+            shc.EnsureInitialized();
+            ISmartDevice existing = shc.DeviceRegistry.GetById("LIGHT_P1_SALA");
+            if (existing == null)
+            {
+                return FailedSetup("NEG_10_DUPLICATE_SMART_DEVICE_ID", "LIGHT_P1_SALA not found");
+            }
+            bool accepted = shc.DeviceRegistry.TryRegister(existing, out string err);
+            bool detected = !accepted && !string.IsNullOrEmpty(err);
+            return new NegativeTestCaseResult
+            {
+                test_id = "NEG_10_DUPLICATE_SMART_DEVICE_ID",
+                description = "Registrar un dispositivo domotico con ID duplicado debe rechazarse",
+                fault_detected = detected,
+                detector_message = err,
+                scene_restored = true,
+                passed = detected
+            };
+        }
+
+        private static NegativeTestCaseResult TestOfflineSmartDeviceRejectsCommand()
+        {
+            SmartHomeController shc = Object.FindAnyObjectByType<SmartHomeController>();
+            if (shc == null)
+            {
+                return FailedSetup("NEG_11_OFFLINE_SMART_DEVICE", "SmartHomeController not found");
+            }
+            shc.EnsureInitialized();
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.SetAvailability("LIGHT_P1_SALA", false));
+            bool cmdResult = shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOn("LIGHT_P1_SALA"));
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.SetAvailability("LIGHT_P1_SALA", true));
+            shc.ExecuteDeviceCommand(SmartDeviceCommand.TurnOff("LIGHT_P1_SALA"));
+            bool detected = !cmdResult;
+            return new NegativeTestCaseResult
+            {
+                test_id = "NEG_11_OFFLINE_SMART_DEVICE",
+                description = "Dispositivo domotico no disponible (offline) debe rechazar comandos de encendido",
+                fault_detected = detected,
+                detector_message = "offline_command_rejected=" + detected,
+                scene_restored = shc.DeviceRegistry.GetById("LIGHT_P1_SALA").IsAvailable,
                 passed = detected
             };
         }

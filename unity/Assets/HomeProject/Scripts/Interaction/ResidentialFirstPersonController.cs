@@ -1,4 +1,5 @@
 using HomeProject.Core;
+using HomeProject.SmartHome;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -28,6 +29,7 @@ namespace HomeProject.Interaction
         private bool inputOverrideActive;
         private Vector2 overrideMove;
         private Vector2 overrideLook;
+        private bool wasEDownLastFrame;
 
         public bool IsPaused { get; private set; }
         public bool IsOrbitalMode { get; private set; }
@@ -36,6 +38,7 @@ namespace HomeProject.Interaction
         public float CurrentElevationY => transform.position.y;
         public float CurrentYaw => yaw;
         public InteractiveDoor LastHoveredDoor { get; private set; }
+        public SmartLightSwitch LastHoveredSwitch { get; private set; }
         public int FloorCollisions { get; private set; }
         public int StairCollisions { get; private set; }
         public int WallCollisions { get; private set; }
@@ -153,6 +156,15 @@ namespace HomeProject.Interaction
             {
                 SetOrbitalMode(!IsOrbitalMode);
             }
+
+            if (kb.hKey.wasPressedThisFrame)
+            {
+                SmartHomeController shc = SmartHomeController.Instance != null ? SmartHomeController.Instance : Object.FindAnyObjectByType<SmartHomeController>();
+                if (shc != null)
+                {
+                    shc.ShowControlPanel = !shc.ShowControlPanel;
+                }
+            }
         }
 
         private void HandleLook()
@@ -217,33 +229,67 @@ namespace HomeProject.Interaction
         private void HandleDoorHoverAndInteract()
         {
             LastHoveredDoor = null;
+            LastHoveredSwitch = null;
             if (playerCamera == null)
             {
                 return;
             }
 
             Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
-            bool ePressed = false;
+            bool eDown = false;
             foreach (InputDevice dev in InputSystem.devices)
             {
-                if (dev is Keyboard kb && kb.enabled && kb.eKey.wasPressedThisFrame)
+                if (dev is Keyboard kb && (kb.eKey.wasPressedThisFrame || kb.eKey.isPressed))
                 {
-                    ePressed = true;
+                    eDown = true;
                     break;
                 }
             }
+            bool ePressed = eDown && !wasEDownLastFrame;
+            wasEDownLastFrame = eDown;
 
-            if (Physics.SphereCast(ray, 0.25f, out RaycastHit cordHit, interactDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide))
+            RaycastHit[] triggerHits = Physics.SphereCastAll(ray, 0.22f, interactDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+            SmartLightSwitch closestSwitch = null;
+            float closestSwitchDist = float.MaxValue;
+            bool hitAtticCord = false;
+
+            for (int i = 0; i < triggerHits.Length; i++)
             {
-                string cName = cordHit.collider.gameObject.name;
+                Collider col = triggerHits[i].collider;
+                if (col == null)
+                {
+                    continue;
+                }
+                SmartLightSwitch sw = col.GetComponentInParent<SmartLightSwitch>();
+                if (sw != null && triggerHits[i].distance < closestSwitchDist)
+                {
+                    closestSwitch = sw;
+                    closestSwitchDist = triggerHits[i].distance;
+                }
+                string cName = col.gameObject.name;
                 if (cName.Contains("Escotilla_Techo") || cName.Contains("Esc_Techo_"))
                 {
-                    RetractableAtticStair attic = Object.FindAnyObjectByType<RetractableAtticStair>();
-                    if (attic != null && ePressed)
-                    {
-                        attic.Toggle();
-                        return;
-                    }
+                    hitAtticCord = true;
+                }
+            }
+
+            if (closestSwitch != null)
+            {
+                LastHoveredSwitch = closestSwitch;
+                if (ePressed)
+                {
+                    closestSwitch.Interact();
+                    return;
+                }
+            }
+
+            if (hitAtticCord)
+            {
+                RetractableAtticStair attic = Object.FindAnyObjectByType<RetractableAtticStair>();
+                if (attic != null && ePressed)
+                {
+                    attic.Toggle();
+                    return;
                 }
             }
 

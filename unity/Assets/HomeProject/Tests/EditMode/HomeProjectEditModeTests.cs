@@ -2,6 +2,7 @@ using HomeProject.Core;
 using HomeProject.Editor;
 using HomeProject.Infrastructure;
 using HomeProject.Interaction;
+using HomeProject.SmartHome;
 using HomeProject.Validation;
 using NUnit.Framework;
 using UnityEditor.SceneManagement;
@@ -108,6 +109,24 @@ namespace HomeProject.Tests.EditMode
         {
             Hito081NegativeTestsReport neg = NegativeTestsRunner.RunAllNegativeTests();
             Assert.IsTrue(neg.all_detected, "Not all negative faults were detected: " + neg.passed_cases + "/" + neg.total_cases);
+        }
+
+        [Test]
+        public void SmartHomeCoreAndLightingCircuitsConfiguredWithoutDuplicates()
+        {
+            SmartHomeController shc = Object.FindAnyObjectByType<SmartHomeController>();
+            Assert.IsNotNull(shc, "SmartHomeController missing in scene.");
+            shc.EnsureInitialized();
+
+            Assert.AreEqual(19, shc.DeviceRegistry.Count, "Expected 19 smart lighting circuits registered.");
+            Assert.AreEqual(19, shc.Switches.Count, "Expected 19 physical SmartLightSwitch components.");
+            Assert.IsNotNull(shc.Clock, "SimulationClock missing.");
+            Assert.IsNotNull(shc.Energy, "EnergyConsumer missing.");
+
+            ISmartDevice first = shc.DeviceRegistry.AllDevices[0];
+            bool duplicateAccepted = shc.DeviceRegistry.TryRegister(first, out string dupError);
+            Assert.IsFalse(duplicateAccepted, "SmartDeviceRegistry must reject duplicate DeviceId.");
+            Assert.IsFalse(string.IsNullOrEmpty(dupError));
         }
     }
 }
